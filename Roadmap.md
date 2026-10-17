@@ -20,7 +20,8 @@ gantt
   Wave 12 · Slice 8 runs  drawing and profiles :2027-02-15, 2027-02-28
   Wave 13 · Slice 9 store  sync and network :2027-03-01, 2027-03-14
   Wave 14 · Slice 9 web  corporate and iOS :2027-03-15, 2027-03-28
-  Roger’s held changes  after all waves :2027-03-29, 2027-04-11
+  Wave 15 · Obsidian community release :2027-03-29, 2027-04-11
+  Roger’s held changes  after all waves :2027-04-12, 2027-04-25
 ```
 
 | Wave | Dates | Proved | State |
@@ -29,7 +30,7 @@ gantt
 | Wave 2 · Slice 4 notes in the editor | 18 Sept 2026 to 1 Oct 2026 (estimate) | 4 / 4 | ✅ Done |
 | Wave 3 · Slice 4 viewer aids | 2 Oct 2026 to 15 Oct 2026 (estimate) | 6 / 6 | ✅ Done |
 | Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 29 Oct 2026 (estimate) | 56 / 59 | 🟡 Now |
-| Wave 5 · Automated quality and releases | 30 Oct 2026 to 12 Nov 2026 (estimate) | 8 / 18 | ⏳ Later |
+| Wave 5 · Automated quality and releases | 30 Oct 2026 to 12 Nov 2026 (estimate) | 8 / 16 | ⏳ Later |
 | Wave 6 · Host, storage and plug-in contracts | 13 Nov 2026 to 26 Nov 2026 (estimate) | 1 / 9 | ⏳ Later |
 | Wave 7 · Language, theming and the standalone app | 27 Nov 2026 to 10 Dec 2026 (estimate) | 0 / 20 | ⏳ Later |
 | Wave 8 · VS Code plugin | 11 Dec 2026 to 24 Dec 2026 (estimate) | 0 / 1 | ⏳ Later |
@@ -39,7 +40,8 @@ gantt
 | Wave 12 · Slice 8 runs, drawing and profiles | 15 Feb 2027 to 28 Feb 2027 (estimate) | 0 / 27 | ⏳ Later |
 | Wave 13 · Slice 9 store, sync and network | 1 Mar 2027 to 14 Mar 2027 (estimate) | 0 / 6 | ⏳ Later |
 | Wave 14 · Slice 9 web, corporate and iOS | 15 Mar 2027 to 28 Mar 2027 (estimate) | 0 / 9 | ⏳ Later |
-| Roger’s held changes, after all waves | 29 Mar 2027 to 11 Apr 2027 (estimate) | — | ⏳ Later |
+| Wave 15 · Obsidian community release | 29 Mar 2027 to 11 Apr 2027 (estimate) | 0 / 2 | ⏳ Later |
+| Roger’s held changes, after all waves | 12 Apr 2027 to 25 Apr 2027 (estimate) | — | ⏳ Later |
 
 ### Wave 1 · Slice 3 finish
 
@@ -75,7 +77,6 @@ gantt
 - **Project wiki and user guide** (D1): 3 of 3 proved
 - **Automated quality checks** (A1): 3 of 9 proved
 - **Library release on GitHub** (R1): 0 of 2 proved
-- **Obsidian community release** (R2): 0 of 2 proved
 
 ### Wave 6 · Host, storage and plug-in contracts
 
@@ -128,5 +129,9 @@ gantt
 
 - **Web layer and corporate boundary** (W33): 0 of 8 proved
 - **iOS app** (W32): 0 of 1 proved
+
+### Wave 15 · Obsidian community release
+
+- **Obsidian community release** (R2): 0 of 2 proved
 ---
-_Made from `requirements/waves.json` and `requirements/workstreams.json` at [`707e833`](https://github.com/rogerbucks/graph-note/commit/707e833efe85762261afbd7a4a1c9165130d81ec) on 17 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json` and `requirements/workstreams.json` at [`1b257c5`](https://github.com/rogerbucks/graph-note/commit/1b257c5aca99e2f0b1bea121548417b7b4aa49db) on 17 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
