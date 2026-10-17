@@ -2,7 +2,7 @@
 
 - **Version:** 0.5.0
 - **Now:** Wave 4 · Slice 4 finish and slice 5 (16 Oct 2026 to 29 Oct 2026)
-- **Requirements proved:** 382 of 542 ▓▓▓▓▓▓▓░░░ 70%
+- **Requirements proved:** 382 of 571 ▓▓▓▓▓▓▓░░░ 67%
 - **Questions waiting for an answer:** 8 ([Open questions](Open-questions))
 
 ## By slice
@@ -18,8 +18,9 @@
 | 7 | 0 / 33 | ░░░░░░░░░░ 0% |
 | 8 | 0 / 49 | ░░░░░░░░░░ 0% |
 | 9 | 0 / 14 | ░░░░░░░░░░ 0% |
+| 10 | 0 / 29 | ░░░░░░░░░░ 0% |
 
 A requirement is **proved** when every test it names is written and passing in CI. Each requirement, with its build status, is tracked on the [requirements project](https://github.com/rogerbucks/graph-note/projects).
 
 ---
-_Made from `requirements/editor-requirements.gql` at [`7427e34`](https://github.com/rogerbucks/graph-note/commit/7427e34e19909ef1ad9cfbde933d2be45caace31) on 17 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.gql` at [`3b5f529`](https://github.com/rogerbucks/graph-note/commit/3b5f529c047e4b8bcb8b58cbae1c1e814a65b6cd) on 17 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

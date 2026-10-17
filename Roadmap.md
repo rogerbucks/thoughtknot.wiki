@@ -21,7 +21,9 @@ gantt
   Wave 13 · Slice 9 store  sync and network :2027-03-01, 2027-03-14
   Wave 14 · Slice 9 web  corporate and iOS :2027-03-15, 2027-03-28
   Wave 15 · Obsidian community release :2027-03-29, 2027-04-11
-  Roger’s held changes  after all waves :2027-04-12, 2027-04-25
+  Wave 16 · Held  whiteboard board and graph :2027-04-12, 2027-04-25
+  Wave 17 · Held  whiteboard brainstorming and working together :2027-04-26, 2027-05-09
+  Roger’s held changes  after all waves :2027-05-10, 2027-05-23
 ```
 
 | Wave | Dates | Proved | State |
@@ -41,7 +43,9 @@ gantt
 | Wave 13 · Slice 9 store, sync and network | 1 Mar 2027 to 14 Mar 2027 (estimate) | 0 / 6 | ⏳ Later |
 | Wave 14 · Slice 9 web, corporate and iOS | 15 Mar 2027 to 28 Mar 2027 (estimate) | 0 / 9 | ⏳ Later |
 | Wave 15 · Obsidian community release | 29 Mar 2027 to 11 Apr 2027 (estimate) | 0 / 2 | ⏳ Later |
-| Roger’s held changes, after all waves | 12 Apr 2027 to 25 Apr 2027 (estimate) | — | ⏳ Later |
+| Wave 16 · Held: whiteboard board and graph | 12 Apr 2027 to 25 Apr 2027 (estimate) | 0 / 18 | ⏳ Later |
+| Wave 17 · Held: whiteboard brainstorming and working together | 26 Apr 2027 to 9 May 2027 (estimate) | 0 / 11 | ⏳ Later |
+| Roger’s held changes, after all waves | 10 May 2027 to 23 May 2027 (estimate) | — | ⏳ Later |
 
 ### Wave 1 · Slice 3 finish
 
@@ -133,5 +137,15 @@ gantt
 ### Wave 15 · Obsidian community release
 
 - **Obsidian community release** (R2): 0 of 2 proved
+
+### Wave 16 · Held: whiteboard board and graph
+
+- **Whiteboard: the board** (B1): 0 of 10 proved
+- **Whiteboard: board and graph** (B2): 0 of 8 proved
+
+### Wave 17 · Held: whiteboard brainstorming and working together
+
+- **Whiteboard: brainstorming** (B3): 0 of 5 proved
+- **Whiteboard: working together** (B4): 0 of 6 proved
 ---
-_Made from `requirements/waves.json` and `requirements/workstreams.json` at [`7427e34`](https://github.com/rogerbucks/graph-note/commit/7427e34e19909ef1ad9cfbde933d2be45caace31) on 17 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json` and `requirements/workstreams.json` at [`3b5f529`](https://github.com/rogerbucks/graph-note/commit/3b5f529c047e4b8bcb8b58cbae1c1e814a65b6cd) on 17 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
