@@ -10,7 +10,7 @@ app**, a **VS Code plugin** and a **JavaScript library**.
 
 - **Version:** 0.5.0
 - **Now:** Wave 4 · Slice 4 finish and slice 5 (16 Oct 2026 to 29 Oct 2026)
-- **Requirements proved:** 378 of 516 ▓▓▓▓▓▓▓░░░ 73%
+- **Requirements proved:** 380 of 542 ▓▓▓▓▓▓▓░░░ 70%
 - **Questions waiting for an answer:** 8 ([Open questions](Open-questions))
 
 ## Start here

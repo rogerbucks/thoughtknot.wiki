@@ -11,8 +11,8 @@ gantt
   Wave 3 · Slice 4 viewer aids :done, 2026-10-02, 2026-10-15
   Wave 4 · Slice 4 finish and slice 5 :active, 2026-10-16, 2026-10-29
   Wave 5 · Automated quality and releases :2026-10-30, 2026-11-12
-  Wave 6 · Host and storage contracts :2026-11-13, 2026-11-26
-  Wave 7 · Standalone app :2026-11-27, 2026-12-10
+  Wave 6 · Host  storage and plug-in contracts :2026-11-13, 2026-11-26
+  Wave 7 · Language  theming and the standalone app :2026-11-27, 2026-12-10
   Wave 8 · VS Code plugin :2026-12-11, 2026-12-24
   Wave 9 · Slice 6 the mesh :2027-01-04, 2027-01-17
   Wave 10 · Slice 7 clusters  lenses and process :2027-01-18, 2027-01-31
@@ -29,9 +29,9 @@ gantt
 | Wave 2 · Slice 4 notes in the editor | 18 Sept 2026 to 1 Oct 2026 (estimate) | 4 / 4 | ✅ Done |
 | Wave 3 · Slice 4 viewer aids | 2 Oct 2026 to 15 Oct 2026 (estimate) | 6 / 6 | ✅ Done |
 | Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 29 Oct 2026 (estimate) | 56 / 59 | 🟡 Now |
-| Wave 5 · Automated quality and releases | 30 Oct 2026 to 12 Nov 2026 (estimate) | 5 / 18 | ⏳ Later |
-| Wave 6 · Host and storage contracts | 13 Nov 2026 to 26 Nov 2026 (estimate) | 0 / 2 | ⏳ Later |
-| Wave 7 · Standalone app | 27 Nov 2026 to 10 Dec 2026 (estimate) | 0 / 1 | ⏳ Later |
+| Wave 5 · Automated quality and releases | 30 Oct 2026 to 12 Nov 2026 (estimate) | 6 / 18 | ⏳ Later |
+| Wave 6 · Host, storage and plug-in contracts | 13 Nov 2026 to 26 Nov 2026 (estimate) | 1 / 9 | ⏳ Later |
+| Wave 7 · Language, theming and the standalone app | 27 Nov 2026 to 10 Dec 2026 (estimate) | 0 / 20 | ⏳ Later |
 | Wave 8 · VS Code plugin | 11 Dec 2026 to 24 Dec 2026 (estimate) | 0 / 1 | ⏳ Later |
 | Wave 9 · Slice 6 the mesh | 4 Jan 2027 to 17 Jan 2027 (estimate) | 0 / 22 | ⏳ Later |
 | Wave 10 · Slice 7 clusters, lenses and process | 18 Jan 2027 to 31 Jan 2027 (estimate) | 0 / 33 | ⏳ Later |
@@ -73,16 +73,20 @@ gantt
 
 - **Changes view and pull request review** (V1): 2 of 2 proved
 - **Project wiki and user guide** (D1): 3 of 3 proved
-- **Automated quality checks** (A1): 0 of 9 proved
+- **Automated quality checks** (A1): 1 of 9 proved
 - **Library release on GitHub** (R1): 0 of 2 proved
 - **Obsidian community release** (R2): 0 of 2 proved
 
-### Wave 6 · Host and storage contracts
+### Wave 6 · Host, storage and plug-in contracts
 
+- **Layer and contract tests, and tests picked by imports** (T1): 1 of 3 proved
 - **Host and storage contracts** (L1): 0 of 2 proved
+- **Plug-in interface** (P1): 0 of 4 proved
 
-### Wave 7 · Standalone app
+### Wave 7 · Language, theming and the standalone app
 
+- **Language, culture and direction** (G1): 0 of 11 proved
+- **Theming and the standard interface needs** (U1): 0 of 8 proved
 - **Standalone app** (H1): 0 of 1 proved
 
 ### Wave 8 · VS Code plugin
@@ -125,4 +129,4 @@ gantt
 - **Web layer and corporate boundary** (W33): 0 of 8 proved
 - **iOS app** (W32): 0 of 1 proved
 ---
-_Made from `requirements/waves.json` and `requirements/workstreams.json` at [`8c3a21b`](https://github.com/rogerbucks/graph-note/commit/8c3a21bb957ef121d1e0cedf16e4aef0aa8bed5f) on 17 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json` and `requirements/workstreams.json` at [`8b4edb0`](https://github.com/rogerbucks/graph-note/commit/8b4edb0e5cb5f149a399af5c68492159e682819e) on 17 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

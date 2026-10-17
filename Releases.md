@@ -9,4 +9,4 @@ Each release carries the plugin, both libraries and a `SHA256SUMS` file to check
 | [0.4.3](https://github.com/rogerbucks/graph-note/releases/tag/0.4.3) | 0.4.3 | 13 Oct 2026 |
 
 ---
-_Made from GitHub releases at [`8c3a21b`](https://github.com/rogerbucks/graph-note/commit/8c3a21bb957ef121d1e0cedf16e4aef0aa8bed5f) on 17 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from GitHub releases at [`8b4edb0`](https://github.com/rogerbucks/graph-note/commit/8b4edb0e5cb5f149a399af5c68492159e682819e) on 17 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
