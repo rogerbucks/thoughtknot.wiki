@@ -148,4 +148,4 @@ gantt
 - **Whiteboard: brainstorming** (B3): 0 of 5 proved
 - **Whiteboard: working together** (B4): 0 of 6 proved
 ---
-_Made from `requirements/waves.json` and `requirements/workstreams.json` at [`3b5f529`](https://github.com/rogerbucks/graph-note/commit/3b5f529c047e4b8bcb8b58cbae1c1e814a65b6cd) on 17 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json` and `requirements/workstreams.json` at [`8b2101d`](https://github.com/rogerbucks/graph-note/commit/8b2101dd6f23c7cc98e92a5eb016526b25350a55) on 17 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
