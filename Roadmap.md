@@ -129,4 +129,4 @@ gantt
 - **Web layer and corporate boundary** (W33): 0 of 8 proved
 - **iOS app** (W32): 0 of 1 proved
 ---
-_Made from `requirements/waves.json` and `requirements/workstreams.json` at [`853f03d`](https://github.com/rogerbucks/graph-note/commit/853f03d873cf469431d5299267a9334ada950c09) on 17 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json` and `requirements/workstreams.json` at [`281d30d`](https://github.com/rogerbucks/graph-note/commit/281d30d6ed66f672b84089f862acb7e09e7b4472) on 17 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
