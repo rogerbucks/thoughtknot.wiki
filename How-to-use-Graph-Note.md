@@ -123,16 +123,16 @@ itself, so it is always complete.
 | Setting | What it does | Choices |
 |---|---|---|
 | **Strictness** | How strictly a graph is read against standard GQL. | Standard, Forgiving, Simplified |
-| **Allowed in Simplified** | The departures from standard GQL that Simplified allows as written; an engine or export still gets standard GQL. | A missing comma, A comma with nothing after it, A link type without its colon |
+| **Allowed in Simplified** | The ways Simplified lets a graph leave standard GQL as written. An engine or an export still gets standard GQL. | A missing comma, A comma with nothing after it, A link type without its colon |
 
 ### AI models
 
 | Setting | What it does | Choices |
 |---|---|---|
-| **Use AI models** | Whether the editor may send anything to an AI model. Even on, nothing is sent until you send it, and only to a model set up below, after you have seen exactly what will be sent. | Off: nothing is ever sent, On: send only when I say |
+| **Use AI models** | Whether the editor may send anything to an AI model. Even when on, nothing is sent until you send it. It goes only to a model set up below, once you have seen exactly what it will send. | Off: nothing is ever sent, On: send only when I say |
 | **Classifications** | The classifications a note may carry, lowest first, one per line. | — |
 | **Unlabelled notes count as** | The classification a note with no classification counts as when it would be sent to an AI model. The most sensitive until you choose: nothing at it is ever sent, so an unlabelled note goes to no model. | — |
-| **AI models** | Each AI model the editor may ask, with its purpose and its ceiling, the highest classification of note it may be sent, or a row of the destination matrix. | — |
+| **AI models** | Each AI model the editor may ask, and its purpose. Each has a ceiling: the highest classification of note it may be sent, or a row of the destination matrix. | — |
 | **Destination matrix note** | The note that holds the vault’s destination matrix, by its path. A model can then take a row of it in place of a ceiling. | — |
 | **Matrix classes** | Classes of the matrix that go by another name than a classification, one per line as matrix name: classification. A class matched by neither is flagged and never sent. | — |
 
@@ -154,7 +154,7 @@ itself, so it is always complete.
 | **Parallel links merged** | Whether links running between the same two groups share one trunk; a graph’s View menu can change it. | On, Off |
 | **Draw notes as callouts** | Whether each note written above a thing or link is drawn on the drawing as a callout, joined to its thing by a dashed line. Off unless you turn it on; a note always shows in its thing’s details. | On, Off |
 | **Mini-map** | A small copy of the whole drawing with the part in view outlined; tap or drag it to move the view. Shown never, only when the drawing is bigger than its view, or always. | Off, When the drawing does not fit, Always |
-| **Keep the details open** | Whether the details panel stays open beside the drawing (below it where the card is narrow), showing a summary of the graph while nothing is chosen. Off unless you turn it on. | On, Off |
+| **Keep the details open** | Whether the details panel stays open beside the drawing, or below it where the card is narrow. While nothing is chosen, it shows a summary of the graph. Off unless you turn it on. | On, Off |
 
 ### Export
 
@@ -163,10 +163,10 @@ itself, so it is always complete.
 | **Export theme** | The colours an exported image is drawn in, fixed so it reads the same outside Obsidian. | Light, Dark |
 | **Companion note** | Whether an export saved into the vault also gets a short note linking the image to its source. | No companion note, Write a companion note |
 | **Export folder** | The vault folder exports are saved in; left empty, an export is saved next to its note. | — |
-| **Ask before exporting above** | The classification above which an export asks first, naming the classification; one of the classifications set above. | — |
+| **Ask before exporting above** | Exports of a note above this classification ask you first. Choose one of the classifications set above. | — |
 
 ### Proposals
 
 | Setting | What it does | Choices |
 |---|---|---|
-| **Your name on decisions** | The name recorded when you accept or reject a change in a proposal, kept exactly as you type it; left empty, it is recorded as “you”. | — |
+| **Your name on decisions** | The name recorded when you accept or reject a change in a proposal. It is kept exactly as you type it. Left empty, it is recorded as “you”. | — |
