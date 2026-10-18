@@ -23,4 +23,4 @@
 A requirement is **proved** when every test it names is written and passing in CI. Each requirement, with its build status, is tracked on the [requirements project](https://github.com/rogerbucks/graph-note/projects).
 
 ---
-_Made from `requirements/editor-requirements.gql` at [`75fe6f4`](https://github.com/rogerbucks/graph-note/commit/75fe6f415b08e77c8c53910078aa21096257f88d) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.gql` at [`d140a20`](https://github.com/rogerbucks/graph-note/commit/d140a2011cb3c3f881bb94494beb71fac178b0fc) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
