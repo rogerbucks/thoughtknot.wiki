@@ -42,7 +42,7 @@ gantt
 | Wave 2 · Slice 4 notes in the editor | 18 Sept 2026 to 1 Oct 2026 (estimate) | 4 / 4 | ✅ Done | — |
 | Wave 3 · Slice 4 viewer aids | 2 Oct 2026 to 15 Oct 2026 (estimate) | 6 / 6 | ✅ Done | 2 (0.4.3 to 0.4.5) |
 | Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 29 Oct 2026 (estimate) | 56 / 59 | 🟡 Now | 2 (0.5.0 to 0.6.0) |
-| Wave 5 · Automated quality and releases | 30 Oct 2026 to 12 Nov 2026 (estimate) | 9 / 17 | ⏳ Later | — |
+| Wave 5 · Automated quality and releases | 30 Oct 2026 to 12 Nov 2026 (estimate) | 9 / 18 | ⏳ Later | — |
 | Wave 6 · Host, storage and plug-in contracts | 13 Nov 2026 to 26 Nov 2026 (estimate) | 1 / 10 | ⏳ Later | — |
 | Wave 7 · Language, theming and the standalone app | 27 Nov 2026 to 10 Dec 2026 (estimate) | 3 / 20 | ⏳ Later | — |
 | Wave 8 · VS Code plugin | 11 Dec 2026 to 24 Dec 2026 (estimate) | 0 / 1 | ⏳ Later | — |
@@ -96,7 +96,7 @@ gantt
 
 - **Changes view and pull request review** (V1): 2 of 2 proved
 - **Project wiki and user guide** (D1): 3 of 3 proved
-- **Automated quality checks** (A1): 3 of 9 proved
+- **Automated quality checks** (A1): 3 of 10 proved
 - **Library release on GitHub** (R1): 1 of 3 proved
 
 ### Wave 6 · Host, storage and plug-in contracts
@@ -173,4 +173,4 @@ gantt
 
 - **Copilot Cowork skill** (M1): 0 of 7 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`83b6044`](https://github.com/rogerbucks/graph-note/commit/83b604417a4e384180258741e6580f9c9a201ad6) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`0be0dd7`](https://github.com/rogerbucks/graph-note/commit/0be0dd731b947a31a08b0c0b816bc6e74c11ae9b) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
