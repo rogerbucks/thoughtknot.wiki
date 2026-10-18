@@ -23,16 +23,16 @@ A reader should never have to read in a language, a direction or a format that i
 | Numbers, dates, times and lists are written and sorted the reader's way. | 🟡 Being built (0 of 2 proved) | `locale_formats`, `locale_sorting` |
 | Right-to-left languages read right to left, checked in test languages on every view. | 🟡 Being built (1 of 4 proved) | `rtl_mirrors`, `bidi_labels`, `rtl_drawing_direction`, `pseudo_locales_checked` |
 | A language or culture setting never changes a byte of what is saved. | 🟡 Being built (0 of 1 proved) | `locale_never_changes_bytes` |
-| Words and pictures avoid idioms, jokes, gestures and symbols that only make sense in one culture. | ⚪ Not checked yet | Nothing checks this yet: a word list like the plain-English jargon list is the next step. |
+| Words and pictures avoid idioms, jokes, gestures and symbols that only make sense in one culture. | ⚪ Not checked yet | Nothing checks this yet: a word list like the plain-language jargon list is the next step. |
 
 ## 3. Plain words
 
-If a reader has to stop and decode a message, the message has failed. Every word is written so a reader with ADHD can scan it: in the app, in the documents and in the code.
+If a reader has to stop and decode a message, the message has failed. Every word is written so a reader with ADHD can scan it: in the app, in the documents and in the code. Plain words hold in every language, so a translation is plain in its own language, never English mixed in.
 
 | Rule | State | Checked by |
 |---|---|---|
 | What the user reads keeps to a reading grade of 9, sentences of 25 words or fewer, and no jargon. | ✅ Checked automatically | `ux_copy_auto` |
-| Every document and code comment uses short sentences, short paragraphs, headings to scan by and no filler words. A file never gets worse, and a new file starts clean. | ✅ Checked automatically | `plain_docs_auto` |
+| Every document and code comment, in whatever language it is written, uses plain language: short sentences, short paragraphs, headings to scan by and no filler words. A file never gets worse, and a new file starts clean. | ✅ Checked automatically | `plain_docs_auto` |
 | UK spelling in code, comments, messages and the interface. | 👤 Checked by a person | Reviewed in each pull request (CONTRIBUTING.md). |
 
 ## 4. Your notes stay yours
@@ -78,4 +78,4 @@ Anyone may fork it, change it and send their work back, and the name stays with 
 A name in the last column is a requirement in [`requirements/editor-requirements.gql`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.gql), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`5bc0d6d`](https://github.com/rogerbucks/thoughtknot/commit/5bc0d6d5f94793880c82769a0804c68e29f79819) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`7a051f8`](https://github.com/rogerbucks/thoughtknot/commit/7a051f816a170f02a380aab0c8a4785b7792cf18) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
