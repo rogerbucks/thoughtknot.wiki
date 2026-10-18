@@ -31,7 +31,8 @@ gantt
   Wave 18 · Held  Copilot Cowork skill :2027-05-10, 2027-05-23
   Wave 19 · Held  text to graph with AI :2027-05-24, 2027-06-06
   Wave 20 · Held  project home page :done, 2027-06-07, 2027-06-20
-  Roger’s held changes  after all waves :2027-06-21, 2027-07-04
+  Wave 21 · Held  developer site :2027-06-21, 2027-07-04
+  Roger’s held changes  after all waves :2027-07-05, 2027-07-18
   section Releases
   0.4.3 :milestone, 2026-10-13, 0d
   0.5.0 :milestone, 2026-10-16, 0d
@@ -60,7 +61,8 @@ gantt
 | Wave 18 · Held: Copilot Cowork skill | 10 May 2027 to 23 May 2027 (estimate) | 0 / 7 | ⏳ Later | — |
 | Wave 19 · Held: text to graph with AI | 24 May 2027 to 6 Jun 2027 (estimate) | 0 / 7 | ⏳ Later | — |
 | Wave 20 · Held: project home page | 7 Jun 2027 to 20 Jun 2027 (estimate) | 1 / 1 | ✅ Done | — |
-| Roger’s held changes, after all waves | 21 Jun 2027 to 4 Jul 2027 (estimate) | — | ⏳ Later | — |
+| Wave 21 · Held: developer site | 21 Jun 2027 to 4 Jul 2027 (estimate) | 0 / 1 | ⏳ Later | — |
+| Roger’s held changes, after all waves | 5 Jul 2027 to 18 Jul 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
 
@@ -185,5 +187,9 @@ gantt
 ### Wave 20 · Held: project home page
 
 - **Project home page** (D2): 1 of 1 proved
+
+### Wave 21 · Held: developer site
+
+- **Developer site** (D3): 0 of 1 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`f68005e`](https://github.com/rogerbucks/thoughtknot/commit/f68005e3b49050148a34e65c6ee58f0b9d5c03b6) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`457bd61`](https://github.com/rogerbucks/thoughtknot/commit/457bd61450fe03408b5168c1298b3fbded073d6d) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
