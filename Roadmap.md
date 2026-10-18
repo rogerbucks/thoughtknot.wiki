@@ -30,7 +30,8 @@ gantt
   Wave 17 · Held  whiteboard brainstorming and working together :2027-04-26, 2027-05-09
   Wave 18 · Held  Copilot Cowork skill :2027-05-10, 2027-05-23
   Wave 19 · Held  text to graph with AI :2027-05-24, 2027-06-06
-  Roger’s held changes  after all waves :2027-06-07, 2027-06-20
+  Wave 20 · Held  project home page :done, 2027-06-07, 2027-06-20
+  Roger’s held changes  after all waves :2027-06-21, 2027-07-04
   section Releases
   0.4.3 :milestone, 2026-10-13, 0d
   0.5.0 :milestone, 2026-10-16, 0d
@@ -58,7 +59,8 @@ gantt
 | Wave 17 · Held: whiteboard brainstorming and working together | 26 Apr 2027 to 9 May 2027 (estimate) | 0 / 11 | ⏳ Later | — |
 | Wave 18 · Held: Copilot Cowork skill | 10 May 2027 to 23 May 2027 (estimate) | 0 / 7 | ⏳ Later | — |
 | Wave 19 · Held: text to graph with AI | 24 May 2027 to 6 Jun 2027 (estimate) | 0 / 7 | ⏳ Later | — |
-| Roger’s held changes, after all waves | 7 Jun 2027 to 20 Jun 2027 (estimate) | — | ⏳ Later | — |
+| Wave 20 · Held: project home page | 7 Jun 2027 to 20 Jun 2027 (estimate) | 1 / 1 | ✅ Done | — |
+| Roger’s held changes, after all waves | 21 Jun 2027 to 4 Jul 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
 
@@ -178,5 +180,9 @@ gantt
 ### Wave 19 · Held: text to graph with AI
 
 - **Text to graph with AI** (X1): 0 of 7 proved
+
+### Wave 20 · Held: project home page
+
+- **Project home page** (D2): 1 of 1 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`97bbb8a`](https://github.com/rogerbucks/graph-note/commit/97bbb8a5025be3f1cea2f29873d360bc63679470) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`a3a751d`](https://github.com/rogerbucks/graph-note/commit/a3a751dc7ef49030c9f54e5e477b1d9bb40b496c) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
