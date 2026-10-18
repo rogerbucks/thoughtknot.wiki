@@ -23,7 +23,8 @@ gantt
   Wave 15 · Obsidian community release :2027-03-29, 2027-04-11
   Wave 16 · Held  whiteboard board and graph :2027-04-12, 2027-04-25
   Wave 17 · Held  whiteboard brainstorming and working together :2027-04-26, 2027-05-09
-  Roger’s held changes  after all waves :2027-05-10, 2027-05-23
+  Wave 18 · Held  Copilot Cowork skill :2027-05-10, 2027-05-23
+  Roger’s held changes  after all waves :2027-05-24, 2027-06-06
 ```
 
 | Wave | Dates | Proved | State |
@@ -34,7 +35,7 @@ gantt
 | Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 29 Oct 2026 (estimate) | 56 / 59 | 🟡 Now |
 | Wave 5 · Automated quality and releases | 30 Oct 2026 to 12 Nov 2026 (estimate) | 8 / 16 | ⏳ Later |
 | Wave 6 · Host, storage and plug-in contracts | 13 Nov 2026 to 26 Nov 2026 (estimate) | 1 / 9 | ⏳ Later |
-| Wave 7 · Language, theming and the standalone app | 27 Nov 2026 to 10 Dec 2026 (estimate) | 2 / 20 | ⏳ Later |
+| Wave 7 · Language, theming and the standalone app | 27 Nov 2026 to 10 Dec 2026 (estimate) | 3 / 20 | ⏳ Later |
 | Wave 8 · VS Code plugin | 11 Dec 2026 to 24 Dec 2026 (estimate) | 0 / 1 | ⏳ Later |
 | Wave 9 · Slice 6 the mesh | 4 Jan 2027 to 17 Jan 2027 (estimate) | 0 / 22 | ⏳ Later |
 | Wave 10 · Slice 7 clusters, lenses and process | 18 Jan 2027 to 31 Jan 2027 (estimate) | 0 / 33 | ⏳ Later |
@@ -45,7 +46,8 @@ gantt
 | Wave 15 · Obsidian community release | 29 Mar 2027 to 11 Apr 2027 (estimate) | 0 / 2 | ⏳ Later |
 | Wave 16 · Held: whiteboard board and graph | 12 Apr 2027 to 25 Apr 2027 (estimate) | 0 / 18 | ⏳ Later |
 | Wave 17 · Held: whiteboard brainstorming and working together | 26 Apr 2027 to 9 May 2027 (estimate) | 0 / 11 | ⏳ Later |
-| Roger’s held changes, after all waves | 10 May 2027 to 23 May 2027 (estimate) | — | ⏳ Later |
+| Wave 18 · Held: Copilot Cowork skill | 10 May 2027 to 23 May 2027 (estimate) | 0 / 7 | ⏳ Later |
+| Roger’s held changes, after all waves | 24 May 2027 to 6 Jun 2027 (estimate) | — | ⏳ Later |
 
 ### Wave 1 · Slice 3 finish
 
@@ -90,7 +92,7 @@ gantt
 
 ### Wave 7 · Language, theming and the standalone app
 
-- **Language, culture and direction** (G1): 0 of 11 proved
+- **Language, culture and direction** (G1): 1 of 11 proved
 - **Theming and the standard interface needs** (U1): 2 of 8 proved
 - **Standalone app** (H1): 0 of 1 proved
 
@@ -147,5 +149,9 @@ gantt
 
 - **Whiteboard: brainstorming** (B3): 0 of 5 proved
 - **Whiteboard: working together** (B4): 0 of 6 proved
+
+### Wave 18 · Held: Copilot Cowork skill
+
+- **Copilot Cowork skill** (M1): 0 of 7 proved
 ---
-_Made from `requirements/waves.json` and `requirements/workstreams.json` at [`d171bec`](https://github.com/rogerbucks/graph-note/commit/d171bec2cf836603f5f87d80401a627d049e6e12) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json` and `requirements/workstreams.json` at [`f4b16ab`](https://github.com/rogerbucks/graph-note/commit/f4b16abc8599404eac257157431fdb18b83fcc7c) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
