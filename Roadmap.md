@@ -33,6 +33,7 @@ gantt
   section Releases
   0.4.3 :milestone, 2026-10-13, 0d
   0.5.0 :milestone, 2026-10-16, 0d
+  0.6.0 :milestone, 2026-10-18, 0d
 ```
 
 | Wave | Dates | Proved | State | Releases |
@@ -40,7 +41,7 @@ gantt
 | Wave 1 · Slice 3 finish | 4 Sept 2026 to 17 Sept 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 2 · Slice 4 notes in the editor | 18 Sept 2026 to 1 Oct 2026 (estimate) | 4 / 4 | ✅ Done | — |
 | Wave 3 · Slice 4 viewer aids | 2 Oct 2026 to 15 Oct 2026 (estimate) | 6 / 6 | ✅ Done | 2 (0.4.3 to 0.4.5) |
-| Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 29 Oct 2026 (estimate) | 56 / 59 | 🟡 Now | 1 (0.5.0) |
+| Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 29 Oct 2026 (estimate) | 56 / 59 | 🟡 Now | 3 (0.5.0 to 0.6.1-nightly.20261018) |
 | Wave 5 · Automated quality and releases | 30 Oct 2026 to 12 Nov 2026 (estimate) | 9 / 17 | ⏳ Later | — |
 | Wave 6 · Host, storage and plug-in contracts | 13 Nov 2026 to 26 Nov 2026 (estimate) | 1 / 10 | ⏳ Later | — |
 | Wave 7 · Language, theming and the standalone app | 27 Nov 2026 to 10 Dec 2026 (estimate) | 3 / 20 | ⏳ Later | — |
@@ -172,4 +173,4 @@ gantt
 
 - **Copilot Cowork skill** (M1): 0 of 7 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`a10c520`](https://github.com/rogerbucks/graph-note/commit/a10c520f59cf9d68640cdf386fb11d16a91cde00) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`601a975`](https://github.com/rogerbucks/graph-note/commit/601a97594cbc2037e0eeef008c37afdd7aaf962c) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
