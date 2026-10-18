@@ -1,6 +1,6 @@
 # Ethos
 
-What Graph Note stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 13 of 22 rules checked automatically.
+What Graph Note stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 14 of 22 rules checked automatically.
 
 ## 1. Everyone can use it
 
@@ -9,7 +9,7 @@ Graph notes are for every reader, whatever their sight, hands or way of reading.
 | Rule | State | Checked by |
 |---|---|---|
 | Every view of every host meets WCAG 2.2 AA in the light and the dark theme. | ✅ Checked automatically | `wcag_aa`, `wcag_new_hosts`, `contrast_both_themes` |
-| Everything can be done with the keyboard alone. | 🟡 Being built (2 of 3 proved) | `keyboard_reach`, `keyboard_any_device`, `a11y_keyboard_auto` |
+| Everything can be done with the keyboard alone. | ✅ Checked automatically | `keyboard_reach`, `keyboard_any_device`, `a11y_keyboard_auto` |
 | Every control has a name and says its state, and every drawing has a text version. | ✅ Checked automatically | `a11y_semantics_auto`, `screen_reader_text` |
 | Motion stops when asked, colour never carries meaning alone, and text can grow to twice its size. | 🟡 Being built (3 of 4 proved) | `motion_reduced_respected`, `colour_never_alone`, `forced_colours`, `text_scaling` |
 
@@ -76,4 +76,4 @@ Anyone may fork it, change it and send their work back, and the name stays with 
 A name in the last column is a requirement in [`requirements/editor-requirements.gql`](https://github.com/rogerbucks/graph-note/blob/main/requirements/editor-requirements.gql), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`2e343db`](https://github.com/rogerbucks/graph-note/commit/2e343db0b63c39f7c88b223124e2a30fa2de3e5a) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`75fe6f4`](https://github.com/rogerbucks/graph-note/commit/75fe6f415b08e77c8c53910078aa21096257f88d) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
