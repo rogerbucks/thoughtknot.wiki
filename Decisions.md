@@ -13,4 +13,4 @@ Every question the project has answered, newest first.
 | Q-13 | Some original design decisions were not recovered and others survive only as paraphrase: do the requirements resting on them stand? | Review each of the four requirements before slice 7 starts, and until then they stand as written. | 16 Oct 2026 |
 
 ---
-_Made from `requirements/editor-requirements.gql` at [`443b393`](https://github.com/rogerbucks/graph-note/commit/443b3931f9b9f7e4cd2bdbf1aca3100af5412d9e) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.gql` at [`6b6e7c7`](https://github.com/rogerbucks/graph-note/commit/6b6e7c799bc7ed9b8e89a09951373e4be3e37fb1) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
