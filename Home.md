@@ -10,15 +10,15 @@ app**, a **VS Code plugin** and a **JavaScript library**.
 
 - **Version:** 0.6.0
 - **Now:** Wave 4 · Slice 4 finish and slice 5 (16 Oct 2026 to 29 Oct 2026)
-- **Requirements proved:** 406 of 610 ▓▓▓▓▓▓▓░░░ 67%
+- **Requirements proved:** 407 of 611 ▓▓▓▓▓▓▓░░░ 67%
 - **Questions waiting for an answer:** 8 ([Open questions](Open-questions))
 
 ## Start here
 
 - **New to Graph Note?** Read [How to use Graph Note](How-to-use-Graph-Note).
 - **Following the project?** See the [Status](Status), the [Roadmap](Roadmap) and the [Decisions](Decisions) made so far.
-- **Building it?** The repository's [README](https://github.com/rogerbucks/graph-note#readme) and
-  [CONTRIBUTING](https://github.com/rogerbucks/graph-note/blob/main/CONTRIBUTING.md) say how.
+- **Building it, or writing a plug-in?** Start at [For developers](For-developers): the architecture, plug-ins, hosts
+  and the reference.
 
-Every page of this wiki except the guide's words and the architecture page is made from the repository each time it
-changes, so the figures are always current. To change a page, change the repository.
+Every figure, list and drawing in this wiki is made from the repository each time it changes, so they are always
+current. To change a page, change the repository.
