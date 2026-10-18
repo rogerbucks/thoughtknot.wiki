@@ -198,4 +198,4 @@ gantt
 
 - **Graphs in a GitHub repository** (K1): 0 of 4 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`d77baa3`](https://github.com/rogerbucks/thoughtknot/commit/d77baa3e16942a4813668619d348be27f5478ddd) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`b229a30`](https://github.com/rogerbucks/thoughtknot/commit/b229a30536d41482e596f4f8b4d2c9c44bfc2903) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
