@@ -192,4 +192,4 @@ gantt
 
 - **Developer site** (D3): 0 of 1 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`457bd61`](https://github.com/rogerbucks/thoughtknot/commit/457bd61450fe03408b5168c1298b3fbded073d6d) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`9248107`](https://github.com/rogerbucks/thoughtknot/commit/92481070bfcf2b5ac906ba4c2ae6c12a887b29e2) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
