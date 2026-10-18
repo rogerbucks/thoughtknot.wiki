@@ -76,4 +76,4 @@ Anyone may fork it, change it and send their work back, and the name stays with 
 A name in the last column is a requirement in [`requirements/editor-requirements.gql`](https://github.com/rogerbucks/graph-note/blob/main/requirements/editor-requirements.gql), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`a3a751d`](https://github.com/rogerbucks/graph-note/commit/a3a751dc7ef49030c9f54e5e477b1d9bb40b496c) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`e244fcc`](https://github.com/rogerbucks/graph-note/commit/e244fcc3ef2c616694a545fa2be382b0b9cef1d8) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
