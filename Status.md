@@ -2,14 +2,14 @@
 
 - **Version:** 0.6.0
 - **Now:** Wave 4 · Slice 4 finish and slice 5 (16 Oct 2026 to 29 Oct 2026)
-- **Requirements proved:** 409 of 617 ▓▓▓▓▓▓▓░░░ 66%
+- **Requirements proved:** 410 of 618 ▓▓▓▓▓▓▓░░░ 66%
 - **Questions waiting for an answer:** 8 ([Open questions](Open-questions))
 
 ## By slice
 
 | Slice | Proved | Progress |
 |---|---|---|
-| 1 | 122 / 122 | ▓▓▓▓▓▓▓▓▓▓ 100% |
+| 1 | 123 / 123 | ▓▓▓▓▓▓▓▓▓▓ 100% |
 | 2 | 73 / 73 | ▓▓▓▓▓▓▓▓▓▓ 100% |
 | 3 | 125 / 127 | ▓▓▓▓▓▓▓▓▓▓ 98% |
 | 4 | 67 / 67 | ▓▓▓▓▓▓▓▓▓▓ 100% |
@@ -23,4 +23,4 @@
 A requirement is **proved** when every test it names is written and passing in CI. Each requirement, with its build status, is tracked on the [requirements project](https://github.com/rogerbucks/thoughtknot/projects).
 
 ---
-_Made from `requirements/editor-requirements.gql` at [`000714f`](https://github.com/rogerbucks/thoughtknot/commit/000714fffa584d34445ea9c1f9d579c307805bb5) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.gql` at [`d1d241e`](https://github.com/rogerbucks/thoughtknot/commit/d1d241e84e5813a46cf54147d8edd0496c73258b) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
