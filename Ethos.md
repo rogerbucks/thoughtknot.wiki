@@ -1,6 +1,6 @@
 # Ethos
 
-What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 14 of 22 rules checked automatically.
+What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 15 of 23 rules checked automatically.
 
 ## 1. Everyone can use it
 
@@ -27,11 +27,12 @@ A reader should never have to read in a language, a direction or a format that i
 
 ## 3. Plain words
 
-If a reader has to stop and decode a message, the message has failed.
+If a reader has to stop and decode a message, the message has failed. Every word is written so a reader with ADHD can scan it: in the app, in the documents and in the code.
 
 | Rule | State | Checked by |
 |---|---|---|
 | What the user reads keeps to a reading grade of 9, sentences of 25 words or fewer, and no jargon. | ✅ Checked automatically | `ux_copy_auto` |
+| Every document and code comment uses short sentences, short paragraphs, headings to scan by and no filler words. A file never gets worse, and a new file starts clean. | ✅ Checked automatically | `plain_docs_auto` |
 | UK spelling in code, comments, messages and the interface. | 👤 Checked by a person | Reviewed in each pull request (CONTRIBUTING.md). |
 
 ## 4. Your notes stay yours
@@ -76,4 +77,4 @@ Anyone may fork it, change it and send their work back, and the name stays with 
 A name in the last column is a requirement in [`requirements/editor-requirements.gql`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.gql), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`06ace93`](https://github.com/rogerbucks/thoughtknot/commit/06ace93f2c7f207dd6926dc27d9b99323d473411) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`000714f`](https://github.com/rogerbucks/thoughtknot/commit/000714fffa584d34445ea9c1f9d579c307805bb5) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

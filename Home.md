@@ -3,14 +3,18 @@
 ThoughtKnot draws the graphs written in your notes, and lets you change them by typing or by tapping and dragging the
 drawing. It works on desktop and phone, and offline.
 
-It is being built as one product with four ways in: an **Obsidian plugin** (available now, in testing), a **standalone
-app**, a **VS Code plugin** and a **JavaScript library**.
+It is being built as one product with four ways in:
+
+- an **Obsidian plugin** (available now, in testing);
+- a **standalone app**;
+- a **VS Code plugin**;
+- a **JavaScript library**.
 
 ## Where things stand
 
 - **Version:** 0.6.0
 - **Now:** Wave 4 · Slice 4 finish and slice 5 (16 Oct 2026 to 29 Oct 2026)
-- **Requirements proved:** 408 of 616 ▓▓▓▓▓▓▓░░░ 66%
+- **Requirements proved:** 409 of 617 ▓▓▓▓▓▓▓░░░ 66%
 - **Questions waiting for an answer:** 8 ([Open questions](Open-questions))
 
 ## Start here
