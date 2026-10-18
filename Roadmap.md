@@ -44,7 +44,7 @@ gantt
 | Wave 3 · Slice 4 viewer aids | 2 Oct 2026 to 15 Oct 2026 (estimate) | 6 / 6 | ✅ Done | 2 (0.4.3 to 0.4.5) |
 | Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 29 Oct 2026 (estimate) | 56 / 59 | 🟡 Now | 2 (0.5.0 to 0.6.0) |
 | Wave 5 · Automated quality and releases | 30 Oct 2026 to 12 Nov 2026 (estimate) | 10 / 18 | ⏳ Later | — |
-| Wave 6 · Host, storage and plug-in contracts | 13 Nov 2026 to 26 Nov 2026 (estimate) | 1 / 10 | ⏳ Later | — |
+| Wave 6 · Host, storage and plug-in contracts | 13 Nov 2026 to 26 Nov 2026 (estimate) | 1 / 11 | ⏳ Later | — |
 | Wave 7 · Language, theming and the standalone app | 27 Nov 2026 to 10 Dec 2026 (estimate) | 3 / 20 | ⏳ Later | — |
 | Wave 8 · VS Code plugin | 11 Dec 2026 to 24 Dec 2026 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 9 · Slice 6 the mesh | 4 Jan 2027 to 17 Jan 2027 (estimate) | 0 / 22 | ⏳ Later | — |
@@ -103,7 +103,7 @@ gantt
 
 ### Wave 6 · Host, storage and plug-in contracts
 
-- **Layer and contract tests, and tests picked by imports** (T1): 1 of 3 proved
+- **Layer and contract tests, and tests picked by imports** (T1): 1 of 4 proved
 - **Host and storage contracts** (L1): 0 of 2 proved
 - **Plug-in interface** (P1): 0 of 5 proved
 
@@ -179,4 +179,4 @@ gantt
 
 - **Text to graph with AI** (X1): 0 of 7 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`e38cbe1`](https://github.com/rogerbucks/graph-note/commit/e38cbe1323d318aed2f349dabe92520948203e8f) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`11f4b25`](https://github.com/rogerbucks/graph-note/commit/11f4b2576c714d62e797c320e368d699aabbc5bc) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
