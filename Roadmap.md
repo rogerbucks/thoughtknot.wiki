@@ -32,7 +32,8 @@ gantt
   Wave 19 · Held  text to graph with AI :2027-05-24, 2027-06-06
   Wave 20 · Held  project home page :done, 2027-06-07, 2027-06-20
   Wave 21 · Held  developer site :2027-06-21, 2027-07-04
-  Roger’s held changes  after all waves :2027-07-05, 2027-07-18
+  Wave 22 · Held  graphs in a GitHub repository :2027-07-05, 2027-07-18
+  Roger’s held changes  after all waves :2027-07-19, 2027-08-01
   section Releases
   0.4.3 :milestone, 2026-10-13, 0d
   0.5.0 :milestone, 2026-10-16, 0d
@@ -62,7 +63,8 @@ gantt
 | Wave 19 · Held: text to graph with AI | 24 May 2027 to 6 Jun 2027 (estimate) | 0 / 7 | ⏳ Later | — |
 | Wave 20 · Held: project home page | 7 Jun 2027 to 20 Jun 2027 (estimate) | 1 / 1 | ✅ Done | — |
 | Wave 21 · Held: developer site | 21 Jun 2027 to 4 Jul 2027 (estimate) | 0 / 1 | ⏳ Later | — |
-| Roger’s held changes, after all waves | 5 Jul 2027 to 18 Jul 2027 (estimate) | — | ⏳ Later | — |
+| Wave 22 · Held: graphs in a GitHub repository | 5 Jul 2027 to 18 Jul 2027 (estimate) | 0 / 4 | ⏳ Later | — |
+| Roger’s held changes, after all waves | 19 Jul 2027 to 1 Aug 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
 
@@ -191,5 +193,9 @@ gantt
 ### Wave 21 · Held: developer site
 
 - **Developer site** (D3): 0 of 1 proved
+
+### Wave 22 · Held: graphs in a GitHub repository
+
+- **Graphs in a GitHub repository** (K1): 0 of 4 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`9248107`](https://github.com/rogerbucks/thoughtknot/commit/92481070bfcf2b5ac906ba4c2ae6c12a887b29e2) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`513c6ba`](https://github.com/rogerbucks/thoughtknot/commit/513c6bac533de9557df7d4943a117f10766b123b) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
