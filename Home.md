@@ -12,9 +12,9 @@ It is being built as one product with four ways in:
 
 ## Where things stand
 
-- **Version:** 0.6.0
+- **Version:** 0.7.0
 - **Now:** Wave 4 · Slice 4 finish and slice 5 (16 Oct 2026 to 29 Oct 2026)
-- **Requirements proved:** 410 of 618 ▓▓▓▓▓▓▓░░░ 66%
+- **Requirements proved:** 412 of 618 ▓▓▓▓▓▓▓░░░ 67%
 - **Questions waiting for an answer:** 8 ([Open questions](Open-questions))
 
 ## Start here
