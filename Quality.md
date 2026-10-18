@@ -15,4 +15,4 @@ The figures every release is held to. A release that does worse on any of them f
 Measured on 9 Oct 2026.
 
 ---
-_Made from `quality/baseline.json` at [`b91310c`](https://github.com/rogerbucks/graph-note/commit/b91310ccd5bdd64ff6aee7407ede8dd774e2a97b) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `quality/baseline.json` at [`1ff5c73`](https://github.com/rogerbucks/graph-note/commit/1ff5c73e1f8b32e150434a61bd37d69d093fc5fe) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

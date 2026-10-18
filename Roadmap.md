@@ -29,7 +29,8 @@ gantt
   Wave 16 · Held  whiteboard board and graph :2027-04-12, 2027-04-25
   Wave 17 · Held  whiteboard brainstorming and working together :2027-04-26, 2027-05-09
   Wave 18 · Held  Copilot Cowork skill :2027-05-10, 2027-05-23
-  Roger’s held changes  after all waves :2027-05-24, 2027-06-06
+  Wave 19 · Held  text to graph with AI :2027-05-24, 2027-06-06
+  Roger’s held changes  after all waves :2027-06-07, 2027-06-20
   section Releases
   0.4.3 :milestone, 2026-10-13, 0d
   0.5.0 :milestone, 2026-10-16, 0d
@@ -56,7 +57,8 @@ gantt
 | Wave 16 · Held: whiteboard board and graph | 12 Apr 2027 to 25 Apr 2027 (estimate) | 0 / 18 | ⏳ Later | — |
 | Wave 17 · Held: whiteboard brainstorming and working together | 26 Apr 2027 to 9 May 2027 (estimate) | 0 / 11 | ⏳ Later | — |
 | Wave 18 · Held: Copilot Cowork skill | 10 May 2027 to 23 May 2027 (estimate) | 0 / 7 | ⏳ Later | — |
-| Roger’s held changes, after all waves | 24 May 2027 to 6 Jun 2027 (estimate) | — | ⏳ Later | — |
+| Wave 19 · Held: text to graph with AI | 24 May 2027 to 6 Jun 2027 (estimate) | 0 / 7 | ⏳ Later | — |
+| Roger’s held changes, after all waves | 7 Jun 2027 to 20 Jun 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
 
@@ -172,5 +174,9 @@ gantt
 ### Wave 18 · Held: Copilot Cowork skill
 
 - **Copilot Cowork skill** (M1): 0 of 7 proved
+
+### Wave 19 · Held: text to graph with AI
+
+- **Text to graph with AI** (X1): 0 of 7 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`b91310c`](https://github.com/rogerbucks/graph-note/commit/b91310ccd5bdd64ff6aee7407ede8dd774e2a97b) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`1ff5c73`](https://github.com/rogerbucks/graph-note/commit/1ff5c73e1f8b32e150434a61bd37d69d093fc5fe) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
