@@ -173,4 +173,4 @@ gantt
 
 - **Copilot Cowork skill** (M1): 0 of 7 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`6508630`](https://github.com/rogerbucks/graph-note/commit/65086306a87855450349dbf34d5478514c883412) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`c62453c`](https://github.com/rogerbucks/graph-note/commit/c62453cbb40342291c609c29642d47ffa38756b1) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
