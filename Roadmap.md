@@ -179,4 +179,4 @@ gantt
 
 - **Text to graph with AI** (X1): 0 of 7 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`2e1beba`](https://github.com/rogerbucks/graph-note/commit/2e1bebaf51e40c8864bbab044beeb083f6141964) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`2e343db`](https://github.com/rogerbucks/graph-note/commit/2e343db0b63c39f7c88b223124e2a30fa2de3e5a) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
