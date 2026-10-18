@@ -1,17 +1,21 @@
 # Roadmap
 
-The order the work is planned in. Dates marked as estimates are plans, not promises.
+The order the work is planned in, clustered into phases: shipped, now, the next 2 waves, later, and held. Diamonds mark the first release of each minor version. Dates marked as estimates are plans, not promises.
 
 ```mermaid
 gantt
   dateFormat YYYY-MM-DD
   axisFormat %d %b
+  section Shipped
   Wave 1 · Slice 3 finish :done, 2026-09-04, 2026-09-17
   Wave 2 · Slice 4 notes in the editor :done, 2026-09-18, 2026-10-01
   Wave 3 · Slice 4 viewer aids :done, 2026-10-02, 2026-10-15
+  section Now
   Wave 4 · Slice 4 finish and slice 5 :active, 2026-10-16, 2026-10-29
+  section Next
   Wave 5 · Automated quality and releases :2026-10-30, 2026-11-12
   Wave 6 · Host  storage and plug-in contracts :2026-11-13, 2026-11-26
+  section Later
   Wave 7 · Language  theming and the standalone app :2026-11-27, 2026-12-10
   Wave 8 · VS Code plugin :2026-12-11, 2026-12-24
   Wave 9 · Slice 6 the mesh :2027-01-04, 2027-01-17
@@ -21,33 +25,39 @@ gantt
   Wave 13 · Slice 9 store  sync and network :2027-03-01, 2027-03-14
   Wave 14 · Slice 9 web  corporate and iOS :2027-03-15, 2027-03-28
   Wave 15 · Obsidian community release :2027-03-29, 2027-04-11
+  section Held
   Wave 16 · Held  whiteboard board and graph :2027-04-12, 2027-04-25
   Wave 17 · Held  whiteboard brainstorming and working together :2027-04-26, 2027-05-09
   Wave 18 · Held  Copilot Cowork skill :2027-05-10, 2027-05-23
   Roger’s held changes  after all waves :2027-05-24, 2027-06-06
+  section Releases
+  0.4.3 :milestone, 2026-10-13, 0d
+  0.5.0 :milestone, 2026-10-16, 0d
 ```
 
-| Wave | Dates | Proved | State |
-|---|---|---|---|
-| Wave 1 · Slice 3 finish | 4 Sept 2026 to 17 Sept 2026 (estimate) | 27 / 27 | ✅ Done |
-| Wave 2 · Slice 4 notes in the editor | 18 Sept 2026 to 1 Oct 2026 (estimate) | 4 / 4 | ✅ Done |
-| Wave 3 · Slice 4 viewer aids | 2 Oct 2026 to 15 Oct 2026 (estimate) | 6 / 6 | ✅ Done |
-| Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 29 Oct 2026 (estimate) | 56 / 59 | 🟡 Now |
-| Wave 5 · Automated quality and releases | 30 Oct 2026 to 12 Nov 2026 (estimate) | 8 / 16 | ⏳ Later |
-| Wave 6 · Host, storage and plug-in contracts | 13 Nov 2026 to 26 Nov 2026 (estimate) | 1 / 10 | ⏳ Later |
-| Wave 7 · Language, theming and the standalone app | 27 Nov 2026 to 10 Dec 2026 (estimate) | 3 / 20 | ⏳ Later |
-| Wave 8 · VS Code plugin | 11 Dec 2026 to 24 Dec 2026 (estimate) | 0 / 1 | ⏳ Later |
-| Wave 9 · Slice 6 the mesh | 4 Jan 2027 to 17 Jan 2027 (estimate) | 0 / 22 | ⏳ Later |
-| Wave 10 · Slice 7 clusters, lenses and process | 18 Jan 2027 to 31 Jan 2027 (estimate) | 0 / 33 | ⏳ Later |
-| Wave 11 · Slice 8 permissions, AI and export | 1 Feb 2027 to 14 Feb 2027 (estimate) | 0 / 21 | ⏳ Later |
-| Wave 12 · Slice 8 runs, drawing and profiles | 15 Feb 2027 to 28 Feb 2027 (estimate) | 0 / 27 | ⏳ Later |
-| Wave 13 · Slice 9 store, sync and network | 1 Mar 2027 to 14 Mar 2027 (estimate) | 0 / 6 | ⏳ Later |
-| Wave 14 · Slice 9 web, corporate and iOS | 15 Mar 2027 to 28 Mar 2027 (estimate) | 0 / 9 | ⏳ Later |
-| Wave 15 · Obsidian community release | 29 Mar 2027 to 11 Apr 2027 (estimate) | 0 / 2 | ⏳ Later |
-| Wave 16 · Held: whiteboard board and graph | 12 Apr 2027 to 25 Apr 2027 (estimate) | 0 / 18 | ⏳ Later |
-| Wave 17 · Held: whiteboard brainstorming and working together | 26 Apr 2027 to 9 May 2027 (estimate) | 0 / 11 | ⏳ Later |
-| Wave 18 · Held: Copilot Cowork skill | 10 May 2027 to 23 May 2027 (estimate) | 0 / 7 | ⏳ Later |
-| Roger’s held changes, after all waves | 24 May 2027 to 6 Jun 2027 (estimate) | — | ⏳ Later |
+| Wave | Dates | Proved | State | Releases |
+|---|---|---|---|---|
+| Wave 1 · Slice 3 finish | 4 Sept 2026 to 17 Sept 2026 (estimate) | 27 / 27 | ✅ Done | — |
+| Wave 2 · Slice 4 notes in the editor | 18 Sept 2026 to 1 Oct 2026 (estimate) | 4 / 4 | ✅ Done | — |
+| Wave 3 · Slice 4 viewer aids | 2 Oct 2026 to 15 Oct 2026 (estimate) | 6 / 6 | ✅ Done | 2 (0.4.3 to 0.4.5) |
+| Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 29 Oct 2026 (estimate) | 56 / 59 | 🟡 Now | 1 (0.5.0) |
+| Wave 5 · Automated quality and releases | 30 Oct 2026 to 12 Nov 2026 (estimate) | 8 / 16 | ⏳ Later | — |
+| Wave 6 · Host, storage and plug-in contracts | 13 Nov 2026 to 26 Nov 2026 (estimate) | 1 / 10 | ⏳ Later | — |
+| Wave 7 · Language, theming and the standalone app | 27 Nov 2026 to 10 Dec 2026 (estimate) | 3 / 20 | ⏳ Later | — |
+| Wave 8 · VS Code plugin | 11 Dec 2026 to 24 Dec 2026 (estimate) | 0 / 1 | ⏳ Later | — |
+| Wave 9 · Slice 6 the mesh | 4 Jan 2027 to 17 Jan 2027 (estimate) | 0 / 22 | ⏳ Later | — |
+| Wave 10 · Slice 7 clusters, lenses and process | 18 Jan 2027 to 31 Jan 2027 (estimate) | 0 / 33 | ⏳ Later | — |
+| Wave 11 · Slice 8 permissions, AI and export | 1 Feb 2027 to 14 Feb 2027 (estimate) | 0 / 21 | ⏳ Later | — |
+| Wave 12 · Slice 8 runs, drawing and profiles | 15 Feb 2027 to 28 Feb 2027 (estimate) | 0 / 27 | ⏳ Later | — |
+| Wave 13 · Slice 9 store, sync and network | 1 Mar 2027 to 14 Mar 2027 (estimate) | 0 / 6 | ⏳ Later | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 15 Mar 2027 to 28 Mar 2027 (estimate) | 0 / 9 | ⏳ Later | — |
+| Wave 15 · Obsidian community release | 29 Mar 2027 to 11 Apr 2027 (estimate) | 0 / 2 | ⏳ Later | — |
+| Wave 16 · Held: whiteboard board and graph | 12 Apr 2027 to 25 Apr 2027 (estimate) | 0 / 18 | ⏳ Later | — |
+| Wave 17 · Held: whiteboard brainstorming and working together | 26 Apr 2027 to 9 May 2027 (estimate) | 0 / 11 | ⏳ Later | — |
+| Wave 18 · Held: Copilot Cowork skill | 10 May 2027 to 23 May 2027 (estimate) | 0 / 7 | ⏳ Later | — |
+| Roger’s held changes, after all waves | 24 May 2027 to 6 Jun 2027 (estimate) | — | ⏳ Later | — |
+
+## Shipped
 
 ### Wave 1 · Slice 3 finish
 
@@ -61,6 +71,8 @@ gantt
 ### Wave 3 · Slice 4 viewer aids
 
 - **Viewer aids** (W15): 6 of 6 proved
+
+## Now
 
 ### Wave 4 · Slice 4 finish and slice 5
 
@@ -77,6 +89,8 @@ gantt
 - **Links, attachments and rich details** (W7): 11 of 12 proved
 - **Sources, steps and views across notes** (W10): 8 of 10 proved
 
+## Next
+
 ### Wave 5 · Automated quality and releases
 
 - **Changes view and pull request review** (V1): 2 of 2 proved
@@ -89,6 +103,8 @@ gantt
 - **Layer and contract tests, and tests picked by imports** (T1): 1 of 3 proved
 - **Host and storage contracts** (L1): 0 of 2 proved
 - **Plug-in interface** (P1): 0 of 5 proved
+
+## Later
 
 ### Wave 7 · Language, theming and the standalone app
 
@@ -140,6 +156,8 @@ gantt
 
 - **Obsidian community release** (R2): 0 of 2 proved
 
+## Held
+
 ### Wave 16 · Held: whiteboard board and graph
 
 - **Whiteboard: the board** (B1): 0 of 10 proved
@@ -154,4 +172,4 @@ gantt
 
 - **Copilot Cowork skill** (M1): 0 of 7 proved
 ---
-_Made from `requirements/waves.json` and `requirements/workstreams.json` at [`443b393`](https://github.com/rogerbucks/graph-note/commit/443b3931f9b9f7e4cd2bdbf1aca3100af5412d9e) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`98ba405`](https://github.com/rogerbucks/graph-note/commit/98ba40589bd9711b5f6c58d27931c78b7a7fca74) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
