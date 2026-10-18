@@ -1,6 +1,6 @@
 # Quality
 
-The figures every release is held to. A release that does worse on any of them fails, unless the reason is written down in [`quality/accepted.json`](https://github.com/rogerbucks/graph-note/blob/main/quality/accepted.json).
+The figures every release is held to. A release that does worse on any of them fails, unless the reason is written down in [`quality/accepted.json`](https://github.com/rogerbucks/thoughtknot/blob/main/quality/accepted.json).
 
 | Measure | Figure | What it means |
 |---|---|---|
@@ -15,4 +15,4 @@ The figures every release is held to. A release that does worse on any of them f
 Measured on 9 Oct 2026.
 
 ---
-_Made from `quality/baseline.json` at [`3ad4215`](https://github.com/rogerbucks/graph-note/commit/3ad42151fc6ac64883c7b38af2d609cc2e52ee02) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `quality/baseline.json` at [`f68005e`](https://github.com/rogerbucks/thoughtknot/commit/f68005e3b49050148a34e65c6ee58f0b9d5c03b6) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

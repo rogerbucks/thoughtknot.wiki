@@ -3,7 +3,7 @@
 A plug-in adds something to ThoughtKnot through one typed, versioned interface. The built-in exports use the same
 interface, so a plug-in is never second class.
 
-> This page describes **main**, which the nightly build is made from. The latest release is **[0.6.0](https://github.com/rogerbucks/graph-note/releases/tag/0.6.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
+> This page describes **main**, which the nightly build is made from. The latest release is **[0.6.0](https://github.com/rogerbucks/thoughtknot/releases/tag/0.6.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
 
 ## How it fits
 

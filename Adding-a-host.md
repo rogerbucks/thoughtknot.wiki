@@ -4,7 +4,7 @@ A host is an app the editor is shown in: Obsidian, the browser editor from Claud
 and VS Code. The editor draws everything itself with the web page. A host gives only the few things that it alone
 decides, through one interface, `DisplayHost`.
 
-> This page describes **main**, which the nightly build is made from. The latest release is **[0.6.0](https://github.com/rogerbucks/graph-note/releases/tag/0.6.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
+> This page describes **main**, which the nightly build is made from. The latest release is **[0.6.0](https://github.com/rogerbucks/thoughtknot/releases/tag/0.6.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
 
 ## How it fits
 
@@ -25,7 +25,7 @@ The interface is at contract version `3`. The version changes with every change 
 ## What a host gives
 
 Read from
-[`packages/core/src/display/host.ts`](https://github.com/rogerbucks/graph-note/blob/main/packages/core/src/display/host.ts):
+[`packages/core/src/display/host.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/src/display/host.ts):
 
 | Member | | What it is for |
 |---|---|---|
@@ -38,9 +38,9 @@ Read from
 | `direction` | Optional | The direction the host reads in, when it sets one of its own (editor spec §42, rtl_mirrors). Not set: the direction of its language, so an Arabic or Hebrew host mirrors the interface with no word from it. |
 
 Obsidian's adapter is the shortest example:
-[`packages/obsidian/src/display-host.ts`](https://github.com/rogerbucks/graph-note/blob/main/packages/obsidian/src/display-host.ts).
+[`packages/obsidian/src/display-host.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/obsidian/src/display-host.ts).
 The browser editor's is
-[`packages/claude-code/page/browser-host.ts`](https://github.com/rogerbucks/graph-note/blob/main/packages/claude-code/page/browser-host.ts).
+[`packages/claude-code/page/browser-host.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/claude-code/page/browser-host.ts).
 
 ## Check your host
 

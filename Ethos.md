@@ -73,7 +73,7 @@ Anyone may fork it, change it and send their work back, and the name stays with 
 | Everyone who takes part is treated with respect, and a problem can be reported in private (CODE_OF_CONDUCT.md). | ✅ Checked automatically | `community_files` |
 | Every commit in a pull request is signed off, saying its author may send it under the licence. | 👤 Checked by a person | A box on the pull request template; an automatic check on each commit is the next step. |
 
-A name in the last column is a requirement in [`requirements/editor-requirements.gql`](https://github.com/rogerbucks/graph-note/blob/main/requirements/editor-requirements.gql), proved by the tests it names.
+A name in the last column is a requirement in [`requirements/editor-requirements.gql`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.gql), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`3ad4215`](https://github.com/rogerbucks/graph-note/commit/3ad42151fc6ac64883c7b38af2d609cc2e52ee02) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`f68005e`](https://github.com/rogerbucks/thoughtknot/commit/f68005e3b49050148a34e65c6ee58f0b9d5c03b6) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

@@ -3,12 +3,12 @@
 ThoughtKnot is built in layers. Each layer only uses the ones below it, so a new app can be added on top without
 changing what is underneath.
 
-> This page describes **main**, which the nightly build is made from. The latest release is **[0.6.0](https://github.com/rogerbucks/graph-note/releases/tag/0.6.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
+> This page describes **main**, which the nightly build is made from. The latest release is **[0.6.0](https://github.com/rogerbucks/thoughtknot/releases/tag/0.6.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
 
 ## The layers
 
 The drawing is made from
-[`requirements/architecture.gql`](https://github.com/rogerbucks/graph-note/blob/main/requirements/architecture.gql), a
+[`requirements/architecture.gql`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/architecture.gql), a
 graph note kept in the repository. Each box is a part, and each six-sided box is an interface between layers. A dashed
 box is planned.
 
@@ -56,11 +56,11 @@ flowchart TB
 
 | Layer | What it does | Parts |
 |---|---|---|
-| **Plug-ins** | Add exports, theme colours and, later, diagram types, steps, storage and AI providers, through one checked interface. | [Built-in data exports](https://github.com/rogerbucks/graph-note/blob/main/packages/core/GUIDE.md) |
-| **Apps** | Put the editor where people work, each through a small adapter of its own. | [Obsidian plugin](https://github.com/rogerbucks/graph-note/blob/main/packages/obsidian/GUIDE.md)<br/>[Browser editor, from Claude Code](https://github.com/rogerbucks/graph-note/blob/main/packages/claude-code/GUIDE.md)<br/>Standalone app (Tauri) (⏳ Planned, `standalone_app`)<br/>VS Code plugin (⏳ Planned, `vscode_plugin`) |
-| **Display layer** | Draws the card, the details and the forms with the web page alone, the same in every app. | [Display layer](https://github.com/rogerbucks/graph-note/blob/main/packages/core/GUIDE.md) |
-| **Core** | Works out what to draw, the problems and their fixes, and every edit, with no app inside. | [Core](https://github.com/rogerbucks/graph-note/blob/main/packages/core/GUIDE.md) |
-| **Graph format library** | Reads a graph written in a note and checks it against the rules, in JavaScript and Python. | [Graph format library (JavaScript)](https://github.com/rogerbucks/graph-note/blob/main/packages/graph-spec/GUIDE.md)<br/>[Graph format library (Python)](https://github.com/rogerbucks/graph-note/blob/main/python/graph_spec/GUIDE.md) |
+| **Plug-ins** | Add exports, theme colours and, later, diagram types, steps, storage and AI providers, through one checked interface. | [Built-in data exports](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
+| **Apps** | Put the editor where people work, each through a small adapter of its own. | [Obsidian plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/obsidian/GUIDE.md)<br/>[Browser editor, from Claude Code](https://github.com/rogerbucks/thoughtknot/blob/main/packages/claude-code/GUIDE.md)<br/>Standalone app (Tauri) (⏳ Planned, `standalone_app`)<br/>VS Code plugin (⏳ Planned, `vscode_plugin`) |
+| **Display layer** | Draws the card, the details and the forms with the web page alone, the same in every app. | [Display layer](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
+| **Core** | Works out what to draw, the problems and their fixes, and every edit, with no app inside. | [Core](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
+| **Graph format library** | Reads a graph written in a note and checks it against the rules, in JavaScript and Python. | [Graph format library (JavaScript)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/graph-spec/GUIDE.md)<br/>[Graph format library (Python)](https://github.com/rogerbucks/thoughtknot/blob/main/python/graph_spec/GUIDE.md) |
 
 ## The interfaces
 
@@ -69,10 +69,10 @@ passes, it fits.
 
 | Interface | Where it is defined | Requirements |
 |---|---|---|
-| [Host interface (DisplayHost)](Adding-a-host) | [`packages/core/src/display/host.ts`](https://github.com/rogerbucks/graph-note/blob/main/packages/core/src/display/host.ts)<br/>checks: [`packages/core/src/display/host-contract.ts`](https://github.com/rogerbucks/graph-note/blob/main/packages/core/src/display/host-contract.ts) | 🟡 `host_contract_published`<br/>🟡 `hosts_pass_contract` |
-| [Plug-in interface](Writing-a-plug-in) | [`packages/core/src/plugins.ts`](https://github.com/rogerbucks/graph-note/blob/main/packages/core/src/plugins.ts)<br/>checks: [`packages/core/src/plugins-contract.ts`](https://github.com/rogerbucks/graph-note/blob/main/packages/core/src/plugins-contract.ts) | 🟡 `plugin_interface`<br/>🟡 `plugin_manifest_limits`<br/>🟡 `plugin_contract_suites`<br/>🟡 `plugin_theme_tokens` |
+| [Host interface (DisplayHost)](Adding-a-host) | [`packages/core/src/display/host.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/src/display/host.ts)<br/>checks: [`packages/core/src/display/host-contract.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/src/display/host-contract.ts) | 🟡 `host_contract_published`<br/>🟡 `hosts_pass_contract` |
+| [Plug-in interface](Writing-a-plug-in) | [`packages/core/src/plugins.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/src/plugins.ts)<br/>checks: [`packages/core/src/plugins-contract.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/src/plugins-contract.ts) | 🟡 `plugin_interface`<br/>🟡 `plugin_manifest_limits`<br/>🟡 `plugin_contract_suites`<br/>🟡 `plugin_theme_tokens` |
 | Storage interface | Not written yet | ⏳ `storage_contract` |
-| [Problems and fixes (Language Server Protocol shapes)](Developer-reference) | [`packages/graph-spec/src/reader/problem-codes.json`](https://github.com/rogerbucks/graph-note/blob/main/packages/graph-spec/src/reader/problem-codes.json) | ✅ `lsp_shapes`<br/>🟡 `problem_codes` |
+| [Problems and fixes (Language Server Protocol shapes)](Developer-reference) | [`packages/graph-spec/src/reader/problem-codes.json`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/graph-spec/src/reader/problem-codes.json) | ✅ `lsp_shapes`<br/>🟡 `problem_codes` |
 
 ## How a note becomes a drawing
 
