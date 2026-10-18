@@ -1,6 +1,6 @@
 # Developer reference
 
-> This page describes **main**, which the nightly build is made from. The latest release is **[0.6.0](https://github.com/rogerbucks/thoughtknot/releases/tag/0.6.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
+> This page describes **main**, which the nightly build is made from. The latest release is **[0.7.0](https://github.com/rogerbucks/thoughtknot/releases/tag/0.7.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
 
 The numbers and lists a plug-in, a host or a tool that reads graph notes is built against.
 
@@ -72,4 +72,4 @@ A graph can name one in its first line, such as `// graph: reader · schema deci
 | `decision@1` | The standard schema for a decision: a question, the options that answer it, and the reasons for and against each. |
 
 ---
-_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`08527d7`](https://github.com/rogerbucks/thoughtknot/commit/08527d7477e6c5ade598e10e7ac6b350b4c98dac) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`91090ed`](https://github.com/rogerbucks/thoughtknot/commit/91090ed711ac8ba3636c2a4bc134e126558236ee) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

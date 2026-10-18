@@ -3,7 +3,7 @@
 ThoughtKnot is built in layers. Each layer only uses the ones below it, so a new app can be added on top without
 changing what is underneath.
 
-> This page describes **main**, which the nightly build is made from. The latest release is **[0.6.0](https://github.com/rogerbucks/thoughtknot/releases/tag/0.6.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
+> This page describes **main**, which the nightly build is made from. The latest release is **[0.7.0](https://github.com/rogerbucks/thoughtknot/releases/tag/0.7.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
 
 ## The layers
 
