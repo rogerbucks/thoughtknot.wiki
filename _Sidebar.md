@@ -1,7 +1,7 @@
 **[Home](Home)**
 
 **Using it**
-- [How to use Graph Note](How-to-use-Graph-Note)
+- [How to use ThoughtKnot](How-to-use-ThoughtKnot)
 
 **The project**
 - [Ethos](Ethos)

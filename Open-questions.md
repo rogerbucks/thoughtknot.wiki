@@ -23,4 +23,4 @@ Questions still waiting for an answer, by the slice that needs them first.
 - **Q-11** How is the CRDT interface designed for several editors on desktop and phone, and how does the canonical text map to the Automerge document?
 
 ---
-_Made from `requirements/editor-requirements.gql` at [`470939d`](https://github.com/rogerbucks/graph-note/commit/470939d6cee3af09f55628f13482e23b42f057d9) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.gql` at [`3ad4215`](https://github.com/rogerbucks/graph-note/commit/3ad42151fc6ac64883c7b38af2d609cc2e52ee02) on 18 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
