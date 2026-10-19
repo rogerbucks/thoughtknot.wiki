@@ -31,7 +31,7 @@ The [Roadmap](Roadmap) shows when each part lands.
 
 - **Version:** 0.7.1
 - **Now:** Wave 4 · Slice 4 finish and slice 5 (16 Oct 2026 to 29 Oct 2026)
-- **Requirements proved:** 415 of 629 ▓▓▓▓▓▓▓░░░ 66%
+- **Requirements proved:** 416 of 629 ▓▓▓▓▓▓▓░░░ 66%
 - **Questions waiting for an answer:** 7 ([Open questions](Open-questions))
 
 ## Start here
