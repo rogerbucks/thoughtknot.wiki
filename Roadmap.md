@@ -59,7 +59,7 @@ gantt
 | Wave 12 · Slice 8 runs, drawing and profiles | 15 Feb 2027 to 28 Feb 2027 (estimate) | 0 / 27 | ⏳ Later | — |
 | Wave 13 · Slice 9 store, sync and network | 1 Mar 2027 to 14 Mar 2027 (estimate) | 0 / 6 | ⏳ Later | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 15 Mar 2027 to 28 Mar 2027 (estimate) | 0 / 9 | ⏳ Later | — |
-| Wave 15 · Obsidian community release | 29 Mar 2027 to 11 Apr 2027 (estimate) | 0 / 2 | ⏳ Later | — |
+| Wave 15 · Obsidian community release | 29 Mar 2027 to 11 Apr 2027 (estimate) | 1 / 2 | ⏳ Later | — |
 | Wave 16 · Held: whiteboard board and graph | 12 Apr 2027 to 25 Apr 2027 (estimate) | 0 / 18 | ⏳ Later | — |
 | Wave 17 · Held: whiteboard brainstorming and working together | 26 Apr 2027 to 9 May 2027 (estimate) | 0 / 11 | ⏳ Later | — |
 | Wave 18 · Held: Copilot Cowork skill | 10 May 2027 to 23 May 2027 (estimate) | 0 / 7 | ⏳ Later | — |
@@ -169,7 +169,7 @@ gantt
 
 ### Wave 15 · Obsidian community release
 
-- **Obsidian community release** (R2): 0 of 2 proved
+- **Obsidian community release** (R2): 1 of 2 proved
 
 ## Held
 
@@ -211,4 +211,4 @@ gantt
 
 - **Graphs and decisions in Claude chat** (Y2): 0 of 5 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`9bf7513`](https://github.com/rogerbucks/thoughtknot/commit/9bf7513298d717f47d39f70cc89bc0c9e43f905c) on 19 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`931d434`](https://github.com/rogerbucks/thoughtknot/commit/931d434353ce8108a631acf5ee210fa7736e7c01) on 19 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

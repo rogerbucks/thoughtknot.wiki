@@ -31,7 +31,7 @@ The [Roadmap](Roadmap) shows when each part lands.
 
 - **Version:** 0.7.1
 - **Now:** Wave 4 · Slice 4 finish and slice 5 (16 Oct 2026 to 29 Oct 2026)
-- **Requirements proved:** 422 of 634 ▓▓▓▓▓▓▓░░░ 67%
+- **Requirements proved:** 427 of 638 ▓▓▓▓▓▓▓░░░ 67%
 - **Questions waiting for an answer:** 7 ([Open questions](Open-questions))
 
 ## Start here
@@ -40,6 +40,13 @@ The [Roadmap](Roadmap) shows when each part lands.
 - **Following the project?** See the [Status](Status), the [Roadmap](Roadmap) and the [Decisions](Decisions) made so far.
 - **Building it, or writing a plug-in?** Start at [For developers](For-developers): the architecture, plug-ins, hosts
   and the reference.
+
+## Get help
+
+Ask a question, share an idea or report a problem in
+[GitHub Discussions](https://github.com/rogerbucks/thoughtknot/discussions). Anyone may post there. Only collaborators
+can open issues for now. A security problem goes in private, as the
+[security policy](https://github.com/rogerbucks/thoughtknot/blob/main/SECURITY.md) says.
 
 Every figure, list and drawing in this wiki is made from the repository each time it changes, so they are always
 current. To change a page, change the repository.
