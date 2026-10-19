@@ -20,6 +20,7 @@
 - [Developer reference](Developer-reference)
 
 **Designs**
+- [Claude presents and decides design](Claude-presents-and-decides-design)
 - [Copilot Cowork skill design](Copilot-Cowork-skill-design)
 - [Design review](Design-review)
 - [Text to graph design](Text-to-graph-design)

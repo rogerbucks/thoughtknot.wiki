@@ -33,7 +33,9 @@ gantt
   Wave 20 · Held  project home page :done, 2027-06-07, 2027-06-20
   Wave 21 · Held  developer site :2027-06-21, 2027-07-04
   Wave 22 · Held  graphs in a GitHub repository :2027-07-05, 2027-07-18
-  Roger’s held changes  after all waves :2027-07-19, 2027-08-01
+  Wave 23 · Held  Claude presents and decides in Claude Code :2027-07-19, 2027-08-01
+  Wave 24 · Held  graphs and decisions in Claude chat :2027-08-02, 2027-08-15
+  Roger’s held changes  after all waves :2027-08-16, 2027-08-29
   section Releases
   0.4.3 :milestone, 2026-10-13, 0d
   0.5.0 :milestone, 2026-10-16, 0d
@@ -65,7 +67,9 @@ gantt
 | Wave 20 · Held: project home page | 7 Jun 2027 to 20 Jun 2027 (estimate) | 1 / 1 | ✅ Done | — |
 | Wave 21 · Held: developer site | 21 Jun 2027 to 4 Jul 2027 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 22 · Held: graphs in a GitHub repository | 5 Jul 2027 to 18 Jul 2027 (estimate) | 0 / 4 | ⏳ Later | — |
-| Roger’s held changes, after all waves | 19 Jul 2027 to 1 Aug 2027 (estimate) | — | ⏳ Later | — |
+| Wave 23 · Held: Claude presents and decides in Claude Code | 19 Jul 2027 to 1 Aug 2027 (estimate) | 0 / 6 | ⏳ Later | — |
+| Wave 24 · Held: graphs and decisions in Claude chat | 2 Aug 2027 to 15 Aug 2027 (estimate) | 0 / 5 | ⏳ Later | — |
+| Roger’s held changes, after all waves | 16 Aug 2027 to 29 Aug 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
 
@@ -198,5 +202,13 @@ gantt
 ### Wave 22 · Held: graphs in a GitHub repository
 
 - **Graphs in a GitHub repository** (K1): 0 of 4 proved
+
+### Wave 23 · Held: Claude presents and decides in Claude Code
+
+- **Claude presents and decides in Claude Code** (Y1): 0 of 6 proved
+
+### Wave 24 · Held: graphs and decisions in Claude chat
+
+- **Graphs and decisions in Claude chat** (Y2): 0 of 5 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`ec90fc7`](https://github.com/rogerbucks/thoughtknot/commit/ec90fc7a14c3ca3cc0b2c9b6fce88e98edd65b16) on 19 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`8c940f4`](https://github.com/rogerbucks/thoughtknot/commit/8c940f414be847b4b665cddda2e7fd96af44b5f5) on 19 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
