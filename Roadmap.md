@@ -49,7 +49,7 @@ gantt
 | Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 29 Oct 2026 (estimate) | 62 / 65 | 🟡 Now | 3 (0.5.0 to 0.7.0) |
 | Wave 5 · Automated quality and releases | 30 Oct 2026 to 12 Nov 2026 (estimate) | 15 / 20 | ⏳ Later | — |
 | Wave 6 · Host, storage and plug-in contracts | 13 Nov 2026 to 26 Nov 2026 (estimate) | 1 / 11 | ⏳ Later | — |
-| Wave 7 · Language, theming and the standalone app | 27 Nov 2026 to 10 Dec 2026 (estimate) | 3 / 20 | ⏳ Later | — |
+| Wave 7 · Language, theming and the standalone app | 27 Nov 2026 to 10 Dec 2026 (estimate) | 4 / 20 | ⏳ Later | — |
 | Wave 8 · VS Code plugin | 11 Dec 2026 to 24 Dec 2026 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 9 · Slice 6 the mesh | 4 Jan 2027 to 17 Jan 2027 (estimate) | 0 / 22 | ⏳ Later | — |
 | Wave 10 · Slice 7 clusters, lenses and process | 18 Jan 2027 to 31 Jan 2027 (estimate) | 0 / 33 | ⏳ Later | — |
@@ -119,7 +119,7 @@ gantt
 
 ### Wave 7 · Language, theming and the standalone app
 
-- **Language, culture and direction** (G1): 1 of 11 proved
+- **Language, culture and direction** (G1): 2 of 11 proved
 - **Theming and the standard interface needs** (U1): 2 of 8 proved
 - **Standalone app** (H1): 0 of 1 proved
 
@@ -199,4 +199,4 @@ gantt
 
 - **Graphs in a GitHub repository** (K1): 0 of 4 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`4cb393d`](https://github.com/rogerbucks/thoughtknot/commit/4cb393de18ab71998a410dca99b25f5c946d632a) on 19 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`ec90fc7`](https://github.com/rogerbucks/thoughtknot/commit/ec90fc7a14c3ca3cc0b2c9b6fce88e98edd65b16) on 19 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

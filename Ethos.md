@@ -21,7 +21,7 @@ A reader should never have to read in a language, a direction or a format that i
 |---|---|---|
 | Every word the reader sees comes from one catalogue, so it can be translated, and follows the host's language. | 🟡 Being built (0 of 3 proved) | `words_catalogue`, `translations_as_files`, `language_follows_host` |
 | Numbers, dates, times and lists are written and sorted the reader's way. | 🟡 Being built (0 of 2 proved) | `locale_formats`, `locale_sorting` |
-| Right-to-left languages read right to left, checked in test languages on every view. | 🟡 Being built (1 of 4 proved) | `rtl_mirrors`, `bidi_labels`, `rtl_drawing_direction`, `pseudo_locales_checked` |
+| Right-to-left languages read right to left, checked in test languages on every view. | 🟡 Being built (2 of 4 proved) | `rtl_mirrors`, `bidi_labels`, `rtl_drawing_direction`, `pseudo_locales_checked` |
 | A language or culture setting never changes a byte of what is saved. | 🟡 Being built (0 of 1 proved) | `locale_never_changes_bytes` |
 | Words and pictures avoid idioms, jokes, gestures and symbols that only make sense in one culture. | ⚪ Not checked yet | Nothing checks this yet: a word list like the plain-language jargon list is the next step. |
 
@@ -78,4 +78,4 @@ Anyone may fork it, change it and send their work back, and the name stays with 
 A name in the last column is a requirement in [`requirements/editor-requirements.gql`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.gql), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`4cb393d`](https://github.com/rogerbucks/thoughtknot/commit/4cb393de18ab71998a410dca99b25f5c946d632a) on 19 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`ec90fc7`](https://github.com/rogerbucks/thoughtknot/commit/ec90fc7a14c3ca3cc0b2c9b6fce88e98edd65b16) on 19 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
