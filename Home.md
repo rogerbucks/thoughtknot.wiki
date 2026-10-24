@@ -30,8 +30,8 @@ The [Roadmap](Roadmap) shows when each part lands.
 ## Where things stand
 
 - **Version:** 0.7.1
-- **Now:** Wave 6 · Host, storage and plug-in contracts (23 Oct 2026 to 27 Oct 2026)
-- **Requirements proved:** 686 of 861 ▓▓▓▓▓▓▓▓░░ 80%
+- **Now:** Wave 13 · Slice 9 store, sync and network (24 Nov 2026 to 25 Nov 2026)
+- **Requirements proved:** 688 of 861 ▓▓▓▓▓▓▓▓░░ 80%
 - **Questions waiting for an answer:** 6 ([Open questions](Open-questions))
 
 ## Start here

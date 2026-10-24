@@ -236,7 +236,9 @@ flowchart LR
   end
   s43 --- g_released
   subgraph g_nightly["🌙 Nightly only"]
+    plugin_interface["plugin_interface<br/><i>:Requirement</i>"]
     plugin_manifest_limits["plugin_manifest_limits<br/><i>:Requirement</i>"]
+    plugin_contract_suites["plugin_contract_suites<br/><i>:Requirement</i>"]
     hosts_pass_contract["hosts_pass_contract<br/><i>:Requirement</i>"]
     layers_checked["layers_checked<br/><i>:Requirement</i>"]
     structure_checked["structure_checked<br/><i>:Requirement</i>"]
@@ -244,18 +246,13 @@ flowchart LR
     plugin_point_versions["plugin_point_versions<br/><i>:Requirement</i>"]
   end
   s43 --- g_nightly
-  subgraph g_part["🟡 Being built"]
-    plugin_interface["plugin_interface<br/><i>:Requirement</i>"]
-    plugin_contract_suites["plugin_contract_suites<br/><i>:Requirement</i>"]
-  end
-  s43 --- g_part
 ```
 
 | Requirement | Where it stands | Level | Rule |
 |---|---|---|---|
-| `plugin_interface` | 🟡 Being built | must | Diagram types, data exports, graph steps and sources, storage backends, AI providers and the commands and panels a plug-in adds must be reached through one typed, versioned plug-in interface, published with the library, and the built-in ones must register through it too. |
+| `plugin_interface` | 🌙 Nightly only | must | Diagram types, data exports, graph steps and sources, storage backends, AI providers and the commands and panels a plug-in adds must be reached through one typed, versioned plug-in interface, published with the library, and the built-in ones must register through it too. |
 | `plugin_manifest_limits` | 🌙 Nightly only | must | A plug-in must declare in a manifest the extension points and host abilities it uses and get nothing else, and a plug-in that throws or runs too long must be stopped and named, never leave a drawing blank. |
-| `plugin_contract_suites` | 🟡 Being built | must | Each extension point must ship a contract suite that any plug-in can run against itself, and every built-in must pass it in CI. |
+| `plugin_contract_suites` | 🌙 Nightly only | must | Each extension point must ship a contract suite that any plug-in can run against itself, and every built-in must pass it in CI. |
 | `hosts_pass_contract` | 🌙 Nightly only | must | Every host's adapter, Obsidian's, the browser page's, the standalone app's and VS Code's, must pass the one shared host contract suite in CI, run against the real adapter. |
 | `layers_checked` | 🌙 Nightly only | must | Each layer must import only the layers below it, from the graph format library through the core, the display layer and the plug-ins to the hosts, checked in CI on every change. |
 | `structure_checked` | 🌙 Nightly only | must | The code's structure must be a graph in requirements/architecture.gql: each part cut into areas, each area naming its files, what it does and the spec section it serves. Every shipped file of such a part must be in exactly one area, and an area must hold no more files than its ceiling, 40 unless the graph says otherwise, checked in CI on every change. The wiki's Architecture page must draw the areas and the imports between them from the graph each time it is made (Roger, 24 Oct 2026). |

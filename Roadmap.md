@@ -12,14 +12,13 @@ gantt
   Wave 3 · Slice 4 viewer aids :done, 2026-10-02, 2026-10-15
   Wave 4 · Slice 4 finish and slice 5 :done, 2026-10-16, 2026-10-20
   Wave 5 · Automated quality and releases :done, 2026-10-21, 2026-10-22
+  Wave 6 · Host  storage and plug-in contracts :done, 2026-10-23, 2026-10-27
   Wave 7 · Language  theming  the standalone app and massive graphs :done, 2026-10-28, 2026-10-30
   Wave 8 · Clusters  new views and the VS Code plugin :done, 2026-10-31, 2026-11-06
   Wave 9 · Slice 6 the mesh :done, 2026-11-07, 2026-11-13
   Wave 10 · Slice 7 clusters  lenses and process :done, 2026-11-14, 2026-11-16
   Wave 11 · Slice 8 permissions  AI and export :done, 2026-11-17, 2026-11-20
   Wave 12 · Slice 8 runs  drawing and profiles :done, 2026-11-21, 2026-11-23
-  section Now
-  Wave 6 · Host  storage and plug-in contracts :active, 2026-10-23, 2026-10-27
   section Next
   Wave 13 · Slice 9 store  sync and network :2026-11-24, 2026-11-25
   Wave 14 · Slice 9 web  corporate and iOS :2026-11-26, 2026-11-30
@@ -61,7 +60,7 @@ gantt
 | Wave 3 · Slice 4 viewer aids | 2 Oct 2026 to 15 Oct 2026 (estimate) | 6 / 6 | ✅ Done | 2 (0.4.3 to 0.4.5) |
 | Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 20 Oct 2026 (estimate) | 65 / 65 | ✅ Done | 3 (0.5.0 to 0.7.0) |
 | Wave 5 · Automated quality and releases | 21 Oct 2026 to 22 Oct 2026 (estimate) | 27 / 27 | ✅ Done | — |
-| Wave 6 · Host, storage and plug-in contracts | 23 Oct 2026 to 27 Oct 2026 (estimate) | 29 / 31 | 🟡 Now | — |
+| Wave 6 · Host, storage and plug-in contracts | 23 Oct 2026 to 27 Oct 2026 (estimate) | 31 / 31 | ✅ Done | — |
 | Wave 7 · Language, theming, the standalone app and massive graphs | 28 Oct 2026 to 30 Oct 2026 (estimate) | 41 / 41 | ✅ Done | — |
 | Wave 8 · Clusters, new views and the VS Code plugin | 31 Oct 2026 to 6 Nov 2026 (estimate) | 15 / 15 | ✅ Done | — |
 | Wave 9 · Slice 6 the mesh | 7 Nov 2026 to 13 Nov 2026 (estimate) | 26 / 26 | ✅ Done | — |
@@ -132,6 +131,14 @@ gantt
 - **Library release on GitHub** (R1): 3 of 3 proved
 - **Every graph-spec rule checked in CI** (GS1): 4 of 4 proved
 
+### Wave 6 · Host, storage and plug-in contracts
+
+- **Trust model review** (TM1): 4 of 4 proved
+- **Layer and contract tests, and tests picked by imports** (T1): 4 of 4 proved
+- **Host and storage contracts** (L1): 2 of 2 proved
+- **Plug-in interface** (P1): 15 of 15 proved
+- **Graph format security** (GS4): 6 of 6 proved
+
 ### Wave 7 · Language, theming, the standalone app and massive graphs
 
 - **Language, culture and direction** (G1): 11 of 11 proved
@@ -171,16 +178,6 @@ gantt
 - **Runs, tests and debugger** (W24): 8 of 8 proved
 - **Trust in the drawing and the theme graph** (W25): 8 of 8 proved
 - **Personal profiles** (W29): 7 of 7 proved
-
-## Now
-
-### Wave 6 · Host, storage and plug-in contracts
-
-- **Trust model review** (TM1): 4 of 4 proved
-- **Layer and contract tests, and tests picked by imports** (T1): 4 of 4 proved
-- **Host and storage contracts** (L1): 2 of 2 proved
-- **Plug-in interface** (P1): 13 of 15 proved
-- **Graph format security** (GS4): 6 of 6 proved
 
 ## Next
 
@@ -291,4 +288,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`4de62b5`](https://github.com/rogerbucks/thoughtknot/commit/4de62b5dd384172acff35e873c0eb4e3da6e5b25) on 24 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`0c51c42`](https://github.com/rogerbucks/thoughtknot/commit/0c51c4251f497133c89f725a63445d6dadf36a94) on 24 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
