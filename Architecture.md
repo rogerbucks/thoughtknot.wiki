@@ -156,6 +156,7 @@ flowchart TB
   core_editing["Editing the text<br/><i>:Area</i> · 15 files"]
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
   core_style["The style graph<br/><i>:Area</i> · 12 files"]
+  core_board["The whiteboard<br/><i>:Area</i> · 1 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 5 files"]
   core_views["Views and untangling<br/><i>:Area</i> · 13 files"]
   core_paths["Paths and motion<br/><i>:Area</i> · 5 files"]
@@ -205,6 +206,10 @@ flowchart TB
   core_reading -->|3| core_style
   core_layout -->|8| core_reading
   core_reading -->|10| core_words
+  core_board -->|3| core_reading
+  core_board -->|1| core_problems
+  core_board -->|1| core_words
+  core_board -->|1| core_editing
   core_editing -->|1| core_style
   core_storage -->|5| core_reading
   core_storage -->|1| core_export
@@ -406,9 +411,9 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Words and languages | Every word the person reads, in one catalogue per area, with translations, test languages, direction and locale formats. | §42 | 40 | 3809 | 40 |
+| Words and languages | Every word the person reads, in one catalogue per area, with translations, test languages, direction and locale formats. | §42 | 40 | 3821 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 21 | 3052 | 40 |
-| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 2932 | 40 |
+| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 2943 | 40 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 15 | 2670 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 15 | 2171 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 15 | 2122 | 40 |
@@ -441,6 +446,7 @@ flowchart TB
 | AI systems | An outside AI system querying the knowledge under its permissions, and the scoring of the writes it proposes. | §37 | 2 | 433 | 40 |
 | Lenses | The lenses a person can open: the ready-made ones, the saved ones, and how often and how lately each is run. | §33 | 2 | 198 | 40 |
 | Build and command line | The build of the layout worker, and the layout source written from the command line. | §9 | 2 | 61 | 40 |
+| The whiteboard | A whiteboard kept as a board graph in the note: read, written and checked. | §45 | 1 | 185 | 40 |
 | What Claude may see | What the browser editor may show Claude, and never a credential. | §26 | 1 | 172 | 40 |
 
 Areas that import each other, which a split would have to untangle:
