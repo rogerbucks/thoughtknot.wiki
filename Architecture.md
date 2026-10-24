@@ -418,7 +418,7 @@ flowchart TB
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 15 | 2171 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 15 | 2122 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 14 | 1766 | 40 |
-| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 13 | 2414 | 40 |
+| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 13 | 2442 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 13 | 1954 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 12 | 2200 | 40 |
 | View types | The view types drawn without Graphviz: blocks, chords, density, ego, force, matrix, plan, treemap. | §7 | 12 | 1511 | 40 |
