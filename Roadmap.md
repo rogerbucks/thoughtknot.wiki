@@ -67,7 +67,7 @@ gantt
 | Wave 10 · Slice 7 clusters, lenses and process | 14 Nov 2026 to 16 Nov 2026 (estimate) | 25 / 25 | ✅ Done | — |
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
-| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 1 / 25 | ⏳ Later | — |
+| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 1 / 29 | ⏳ Later | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 1 / 9 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 1 / 2 | ⏳ Later | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 0 / 18 | ⏳ Later | — |
@@ -184,6 +184,7 @@ gantt
 ### Wave 13 · Slice 9 store, sync and network
 
 - **The graph spec's axioms, stated and checked** (GS8): 0 of 8 proved
+- **Temporal security: history, clocks, replay and expiry** (TS1): 0 of 4 proved
 - **Encrypted local store and CRDT transport** (W30): 1 of 5 proved
 - **Peer-to-peer network fabric** (W31): 0 of 1 proved
 - **Connectors: one graph from many GQL sources** (CN1): 0 of 6 proved
@@ -288,4 +289,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`0c51c42`](https://github.com/rogerbucks/thoughtknot/commit/0c51c4251f497133c89f725a63445d6dadf36a94) on 24 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`0e686df`](https://github.com/rogerbucks/thoughtknot/commit/0e686df86121ea1901a597f7ebee16af8baba057) on 24 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
