@@ -2,7 +2,7 @@
 
 - **Version:** 0.7.1
 - **Now:** Wave 13 · Slice 9 store, sync and network (24 Nov 2026 to 25 Nov 2026)
-- **Requirements proved:** 693 of 870 ▓▓▓▓▓▓▓▓░░ 80%
+- **Requirements proved:** 694 of 871 ▓▓▓▓▓▓▓▓░░ 80%
 - **Questions waiting for an answer:** 6 ([Open questions](Open-questions))
 
 ## By slice
@@ -11,7 +11,7 @@
 |---|---|---|
 | 1 | 128 / 128 | ▓▓▓▓▓▓▓▓▓▓ 100% |
 | 2 | 73 / 73 | ▓▓▓▓▓▓▓▓▓▓ 100% |
-| 3 | 149 / 149 | ▓▓▓▓▓▓▓▓▓▓ 100% |
+| 3 | 150 / 150 | ▓▓▓▓▓▓▓▓▓▓ 100% |
 | 4 | 68 / 68 | ▓▓▓▓▓▓▓▓▓▓ 100% |
 | 5 | 108 / 110 | ▓▓▓▓▓▓▓▓▓▓ 98% |
 | 6 | 26 / 26 | ▓▓▓▓▓▓▓▓▓▓ 100% |
@@ -23,4 +23,4 @@
 A requirement is **proved** when every test it names is written and passing in CI. Each requirement, with its build status, is tracked on the [requirements project](https://github.com/rogerbucks/thoughtknot/projects).
 
 ---
-_Made from `requirements/editor-requirements.md` at [`8add1f4`](https://github.com/rogerbucks/thoughtknot/commit/8add1f4c2d943351292f1f49efc9b9a56178747e) on 24 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`a9745dd`](https://github.com/rogerbucks/thoughtknot/commit/a9745ddf91cfae8ba85e9dc07a7dce6312f478f1) on 24 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
