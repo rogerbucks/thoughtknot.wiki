@@ -14,7 +14,6 @@ which is itself a graph note. A dashed box is planned and not built yet, as Thou
 ```mermaid
 flowchart TB
   subgraph plugins["Plug-ins"]
-    built_in_exports["Built-in data exports<br/><i>:Part</i>"]
   end
   subgraph apps["Apps"]
     obsidian["Obsidian plugin<br/><i>:Part</i>"]
@@ -27,6 +26,7 @@ flowchart TB
   end
   subgraph core["Core"]
     core_part["Core<br/><i>:Part</i>"]
+    built_in_exports["Built-in data exports<br/><i>:Part</i>"]
   end
   subgraph library["Graph format library"]
     graph_spec_js["Graph format library (JavaScript)<br/><i>:Part</i>"]
@@ -50,7 +50,6 @@ flowchart TB
   vscode -->|implements| host_interface
   built_in_exports -->|implements| plugin_interface
   classDef planned stroke-dasharray: 5 5,opacity:0.7
-  class standalone,vscode planned
 ```
 
 More on each layer is on the [Architecture](Architecture) page.
@@ -63,6 +62,7 @@ More on each layer is on the [Architecture](Architecture) page.
 | Add an export, colours or, later, a diagram type | [Writing a plug-in](Writing-a-plug-in) |
 | Put the editor inside another app | [Adding a host](Adding-a-host) |
 | Look up a problem code, a version or a schema | [Developer reference](Developer-reference) |
+| Read the graph format's rules, the § numbers the code cites | [`requirements/graph-spec.gql`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/graph-spec.gql) |
 | Change ThoughtKnot itself | [CONTRIBUTING](https://github.com/rogerbucks/thoughtknot/blob/main/CONTRIBUTING.md) |
 
 ## Getting set up
@@ -84,7 +84,7 @@ CI runs them all again.
 ## How a change is made
 
 1. **Spec.** Write the requirement in
-   [`requirements/editor-requirements.gql`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.gql).
+   [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md).
 2. **Test.** Write its test and see it fail. CI checks that each new test failed before its code existed.
 3. **Code.** Write the code that makes it pass.
 4. **Sign off.** Commit with `git commit -s`, and open a pull request.

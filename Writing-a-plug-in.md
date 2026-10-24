@@ -22,7 +22,16 @@ flowchart LR
    and VS Code.
 5. If your code throws while running, ThoughtKnot catches it and names your plug-in. A drawing is never left blank.
 
-The interface is version `1`. A plug-in built for another version is refused.
+The interface is version `1.1`. It and each extension point carry a version, major.minor:
+
+- A plug-in built for the same major and a minor no higher loads. Any other is refused.
+- Name each point with the version you built for, such as `exports@1.0`. A point named with no version counts as
+  `@1.0`.
+- When one point moves to a new major, only plug-ins that use it are refused, and the message names that point.
+
+A sample plug-in sits outside the packages, in
+[`examples/sample-plugin`](https://github.com/rogerbucks/thoughtknot/tree/main/examples/sample-plugin). CI runs it the
+way a host runs one it did not ship: in a worker, held to each point's contract.
 
 ## Extension points
 
@@ -30,6 +39,13 @@ The interface is version `1`. A plug-in built for another version is refused.
 |---|---|
 | `exports` | A data export: a format offered in Export, with its title, file extension, media type and writer. |
 | `theme` | Colours of its own, named under its id, in light and dark, each meeting the locked contrast. |
+| `storage` | A place notes are kept, such as a server or a cloud drive, that passes the note storage contract. |
+| `commands` | A command a person runs from the host’s command list, named under its id. |
+| `panels` | A panel shown beside a graph, drawn right to left in a right-to-left host, with logical sides only. |
+| `sources` | A place graphs are read from, such as a database. Its graph is held as a joined graph: untrusted, and strictest when unlabelled. |
+| `steps` | A step that makes a graph from others, named under its id. Its graph keeps the lowest trust and strictest class it was given. |
+| `ai` | An AI service’s request shape. It only shapes the body and reads the reply; the core keeps the gate and the person’s yes, and the host the key. |
+| `diagrams` | A diagram type, named under its id, that a style graph chooses. It gives back boxes, lines and text as data, and the core draws them. |
 
 Diagram types, graph steps and sources, storage, AI providers and commands join these one at a time, each with its own
 contract checks.
@@ -70,6 +86,9 @@ registry.register(textList);
 
 - **Its id** is dotted lower-case words, such as `acme.text-list`. Use your own name first, so no two plug-ins clash.
 - **Its version** is major.minor.patch.
+- **Its file** is one file. It exports only the plug-in, written `export default` at the start of a line. It holds no
+  `import`, not even in a comment, so bundle what you need into it. A host refuses any other file before running it.
+- **No code from text.** `eval`, `Function` and timers given text are taken away before the file's first line runs.
 - **Its writer** gives the same text every time for the same graph, and never changes the graph it is given.
 - **Its colours**, if it adds any, are named `--gn-plugin-<your-id>-<word>`. Each gives a light and a dark colour that
   meets the locked contrast on the background it sits on.
@@ -91,6 +110,7 @@ for (const check of exporterContract(myExporter)) check.run();
 - ☑ it writes the same bytes each time for the same export
 - ☑ it leaves the export it is given as it was
 - ☑ it is offered under a title, with a file extension and a media type
+- ☑ its title reads in the host’s direction, forcing none of its own
 
 **Every theme colour** (`themeTokenContract`):
 
@@ -98,6 +118,25 @@ for (const check of exporterContract(myExporter)) check.run();
 - ☑ it gives a colour, as #rrggbb or #rgb, for light and dark, on a core background
 - ☑ it meets the locked contrast in the light theme, on the background it sits on
 - ☑ it meets the locked contrast in the dark theme, on the background it sits on
+
+**Every storage** (`storageBackendContract`):
+
+- ☑ an empty store lists no note, and reads none
+- ☑ a note reads back byte for byte as it was written
+- ☑ every note is listed by its path, sorted, folders and all
+- ☑ a write made against the version read is kept, and one against an older version is refused
+- ☑ a write that expects no note is refused where one is, and makes it where none is
+- ☑ a note removed is gone, and a removal against an older version is refused
+- ☑ a note changed is written from the note as it is, and one not there is refused, never made
+- ☑ a note named with a `+`, a `?` and dots before `.md` is written, listed, read and removed
+- ☑ a path outside the store, in a hidden folder or not a note is refused, and nothing is written
+- ☑ its title reads in the host’s direction, forcing none of its own
+
+**Every command** (`commandContract`):
+
+- ☑ it is named under its plug-in’s own id, and offered under a title on one line
+- ☑ it can be run
+- ☑ its title reads in the host’s direction, forcing none of its own
 
 ## Colours: the design tokens
 
@@ -166,6 +205,12 @@ The app's own theme always wins: each token reads the app's own colours where it
 | `--gn-radius-m` | corners | the rounding of a menu’s or a notice’s corners |
 | `--gn-radius-l` | corners | the rounding of a card’s corners |
 | `--gn-cursor-link` | pointer | the pointer over something that opens a note |
+| `--gn-motion-dash` | motion | how long a moving link’s dashes take to run their length |
+| `--gn-motion-dot` | motion | how long a dot takes to travel a moving link |
+| `--gn-motion-step` | motion | how long a dot takes to run from one step of a path to the next |
+| `--gn-motion-pulse` | motion | how long the step now on takes to swell, then again to shrink |
+| `--gn-ease-even` | motion | the easing of a movement that loops at an even speed |
+| `--gn-ease-soft` | motion | the easing of a movement that starts and stops softly |
 
 </details>
 
@@ -176,6 +221,7 @@ These come with ThoughtKnot, added through the same interface:
 | Plug-in | Version | Uses | Adds |
 |---|---|---|---|
 | `thoughtknot.data-exports` | 1.0.0 | `exports` | GQL export, CSV export, GraphML export |
+| `thoughtknot.storage` | 1.0.0 | `storage` | In memory storage |
 
 ## Where it stands
 
@@ -189,26 +235,30 @@ flowchart LR
     affected_tests_by_imports["affected_tests_by_imports<br/><i>:Requirement</i>"]
   end
   s43 --- g_released
+  subgraph g_nightly["🌙 Nightly only"]
+    plugin_manifest_limits["plugin_manifest_limits<br/><i>:Requirement</i>"]
+    hosts_pass_contract["hosts_pass_contract<br/><i>:Requirement</i>"]
+    layers_checked["layers_checked<br/><i>:Requirement</i>"]
+    structure_checked["structure_checked<br/><i>:Requirement</i>"]
+    plugin_rtl["plugin_rtl<br/><i>:Requirement</i>"]
+    plugin_point_versions["plugin_point_versions<br/><i>:Requirement</i>"]
+  end
+  s43 --- g_nightly
   subgraph g_part["🟡 Being built"]
     plugin_interface["plugin_interface<br/><i>:Requirement</i>"]
-    plugin_manifest_limits["plugin_manifest_limits<br/><i>:Requirement</i>"]
     plugin_contract_suites["plugin_contract_suites<br/><i>:Requirement</i>"]
-    hosts_pass_contract["hosts_pass_contract<br/><i>:Requirement</i>"]
   end
   s43 --- g_part
-  subgraph g_open["⏳ Planned"]
-    layers_checked["layers_checked<br/><i>:Requirement</i>"]
-    plugin_rtl["plugin_rtl<br/><i>:Requirement</i>"]
-  end
-  s43 --- g_open
 ```
 
 | Requirement | Where it stands | Level | Rule |
 |---|---|---|---|
 | `plugin_interface` | 🟡 Being built | must | Diagram types, data exports, graph steps and sources, storage backends, AI providers and the commands and panels a plug-in adds must be reached through one typed, versioned plug-in interface, published with the library, and the built-in ones must register through it too. |
-| `plugin_manifest_limits` | 🟡 Being built | must | A plug-in must declare in a manifest the extension points and host abilities it uses and get nothing else, and a plug-in that throws or runs too long must be stopped and named, never leave a drawing blank. |
+| `plugin_manifest_limits` | 🌙 Nightly only | must | A plug-in must declare in a manifest the extension points and host abilities it uses and get nothing else, and a plug-in that throws or runs too long must be stopped and named, never leave a drawing blank. |
 | `plugin_contract_suites` | 🟡 Being built | must | Each extension point must ship a contract suite that any plug-in can run against itself, and every built-in must pass it in CI. |
-| `hosts_pass_contract` | 🟡 Being built | must | Every host's adapter, Obsidian's, the browser page's, the standalone app's and VS Code's, must pass the one shared host contract suite in CI, run against the real adapter. |
-| `layers_checked` | ⏳ Planned | must | Each layer must import only the layers below it, from the graph format library through the core, the display layer and the plug-ins to the hosts, checked in CI on every change. |
+| `hosts_pass_contract` | 🌙 Nightly only | must | Every host's adapter, Obsidian's, the browser page's, the standalone app's and VS Code's, must pass the one shared host contract suite in CI, run against the real adapter. |
+| `layers_checked` | 🌙 Nightly only | must | Each layer must import only the layers below it, from the graph format library through the core, the display layer and the plug-ins to the hosts, checked in CI on every change. |
+| `structure_checked` | 🌙 Nightly only | must | The code's structure must be a graph in requirements/architecture.gql: each part cut into areas, each area naming its files, what it does and the spec section it serves. Every shipped file of such a part must be in exactly one area, and an area must hold no more files than its ceiling, 40 unless the graph says otherwise, checked in CI on every change. The wiki's Architecture page must draw the areas and the imports between them from the graph each time it is made (Roger, 24 Oct 2026). |
 | `affected_tests_by_imports` | ✅ Released | must | The quick test run must choose, besides the tests named after a changed module, every test that reaches it through the import graph, by importing it directly or through others or by naming it to build, and run the whole suite only for a change no test reaches or one every test shares. |
-| `plugin_rtl` | ⏳ Planned | must | Every plug-in must work in a right-to-left language: what it adds reads in the host's direction, keeps the person's names in their own direction and uses logical sides only, checked by its extension point's contract suite (Roger, 18 Oct 2026). |
+| `plugin_rtl` | 🌙 Nightly only | must | Every plug-in must work in a right-to-left language: what it adds reads in the host's direction, keeps the person's names in their own direction and uses logical sides only, checked by its extension point's contract suite (Roger, 18 Oct 2026). |
+| `plugin_point_versions` | 🌙 Nightly only | must | The plug-in interface and each extension point must carry a version, major.minor. A host must load a plug-in built for the same major and a minor no higher, and a point that moves on must refuse only the plug-ins that use it, naming that point. |

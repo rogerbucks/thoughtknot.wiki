@@ -5,7 +5,6 @@ Questions still waiting for an answer, by the slice that needs them first.
 ## Slice 6
 
 - **Q-09** Should instances vote on their type, weighted by certainty, instead of suggesting changes? A parked alternative.
-- **Q-14** Are permission-bearing types excluded from automatic apply? The recommended answer is yes, always reviewed.
 
 ## Slice 7
 
@@ -22,4 +21,4 @@ Questions still waiting for an answer, by the slice that needs them first.
 - **Q-11** How is the CRDT interface designed for several editors on desktop and phone, and how does the canonical text map to the Automerge document?
 
 ---
-_Made from `requirements/editor-requirements.gql` at [`931d434`](https://github.com/rogerbucks/thoughtknot/commit/931d434353ce8108a631acf5ee210fa7736e7c01) on 19 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`9061e97`](https://github.com/rogerbucks/thoughtknot/commit/9061e971b0dab206c5637536dc6b5c0ad9449704) on 24 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

@@ -7,7 +7,7 @@ It says what is there today, where the code already has a place to fit each one,
 17 October 2026, against version 0.5.0.
 
 The requirements it adds are in
-[`requirements/editor-requirements.gql`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.gql),
+[`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md),
 sections 42 to 44, and the order they are built in is in
 [`requirements/waves.json`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/waves.json).
 
@@ -210,14 +210,14 @@ Checked against WCAG 2.2, Apple's and Microsoft's design guidance and common des
 | Empty states | Yes (`empty_view`, `empty_export`, `empty_block_start`) | — |
 | Undo | Yes (`undo_everything` and others) | — |
 | Plain-language messages | Yes (`ux_copy_auto`) | — |
-| Theme tokens for the interface | Partly (drawing only) | `ui_theme_tokens`, `plugin_theme_tokens` |
-| High contrast and forced colours | No | `forced_colours` |
-| Text enlarged to 200 per cent | No | `text_scaling` |
-| Colour never the only signal | Partly (focus only) | `colour_never_alone` |
-| Progress for long waits | Partly (layout time limit) | `progress_shown` |
-| First-run help | Measured, not offered | `first_run_help` |
-| Keyboard shortcuts listed | No | `shortcuts_listed` |
-| Printing | No | `print_ready` |
+| Theme tokens for the interface | Yes. The interface's built 20 Oct 2026; a plug-in's own tokens reach the page in Obsidian and the browser page, 22 Oct 2026 | `ui_theme_tokens`, `plugin_theme_tokens` |
+| High contrast and forced colours | Yes | `forced_colours` |
+| Text enlarged to 200 per cent | Yes | `text_scaling` |
+| Colour never the only signal | Yes, built 20 Oct 2026 | `colour_never_alone` |
+| Progress for long waits | Yes, built 20 Oct 2026 | `progress_shown` |
+| First-run help | Yes, built 20 Oct 2026 | `first_run_help` |
+| Keyboard shortcuts listed | Yes, built 20 Oct 2026 | `shortcuts_listed` |
+| Printing | Yes, built 20 Oct 2026 | `print_ready` |
 
 ## The build order
 

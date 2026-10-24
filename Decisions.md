@@ -5,6 +5,7 @@ Every question the project has answered, newest first.
 | | Question | Decision | Date |
 |---|---|---|---|
 | Q-01 | How does the graph mesh connect to external AI tools: through MCP, an API, or file export? | Through MCP: a local MCP server built from the library release, with an MCP App for drawing graphs and taking decisions in Claude (mcp_app); an API or file export may follow. | 19 Oct 2026 |
+| Q-14 | Are permission-bearing types excluded from automatic apply? The recommended answer is yes, always reviewed. | Yes, and more: no AI write applies by itself. A person always applies it, and the score only sorts the review queue (ai_write_scoring). | 19 Oct 2026 |
 | Q-02 | How is the open-source library distributed and versioned? | GitHub releases only, with semantic version tags, and never npm (lib_github_release). | 16 Oct 2026 |
 | Q-03 | Is provenance stored as graph history or as separate metadata? | A separate append-only log beside the notes, which the engine loads as graph data, so history can be queried. | 16 Oct 2026 |
 | Q-04 | Do the display surfaces query the engines live, or work from exported snapshots? | Live on the owner's own devices, while web and corporate views get exported snapshots filtered by the boundary rules. | 16 Oct 2026 |
@@ -14,4 +15,4 @@ Every question the project has answered, newest first.
 | Q-13 | Some original design decisions were not recovered and others survive only as paraphrase: do the requirements resting on them stand? | Review each of the four requirements before slice 7 starts, and until then they stand as written. | 16 Oct 2026 |
 
 ---
-_Made from `requirements/editor-requirements.gql` at [`931d434`](https://github.com/rogerbucks/thoughtknot/commit/931d434353ce8108a631acf5ee210fa7736e7c01) on 19 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`9061e97`](https://github.com/rogerbucks/thoughtknot/commit/9061e971b0dab206c5637536dc6b5c0ad9449704) on 24 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

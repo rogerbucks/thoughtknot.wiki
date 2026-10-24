@@ -15,7 +15,6 @@ box is planned.
 ```mermaid
 flowchart TB
   subgraph plugins["Plug-ins"]
-    built_in_exports["Built-in data exports<br/><i>:Part</i>"]
   end
   subgraph apps["Apps"]
     obsidian["Obsidian plugin<br/><i>:Part</i>"]
@@ -28,6 +27,7 @@ flowchart TB
   end
   subgraph core["Core"]
     core_part["Core<br/><i>:Part</i>"]
+    built_in_exports["Built-in data exports<br/><i>:Part</i>"]
   end
   subgraph library["Graph format library"]
     graph_spec_js["Graph format library (JavaScript)<br/><i>:Part</i>"]
@@ -51,16 +51,442 @@ flowchart TB
   vscode -->|implements| host_interface
   built_in_exports -->|implements| plugin_interface
   classDef planned stroke-dasharray: 5 5,opacity:0.7
-  class standalone,vscode planned
 ```
 
 | Layer | What it does | Parts |
 |---|---|---|
-| **Plug-ins** | Add exports, theme colours and, later, diagram types, steps, storage and AI providers, through one checked interface. | [Built-in data exports](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
-| **Apps** | Put the editor where people work, each through a small adapter of its own. | [Obsidian plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/obsidian/GUIDE.md)<br/>[Browser editor, from Claude Code](https://github.com/rogerbucks/thoughtknot/blob/main/packages/claude-code/GUIDE.md)<br/>Standalone app (Tauri) (⏳ Planned, `standalone_app`)<br/>VS Code plugin (⏳ Planned, `vscode_plugin`) |
+| **Plug-ins** | Add exports, theme colours and, later, diagram types, steps, storage and AI providers, through one checked interface. | — |
+| **Apps** | Put the editor where people work, each through a small adapter of its own. | [Obsidian plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/obsidian/GUIDE.md)<br/>[Browser editor, from Claude Code](https://github.com/rogerbucks/thoughtknot/blob/main/packages/claude-code/GUIDE.md)<br/>[Standalone app (Tauri)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/app/GUIDE.md)<br/>[VS Code plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/vscode/GUIDE.md) |
 | **Display layer** | Draws the card, the details and the forms with the web page alone, the same in every app. | [Display layer](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
-| **Core** | Works out what to draw, the problems and their fixes, and every edit, with no app inside. | [Core](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
+| **Core** | Works out what to draw, the problems and their fixes, and every edit, with no app inside. | [Core](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md)<br/>[Built-in data exports](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
 | **Graph format library** | Reads a graph written in a note and checks it against the rules, in JavaScript and Python. | [Graph format library (JavaScript)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/graph-spec/GUIDE.md)<br/>[Graph format library (Python)](https://github.com/rogerbucks/thoughtknot/blob/main/python/graph_spec/GUIDE.md) |
+
+## How the code is structured
+
+Each part is cut into areas. An area is a set of files with one job and the spec section it serves. The graph note
+names every area and its files. So a new file has to be placed in one. An area that grows past its ceiling has to be
+split, or its ceiling raised on purpose.
+
+An arrow says how many files of one area import the other. Two areas that import each other are listed under the
+table: a split would have to untangle them first.
+
+### Display layer (`packages/core/src/display`)
+
+```mermaid
+flowchart TB
+  display_shell["The display shell<br/><i>:Area</i> · 15 files"]
+  display_editor["The text editor<br/><i>:Area</i> · 17 files"]
+  display_graph_view["The graph view<br/><i>:Area</i> · 78 files"]
+  display_properties["Property forms<br/><i>:Area</i> · 4 files"]
+  display_links["Links panel<br/><i>:Area</i> · 2 files"]
+  display_export["Export form<br/><i>:Area</i> · 2 files"]
+  display_images["Images<br/><i>:Area</i> · 2 files"]
+  display_proposals["Proposal strip<br/><i>:Area</i> · 2 files"]
+  display_editor -->|10| display_shell
+  display_editor -->|8| display_graph_view
+  display_export -->|2| display_shell
+  display_graph_view -->|47| display_shell
+  display_graph_view -->|2| display_images
+  display_graph_view -->|2| display_properties
+  display_graph_view -->|2| display_links
+  display_graph_view -->|3| display_export
+  display_graph_view -->|3| display_proposals
+  display_links -->|1| display_graph_view
+  display_links -->|2| display_shell
+  display_properties -->|2| display_shell
+  display_proposals -->|1| display_graph_view
+  display_proposals -->|1| display_shell
+```
+
+| Area | What it does | Spec | Files | Lines | Ceiling |
+| --- | --- | --- | ---: | ---: | ---: |
+| The graph view | The drawing on the card: painting, selection, details, quick info, massive and space views, untangling. | §3 | 78 | 11713 | 80 |
+| The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 17 | 2096 | 40 |
+| The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 15 | 1067 | 40 |
+| Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
+| Links panel | The list of links and their marks and types. | §18 | 2 | 199 | 40 |
+| Export form | The export form and its types. | §16 | 2 | 222 | 40 |
+| Images | Image sources and still frames. | §18 | 2 | 74 | 40 |
+| Proposal strip | Proposals marked on the drawing and the strip that reviews them. | §17 | 2 | 236 | 40 |
+
+Areas that import each other, which a split would have to untangle:
+
+- The graph view ↔ Links panel
+- The graph view ↔ Proposal strip
+
+### Graph format library (JavaScript) (`packages/graph-spec`)
+
+```mermaid
+flowchart TB
+  lib_entry["The library's entry point<br/><i>:Area</i> · 3 files"]
+  lib_reading["Reading a graph<br/><i>:Area</i> · 16 files"]
+  lib_rules["The rules<br/><i>:Area</i> · 15 files"]
+  lib_joins["Joins and change sets<br/><i>:Area</i> · 13 files"]
+  lib_views["Views as text<br/><i>:Area</i> · 2 files"]
+  lib_layout["The layout source<br/><i>:Area</i> · 1 files"]
+  lib_mesh["The mesh<br/><i>:Area</i> · 6 files"]
+  lib_clusters["Clusters<br/><i>:Area</i> · 5 files"]
+  lib_altitude["Altitude<br/><i>:Area</i> · 2 files"]
+  lib_lenses["Lenses<br/><i>:Area</i> · 1 files"]
+  lib_process["The process core<br/><i>:Area</i> · 2 files"]
+```
+
+| Area | What it does | Spec | Files | Lines | Ceiling |
+| --- | --- | --- | ---: | ---: | ---: |
+| Reading a graph | Reads a note's graph text into a store and a plain graph, with its values, times and hashes. | §51 | 16 | 1395 | 40 |
+| The rules | The spec's rules run on a graph: types, readings, paths, certainty, provenance, judgements and completeness. | §51 | 15 | 1511 | 40 |
+| Joins and change sets | Graphs joined by claim with trust and a three-way merge, and change sets checked before they apply. | §51 | 13 | 1957 | 40 |
+| The mesh | Graphs joined into one mesh: certainty, time, text merges, same-as links, types and contexts. | §27 | 6 | 654 | 40 |
+| Clusters | Clusters and their centroids, cycles, groups for a huge graph, and how tightly each cluster holds. | §31 | 5 | 597 | 40 |
+| The library's entry point | The one API every caller requires, the command-line checker and its build. | §51 | 3 | 314 | 40 |
+| Views as text | Every view of a graph, and relationships, legends and paths written as Mermaid text. | §7 | 2 | 91 | 40 |
+| Altitude | Altitude as a query parameter, audience profiles, and the altitude and topic index. | §32 | 2 | 291 | 40 |
+| The process core | The eight kinds every process view reads, transitions and guards, and a run's log with its current states. | §34 | 2 | 304 | 40 |
+| The layout source | The Graphviz layout source the core hands to its worker, the same byte for byte as the Python one. | §9 | 1 | 315 | 40 |
+| Lenses | A lens as graph data: a saved query that answers fresh and is flagged when a schema it uses changes. | §33 | 1 | 104 | 40 |
+
+### Core (`packages/core`)
+
+```mermaid
+flowchart TB
+  core_entry["The entry point<br/><i>:Area</i> · 5 files"]
+  core_reading["Reading and drawing a note<br/><i>:Area</i> · 20 files"]
+  core_problems["Problems and fixes<br/><i>:Area</i> · 7 files"]
+  core_layout["Layout<br/><i>:Area</i> · 15 files"]
+  core_editing["Editing the text<br/><i>:Area</i> · 15 files"]
+  core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
+  core_style["The style graph<br/><i>:Area</i> · 12 files"]
+  core_diagram_types["Diagram types<br/><i>:Area</i> · 5 files"]
+  core_views["Views and untangling<br/><i>:Area</i> · 13 files"]
+  core_paths["Paths and motion<br/><i>:Area</i> · 5 files"]
+  core_properties["Properties and lists<br/><i>:Area</i> · 4 files"]
+  core_export["Exports<br/><i>:Area</i> · 14 files"]
+  core_proposals["Proposals<br/><i>:Area</i> · 13 files"]
+  core_links_images["Links and images<br/><i>:Area</i> · 8 files"]
+  core_ai["Sending to an AI<br/><i>:Area</i> · 11 files"]
+  core_steps["Steps, sources and import<br/><i>:Area</i> · 7 files"]
+  core_settings["Settings<br/><i>:Area</i> · 4 files"]
+  core_mesh["The graph mesh<br/><i>:Area</i> · 7 files"]
+  core_plugins["Plug-ins<br/><i>:Area</i> · 14 files"]
+  core_storage["Storage and changes<br/><i>:Area</i> · 6 files"]
+  core_massive["Huge graphs<br/><i>:Area</i> · 21 files"]
+  core_words["Words and languages<br/><i>:Area</i> · 40 files"]
+  core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
+  core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
+  core_export_code["Export to code<br/><i>:Area</i> · 3 files"]
+  core_ai_systems["AI systems<br/><i>:Area</i> · 2 files"]
+  core_altitude["Altitude<br/><i>:Area</i> · 4 files"]
+  core_process["Process core and views<br/><i>:Area</i> · 3 files"]
+  core_drawing_trust["Trust in the drawing<br/><i>:Area</i> · 6 files"]
+  core_runs["Runs and the debugger<br/><i>:Area</i> · 4 files"]
+  core_profiles["Personal profiles<br/><i>:Area</i> · 5 files"]
+  core_lenses["Lenses<br/><i>:Area</i> · 2 files"]
+  core_claude_gate["What Claude may see<br/><i>:Area</i> · 1 files"]
+  core_tools["Build and command line<br/><i>:Area</i> · 2 files"]
+  core_hosts["Host helpers<br/><i>:Area</i> · 3 files"]
+  core_view_types["View types<br/><i>:Area</i> · 12 files"]
+  core_tools -->|2| core_reading
+  core_tools -->|1| core_layout
+  core_drawing_trust -->|1| core_first_run
+  core_editing -->|21| core_reading
+  core_editing -->|2| core_properties
+  core_editing -->|2| core_problems
+  core_editing -->|7| core_words
+  core_ai -->|4| core_reading
+  core_ai -->|7| core_proposals
+  core_ai -->|1| core_editing
+  core_ai -->|10| core_words
+  core_ai -->|6| core_settings
+  core_ai_systems -->|1| core_permissions
+  core_ai -->|3| core_views
+  core_ai_systems -->|2| core_proposals
+  core_ai -->|1| core_plugins
+  core_altitude -->|1| core_ai
+  core_reading -->|3| core_style
+  core_layout -->|8| core_reading
+  core_reading -->|10| core_words
+  core_editing -->|1| core_style
+  core_storage -->|5| core_reading
+  core_storage -->|1| core_export
+  core_storage -->|1| core_properties
+  core_storage -->|2| core_entry
+  core_storage -->|2| core_proposals
+  core_storage -->|1| core_style
+  core_storage -->|1| core_words
+  core_claude_gate -->|3| core_ai
+  core_claude_gate -->|2| core_words
+  core_claude_gate -->|1| core_settings
+  core_problems -->|19| core_reading
+  core_problems -->|7| core_words
+  core_diagram_types -->|2| core_layout
+  core_diagram_types -->|7| core_reading
+  core_diagram_types -->|2| core_plugins
+  core_diagram_types -->|4| core_style
+  core_diagram_types -->|1| core_view_types
+  core_diagram_types -->|4| core_words
+  core_plugins -->|7| core_storage
+  core_plugins -->|7| core_words
+  core_steps -->|3| core_export
+  core_steps -->|9| core_words
+  core_problems -->|3| core_editing
+  core_massive -->|18| core_layout
+  core_views -->|14| core_reading
+  core_views -->|3| core_layout
+  core_views -->|12| core_words
+  core_views -->|2| core_properties
+  core_layout -->|7| core_plugins
+  core_words -->|2| core_reading
+  core_reading -->|1| core_notes
+  core_reading -->|3| core_paths
+  core_reading -->|7| core_layout
+  core_reading -->|3| core_problems
+  core_reading -->|2| core_editing
+  core_massive -->|1| core_views
+  core_massive -->|13| core_reading
+  core_export_code -->|1| core_proposals
+  core_export -->|7| core_words
+  core_export -->|1| core_notes
+  core_export -->|3| core_layout
+  core_export -->|5| core_entry
+  core_export -->|8| core_reading
+  core_export -->|5| core_style
+  core_export -->|3| core_paths
+  core_export -->|1| core_first_run
+  core_export -->|3| core_links_images
+  core_export -->|3| core_settings
+  core_export -->|3| core_views
+  core_massive -->|2| core_plugins
+  core_massive -->|5| core_style
+  core_massive -->|3| core_words
+  core_problems -->|1| core_entry
+  core_hosts -->|1| core_ai
+  core_hosts -->|2| core_layout
+  core_hosts -->|1| core_words
+  core_hosts -->|1| core_settings
+  core_links_images -->|6| core_words
+  core_links_images -->|1| core_steps
+  core_links_images -->|1| core_entry
+  core_entry -->|2| core_lenses
+  core_mesh -->|1| core_editing
+  core_mesh -->|8| core_reading
+  core_plugins -->|4| core_first_run
+  core_plugins -->|4| core_diagram_types
+  core_plugins -->|1| core_view_types
+  core_plugins -->|8| core_layout
+  core_mesh -->|3| core_process
+  core_mesh -->|4| core_runs
+  core_entry -->|13| core_reading
+  core_entry -->|10| core_editing
+  core_entry -->|6| core_storage
+  core_entry -->|4| core_plugins
+  core_entry -->|5| core_layout
+  core_entry -->|5| core_problems
+  core_entry -->|6| core_words
+  core_entry -->|5| core_style
+  core_entry -->|2| core_first_run
+  core_entry -->|4| core_paths
+  core_entry -->|3| core_properties
+  core_entry -->|5| core_links_images
+  core_entry -->|9| core_export
+  core_entry -->|2| core_diagram_types
+  core_entry -->|11| core_views
+  core_entry -->|2| core_massive
+  core_entry -->|5| core_steps
+  core_entry -->|3| core_settings
+  core_entry -->|1| core_notes
+  core_entry -->|8| core_proposals
+  core_entry -->|7| core_ai
+  core_entry -->|1| core_claude_gate
+  core_entry -->|2| core_mesh
+  core_entry -->|4| core_altitude
+  core_entry -->|1| core_profiles
+  core_properties -->|10| core_reading
+  core_properties -->|1| core_layout
+  core_properties -->|1| core_style
+  core_properties -->|1| core_problems
+  core_properties -->|2| core_words
+  core_properties -->|3| core_editing
+  core_layout -->|1| core_ai
+  core_layout -->|1| core_entry
+  core_layout -->|1| core_settings
+  core_layout -->|2| core_diagram_types
+  core_layout -->|1| core_view_types
+  core_lenses -->|1| core_words
+  core_paths -->|9| core_reading
+  core_paths -->|2| core_layout
+  core_paths -->|3| core_style
+  core_paths -->|7| core_words
+  core_links_images -->|5| core_reading
+  core_links_images -->|1| core_editing
+  core_properties -->|1| core_notes
+  core_links_images -->|1| core_properties
+  core_mesh -->|1| core_storage
+  core_mesh -->|3| core_massive
+  core_mesh -->|2| core_ai
+  core_mesh -->|1| core_layout
+  core_notes -->|8| core_reading
+  core_notes -->|1| core_properties
+  core_notes -->|2| core_words
+  core_reading -->|2| core_properties
+  core_reading -->|2| core_links_images
+  core_reading -->|1| core_diagram_types
+  core_reading -->|2| core_views
+  core_storage -->|1| core_ai
+  core_notes -->|1| core_editing
+  core_massive -->|1| core_entry
+  core_editing -->|1| core_layout
+  core_editing -->|1| core_export_code
+  core_editing -->|1| core_settings
+  core_reading -->|4| core_entry
+  core_paths -->|1| core_export
+  core_paths -->|2| core_entry
+  core_paths -->|1| core_notes
+  core_paths -->|1| core_problems
+  core_paths -->|3| core_editing
+  core_links_images -->|1| core_layout
+  core_links_images -->|3| core_style
+  core_runs -->|1| core_paths
+  core_plugins -->|3| core_reading
+  core_plugins -->|1| core_style
+  core_plugins -->|1| core_claude_gate
+  core_plugins -->|3| core_export
+  core_process -->|1| core_runs
+  core_proposals -->|30| core_reading
+  core_proposals -->|4| core_properties
+  core_proposals -->|5| core_editing
+  core_proposals -->|15| core_words
+  core_proposals -->|1| core_problems
+  core_proposals -->|1| core_export
+  core_words -->|2| core_settings
+  core_settings -->|1| core_layout
+  core_settings -->|2| core_ai
+  core_settings -->|2| core_words
+  core_steps -->|12| core_reading
+  core_steps -->|1| core_layout
+  core_massive -->|1| core_diagram_types
+  core_steps -->|3| core_views
+  core_steps -->|2| core_plugins
+  core_steps -->|4| core_proposals
+  core_steps -->|1| core_style
+  core_massive -->|1| core_ai
+  core_massive -->|1| core_properties
+  core_massive -->|2| core_mesh
+  core_settings -->|3| core_reading
+  core_settings -->|1| core_editing
+  core_style -->|5| core_layout
+  core_style -->|2| core_paths
+  core_style -->|19| core_reading
+  core_style -->|3| core_massive
+  core_style -->|2| core_links_images
+  core_style -->|4| core_views
+  core_style -->|10| core_words
+  core_style -->|3| core_diagram_types
+  core_style -->|1| core_problems
+  core_style -->|4| core_editing
+  core_style -->|1| core_properties
+  core_first_run -->|1| core_entry
+  core_mesh -->|4| core_proposals
+  core_mesh -->|1| core_entry
+  core_mesh -->|1| core_words
+  core_diagram_types -->|2| core_properties
+  core_views -->|6| core_style
+  core_views -->|2| core_entry
+  core_views -->|1| core_paths
+  core_views -->|1| core_settings
+  core_view_types -->|12| core_layout
+  core_view_types -->|12| core_plugins
+  core_view_types -->|8| core_diagram_types
+  core_view_types -->|1| core_massive
+  core_view_types -->|2| core_words
+  core_view_types -->|1| core_properties
+  core_views -->|2| core_editing
+```
+
+| Area | What it does | Spec | Files | Lines | Ceiling |
+| --- | --- | --- | ---: | ---: | ---: |
+| Words and languages | Every word the person reads, in one catalogue per area, with translations, test languages, direction and locale formats. | §42 | 40 | 3800 | 40 |
+| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 21 | 3052 | 40 |
+| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 2932 | 40 |
+| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 15 | 2670 | 40 |
+| Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 15 | 2171 | 40 |
+| Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 14 | 1766 | 40 |
+| Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 14 | 1991 | 40 |
+| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 13 | 2414 | 40 |
+| Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 13 | 1954 | 40 |
+| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 12 | 2200 | 40 |
+| View types | The view types drawn without Graphviz: blocks, chords, density, ego, force, matrix, plan, treemap. | §7 | 12 | 1511 | 40 |
+| Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 11 | 1316 | 40 |
+| Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
+| Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
+| Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1183 | 40 |
+| The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 7 | 844 | 40 |
+| Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 6 | 951 | 40 |
+| Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 511 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 713 | 40 |
+| Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 5 | 784 | 40 |
+| Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 5 | 1008 | 40 |
+| Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
+| Notes on things | The `///` comment lines a thing or link owns, and the note they make. | §24 | 4 | 305 | 40 |
+| Properties and lists | Every property of a thing or link, shown inline or in the inspector, lists among them. | §14 | 4 | 899 | 40 |
+| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 4 | 623 | 40 |
+| Altitude | The altitude and topic index of a note, moving between altitudes, drafts at the bands next to a thing, and a transition that changes depth. | §32 | 4 | 231 | 40 |
+| Runs and the debugger | Test runs of a process, stepped and paused, intent checks kept live, saved scenarios and playback. | §35 | 4 | 744 | 40 |
+| First run, shortcuts and theme | The first graph from an example, every keyboard shortcut in one list, and the interface's design tokens. | §44 | 3 | 350 | 40 |
+| Export to code | Exporting a graph to code: its gap summary, a setting's boundary rules, and secrets held by name only. | §38 | 3 | 398 | 40 |
+| Process core and views | One process core under every process view, what each view cannot show, and edits from any view written into the core. | §34 | 3 | 377 | 40 |
+| Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder. | §10 | 3 | 184 | 40 |
+| Permissions | Who may read or write a thing through a surface the engine serves, and how a change is previewed and confirmed. | §39 | 2 | 486 | 40 |
+| AI systems | An outside AI system querying the knowledge under its permissions, and the scoring of the writes it proposes. | §37 | 2 | 433 | 40 |
+| Lenses | The lenses a person can open: the ready-made ones, the saved ones, and how often and how lately each is run. | §33 | 2 | 198 | 40 |
+| Build and command line | The build of the layout worker, and the layout source written from the command line. | §9 | 2 | 61 | 40 |
+| What Claude may see | What the browser editor may show Claude, and never a credential. | §26 | 1 | 172 | 40 |
+
+Areas that import each other, which a split would have to untangle:
+
+- Editing the text ↔ Reading and drawing a note
+- Editing the text ↔ Properties and lists
+- Editing the text ↔ Problems and fixes
+- Sending to an AI ↔ Settings
+- Reading and drawing a note ↔ The style graph
+- Layout ↔ Reading and drawing a note
+- Reading and drawing a note ↔ Words and languages
+- Editing the text ↔ The style graph
+- Problems and fixes ↔ Reading and drawing a note
+- Diagram types ↔ Layout
+- Diagram types ↔ Reading and drawing a note
+- Diagram types ↔ Plug-ins
+- Diagram types ↔ The style graph
+- Diagram types ↔ View types
+- Layout ↔ Plug-ins
+- Exports ↔ Paths and motion
+- Huge graphs ↔ The style graph
+- Plug-ins ↔ View types
+- The entry point ↔ Reading and drawing a note
+- The entry point ↔ Storage and changes
+- The entry point ↔ Layout
+- The entry point ↔ Problems and fixes
+- The entry point ↔ First run, shortcuts and theme
+- The entry point ↔ Paths and motion
+- The entry point ↔ Links and images
+- The entry point ↔ Exports
+- The entry point ↔ Views and untangling
+- The entry point ↔ Huge graphs
+- The entry point ↔ The graph mesh
+- Properties and lists ↔ Reading and drawing a note
+- Properties and lists ↔ The style graph
+- Layout ↔ Settings
+- Layout ↔ View types
+- Paths and motion ↔ Reading and drawing a note
+- Paths and motion ↔ The style graph
+- Links and images ↔ Reading and drawing a note
+- Notes on things ↔ Reading and drawing a note
+- Notes on things ↔ Properties and lists
+- Reading and drawing a note ↔ Views and untangling
+- Editing the text ↔ Settings
+- Links and images ↔ The style graph
+- Settings ↔ Words and languages
+- Huge graphs ↔ The graph mesh
+- The style graph ↔ Views and untangling
 
 ## The interfaces
 
@@ -69,10 +495,10 @@ passes, it fits.
 
 | Interface | Where it is defined | Requirements |
 |---|---|---|
-| [Host interface (DisplayHost)](Adding-a-host) | [`packages/core/src/display/host.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/src/display/host.ts)<br/>checks: [`packages/core/src/display/host-contract.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/src/display/host-contract.ts) | 🟡 `host_contract_published`<br/>🟡 `hosts_pass_contract` |
-| [Plug-in interface](Writing-a-plug-in) | [`packages/core/src/plugins.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/src/plugins.ts)<br/>checks: [`packages/core/src/plugins-contract.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/src/plugins-contract.ts) | 🟡 `plugin_interface`<br/>🟡 `plugin_manifest_limits`<br/>🟡 `plugin_contract_suites`<br/>🟡 `plugin_theme_tokens` |
-| Storage interface | Not written yet | ⏳ `storage_contract` |
-| [Problems and fixes (Language Server Protocol shapes)](Developer-reference) | [`packages/graph-spec/src/reader/problem-codes.json`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/graph-spec/src/reader/problem-codes.json) | ✅ `lsp_shapes`<br/>🟡 `problem_codes` |
+| [Host interface (DisplayHost)](Adding-a-host) | [`packages/core/src/display/host.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/src/display/host.ts)<br/>checks: [`packages/core/src/display/host-contract.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/src/display/host-contract.ts) | 🌙 `host_contract_published`<br/>🌙 `hosts_pass_contract` |
+| [Plug-in interface](Writing-a-plug-in) | [`packages/core/src/plugins.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/src/plugins.ts)<br/>checks: [`packages/core/src/plugins-contract.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/src/plugins-contract.ts) | 🟡 `plugin_interface`<br/>🌙 `plugin_manifest_limits`<br/>🟡 `plugin_contract_suites`<br/>🌙 `plugin_theme_tokens` |
+| Storage interface | Not written yet | 🌙 `storage_contract` |
+| [Problems and fixes (Language Server Protocol shapes)](Developer-reference) | [`packages/graph-spec/src/reader/problem-codes.json`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/graph-spec/src/reader/problem-codes.json) | ✅ `lsp_shapes`<br/>🌙 `problem_codes` |
 
 ## How a note becomes a drawing
 
@@ -125,29 +551,33 @@ flowchart LR
     affected_tests_by_imports["affected_tests_by_imports<br/><i>:Requirement</i>"]
   end
   s43 --- g_released
+  subgraph g_nightly["🌙 Nightly only"]
+    plugin_manifest_limits["plugin_manifest_limits<br/><i>:Requirement</i>"]
+    hosts_pass_contract["hosts_pass_contract<br/><i>:Requirement</i>"]
+    layers_checked["layers_checked<br/><i>:Requirement</i>"]
+    structure_checked["structure_checked<br/><i>:Requirement</i>"]
+    plugin_rtl["plugin_rtl<br/><i>:Requirement</i>"]
+    plugin_point_versions["plugin_point_versions<br/><i>:Requirement</i>"]
+  end
+  s43 --- g_nightly
   subgraph g_part["🟡 Being built"]
     plugin_interface["plugin_interface<br/><i>:Requirement</i>"]
-    plugin_manifest_limits["plugin_manifest_limits<br/><i>:Requirement</i>"]
     plugin_contract_suites["plugin_contract_suites<br/><i>:Requirement</i>"]
-    hosts_pass_contract["hosts_pass_contract<br/><i>:Requirement</i>"]
   end
   s43 --- g_part
-  subgraph g_open["⏳ Planned"]
-    layers_checked["layers_checked<br/><i>:Requirement</i>"]
-    plugin_rtl["plugin_rtl<br/><i>:Requirement</i>"]
-  end
-  s43 --- g_open
 ```
 
 | Requirement | Where it stands | Level | Rule |
 |---|---|---|---|
 | `plugin_interface` | 🟡 Being built | must | Diagram types, data exports, graph steps and sources, storage backends, AI providers and the commands and panels a plug-in adds must be reached through one typed, versioned plug-in interface, published with the library, and the built-in ones must register through it too. |
-| `plugin_manifest_limits` | 🟡 Being built | must | A plug-in must declare in a manifest the extension points and host abilities it uses and get nothing else, and a plug-in that throws or runs too long must be stopped and named, never leave a drawing blank. |
+| `plugin_manifest_limits` | 🌙 Nightly only | must | A plug-in must declare in a manifest the extension points and host abilities it uses and get nothing else, and a plug-in that throws or runs too long must be stopped and named, never leave a drawing blank. |
 | `plugin_contract_suites` | 🟡 Being built | must | Each extension point must ship a contract suite that any plug-in can run against itself, and every built-in must pass it in CI. |
-| `hosts_pass_contract` | 🟡 Being built | must | Every host's adapter, Obsidian's, the browser page's, the standalone app's and VS Code's, must pass the one shared host contract suite in CI, run against the real adapter. |
-| `layers_checked` | ⏳ Planned | must | Each layer must import only the layers below it, from the graph format library through the core, the display layer and the plug-ins to the hosts, checked in CI on every change. |
+| `hosts_pass_contract` | 🌙 Nightly only | must | Every host's adapter, Obsidian's, the browser page's, the standalone app's and VS Code's, must pass the one shared host contract suite in CI, run against the real adapter. |
+| `layers_checked` | 🌙 Nightly only | must | Each layer must import only the layers below it, from the graph format library through the core, the display layer and the plug-ins to the hosts, checked in CI on every change. |
+| `structure_checked` | 🌙 Nightly only | must | The code's structure must be a graph in requirements/architecture.gql: each part cut into areas, each area naming its files, what it does and the spec section it serves. Every shipped file of such a part must be in exactly one area, and an area must hold no more files than its ceiling, 40 unless the graph says otherwise, checked in CI on every change. The wiki's Architecture page must draw the areas and the imports between them from the graph each time it is made (Roger, 24 Oct 2026). |
 | `affected_tests_by_imports` | ✅ Released | must | The quick test run must choose, besides the tests named after a changed module, every test that reaches it through the import graph, by importing it directly or through others or by naming it to build, and run the whole suite only for a change no test reaches or one every test shares. |
-| `plugin_rtl` | ⏳ Planned | must | Every plug-in must work in a right-to-left language: what it adds reads in the host's direction, keeps the person's names in their own direction and uses logical sides only, checked by its extension point's contract suite (Roger, 18 Oct 2026). |
+| `plugin_rtl` | 🌙 Nightly only | must | Every plug-in must work in a right-to-left language: what it adds reads in the host's direction, keeps the person's names in their own direction and uses logical sides only, checked by its extension point's contract suite (Roger, 18 Oct 2026). |
+| `plugin_point_versions` | 🌙 Nightly only | must | The plug-in interface and each extension point must carry a version, major.minor. A host must load a plug-in built for the same major and a minor no higher, and a point that moves on must refuse only the plug-ins that use it, naming that point. |
 
 ## Designs
 
@@ -158,3 +588,10 @@ flowchart LR
 - Graph notes in Microsoft 365 Copilot Cowork: [Copilot Cowork skill design](Copilot-Cowork-skill-design).
 - An AI breaking prose into a graph shown as a proposal: [text to graph design](Text-to-graph-design).
 - Claude showing a graph, walking you through it and taking your decision: [Claude presents and decides design](Claude-presents-and-decides-design).
+- Who and what each part trusts, where that trust ends, and the gaps found: [trust model](Trust-model).
+- Opening, drawing and moving around a graph of 2,000 to 50,000 things in close to real time, measured:
+  [massive graphs design](Massive-graphs-design).
+- Clusters a person writes or an algorithm finds, and the centroids that sum them up, on the big-graph groups engine:
+  [clusters design](Clusters-design).
+- Formatting by rule, intents that things support or contradict, and calculated values with totals:
+  [rules, intents and calculated values design](Rules-intents-and-calculated-values-design).

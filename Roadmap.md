@@ -10,32 +10,43 @@ gantt
   Wave 1 · Slice 3 finish :done, 2026-09-04, 2026-09-17
   Wave 2 · Slice 4 notes in the editor :done, 2026-09-18, 2026-10-01
   Wave 3 · Slice 4 viewer aids :done, 2026-10-02, 2026-10-15
+  Wave 4 · Slice 4 finish and slice 5 :done, 2026-10-16, 2026-10-20
+  Wave 5 · Automated quality and releases :done, 2026-10-21, 2026-10-22
+  Wave 7 · Language  theming  the standalone app and massive graphs :done, 2026-10-28, 2026-10-30
+  Wave 8 · Clusters  new views and the VS Code plugin :done, 2026-10-31, 2026-11-06
+  Wave 9 · Slice 6 the mesh :done, 2026-11-07, 2026-11-13
+  Wave 10 · Slice 7 clusters  lenses and process :done, 2026-11-14, 2026-11-16
+  Wave 11 · Slice 8 permissions  AI and export :done, 2026-11-17, 2026-11-20
+  Wave 12 · Slice 8 runs  drawing and profiles :done, 2026-11-21, 2026-11-23
   section Now
-  Wave 4 · Slice 4 finish and slice 5 :active, 2026-10-16, 2026-10-29
+  Wave 6 · Host  storage and plug-in contracts :active, 2026-10-23, 2026-10-27
   section Next
-  Wave 5 · Automated quality and releases :2026-10-30, 2026-11-12
-  Wave 6 · Host  storage and plug-in contracts :2026-11-13, 2026-11-26
+  Wave 13 · Slice 9 store  sync and network :2026-11-24, 2026-11-25
+  Wave 14 · Slice 9 web  corporate and iOS :2026-11-26, 2026-11-30
   section Later
-  Wave 7 · Language  theming and the standalone app :2026-11-27, 2026-12-10
-  Wave 8 · VS Code plugin :2026-12-11, 2026-12-24
-  Wave 9 · Slice 6 the mesh :2027-01-04, 2027-01-17
-  Wave 10 · Slice 7 clusters  lenses and process :2027-01-18, 2027-01-31
-  Wave 11 · Slice 8 permissions  AI and export :2027-02-01, 2027-02-14
-  Wave 12 · Slice 8 runs  drawing and profiles :2027-02-15, 2027-02-28
-  Wave 13 · Slice 9 store  sync and network :2027-03-01, 2027-03-14
-  Wave 14 · Slice 9 web  corporate and iOS :2027-03-15, 2027-03-28
-  Wave 15 · Obsidian community release :2027-03-29, 2027-04-11
+  Wave 15 · Obsidian community release :2026-12-01, 2026-12-02
   section Held
-  Wave 16 · Held  whiteboard board and graph :2027-04-12, 2027-04-25
-  Wave 17 · Held  whiteboard brainstorming and working together :2027-04-26, 2027-05-09
-  Wave 18 · Held  Copilot Cowork skill :2027-05-10, 2027-05-23
-  Wave 19 · Held  text to graph with AI :2027-05-24, 2027-06-06
-  Wave 20 · Held  project home page :done, 2027-06-07, 2027-06-20
-  Wave 21 · Held  developer site :2027-06-21, 2027-07-04
-  Wave 22 · Held  graphs in a GitHub repository :2027-07-05, 2027-07-18
-  Wave 23 · Held  Claude presents and decides in Claude Code :2027-07-19, 2027-08-01
-  Wave 24 · Held  graphs and decisions in Claude chat :2027-08-02, 2027-08-15
-  Roger’s held changes  after all waves :2027-08-16, 2027-08-29
+  Wave 16 · Held  rules and looks :2026-12-03, 2026-12-04
+  Wave 17 · Held  calculated values and the table view :2026-12-05, 2026-12-07
+  Wave 18 · Held  intents and the pole view :2026-12-08, 2026-12-09
+  Wave 19 · Held  AI suggestions for categories and intents :2026-12-10, 2026-12-10
+  Wave 20 · Held  discovery in large graphs :2026-12-11, 2026-12-12
+  Wave 21 · Held  whiteboard board and graph :2026-12-13, 2026-12-17
+  Wave 22 · Held  whiteboard brainstorming and working together :2026-12-18, 2026-12-19
+  Wave 23 · Held  Copilot Cowork skill :2026-12-20, 2026-12-21
+  Wave 24 · Held  text to graph with AI :2026-12-22, 2026-12-24
+  Wave 25 · Held  project home page :done, 2026-12-25, 2026-12-26
+  Wave 26 · Held  developer site :2026-12-27, 2026-12-28
+  Wave 27 · Held  graphs in a GitHub repository :2026-12-29, 2026-12-31
+  Wave 28 · Held  Claude presents and decides in Claude Code :2027-01-01, 2027-01-02
+  Wave 29 · Held  graphs and decisions in Claude chat :2027-01-03, 2027-01-04
+  Wave 30 · Held  the graph spec versioned and written down for other programs :2027-01-05, 2027-01-07
+  Wave 31 · Held  AI rules in the graph spec that agree :2027-01-08, 2027-01-09
+  Wave 32 · Held  a graph spec that reads easily  and its smaller gaps :2027-01-10, 2027-01-11
+  Wave 33 · Held  data tables and cubes :2027-01-12, 2027-01-14
+  Wave 34 · Held  massive graphs read in parts :done, 2027-01-15, 2027-01-18
+  Wave 35 · Held  storage of your choice :2027-01-19, 2027-01-22
+  Roger’s held changes  after all waves :2027-01-23, 2027-01-30
   section Releases
   0.4.3 :milestone, 2026-10-13, 0d
   0.5.0 :milestone, 2026-10-16, 0d
@@ -48,28 +59,39 @@ gantt
 | Wave 1 · Slice 3 finish | 4 Sept 2026 to 17 Sept 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 2 · Slice 4 notes in the editor | 18 Sept 2026 to 1 Oct 2026 (estimate) | 4 / 4 | ✅ Done | — |
 | Wave 3 · Slice 4 viewer aids | 2 Oct 2026 to 15 Oct 2026 (estimate) | 6 / 6 | ✅ Done | 2 (0.4.3 to 0.4.5) |
-| Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 29 Oct 2026 (estimate) | 62 / 65 | 🟡 Now | 3 (0.5.0 to 0.7.0) |
-| Wave 5 · Automated quality and releases | 30 Oct 2026 to 12 Nov 2026 (estimate) | 17 / 20 | ⏳ Later | — |
-| Wave 6 · Host, storage and plug-in contracts | 13 Nov 2026 to 26 Nov 2026 (estimate) | 1 / 11 | ⏳ Later | — |
-| Wave 7 · Language, theming and the standalone app | 27 Nov 2026 to 10 Dec 2026 (estimate) | 4 / 20 | ⏳ Later | — |
-| Wave 8 · VS Code plugin | 11 Dec 2026 to 24 Dec 2026 (estimate) | 0 / 1 | ⏳ Later | — |
-| Wave 9 · Slice 6 the mesh | 4 Jan 2027 to 17 Jan 2027 (estimate) | 0 / 22 | ⏳ Later | — |
-| Wave 10 · Slice 7 clusters, lenses and process | 18 Jan 2027 to 31 Jan 2027 (estimate) | 0 / 33 | ⏳ Later | — |
-| Wave 11 · Slice 8 permissions, AI and export | 1 Feb 2027 to 14 Feb 2027 (estimate) | 0 / 21 | ⏳ Later | — |
-| Wave 12 · Slice 8 runs, drawing and profiles | 15 Feb 2027 to 28 Feb 2027 (estimate) | 0 / 27 | ⏳ Later | — |
-| Wave 13 · Slice 9 store, sync and network | 1 Mar 2027 to 14 Mar 2027 (estimate) | 0 / 6 | ⏳ Later | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 15 Mar 2027 to 28 Mar 2027 (estimate) | 0 / 9 | ⏳ Later | — |
-| Wave 15 · Obsidian community release | 29 Mar 2027 to 11 Apr 2027 (estimate) | 1 / 2 | ⏳ Later | — |
-| Wave 16 · Held: whiteboard board and graph | 12 Apr 2027 to 25 Apr 2027 (estimate) | 0 / 18 | ⏳ Later | — |
-| Wave 17 · Held: whiteboard brainstorming and working together | 26 Apr 2027 to 9 May 2027 (estimate) | 0 / 11 | ⏳ Later | — |
-| Wave 18 · Held: Copilot Cowork skill | 10 May 2027 to 23 May 2027 (estimate) | 0 / 7 | ⏳ Later | — |
-| Wave 19 · Held: text to graph with AI | 24 May 2027 to 6 Jun 2027 (estimate) | 0 / 7 | ⏳ Later | — |
-| Wave 20 · Held: project home page | 7 Jun 2027 to 20 Jun 2027 (estimate) | 1 / 1 | ✅ Done | — |
-| Wave 21 · Held: developer site | 21 Jun 2027 to 4 Jul 2027 (estimate) | 0 / 1 | ⏳ Later | — |
-| Wave 22 · Held: graphs in a GitHub repository | 5 Jul 2027 to 18 Jul 2027 (estimate) | 0 / 4 | ⏳ Later | — |
-| Wave 23 · Held: Claude presents and decides in Claude Code | 19 Jul 2027 to 1 Aug 2027 (estimate) | 0 / 6 | ⏳ Later | — |
-| Wave 24 · Held: graphs and decisions in Claude chat | 2 Aug 2027 to 15 Aug 2027 (estimate) | 0 / 5 | ⏳ Later | — |
-| Roger’s held changes, after all waves | 16 Aug 2027 to 29 Aug 2027 (estimate) | — | ⏳ Later | — |
+| Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 20 Oct 2026 (estimate) | 65 / 65 | ✅ Done | 3 (0.5.0 to 0.7.0) |
+| Wave 5 · Automated quality and releases | 21 Oct 2026 to 22 Oct 2026 (estimate) | 27 / 27 | ✅ Done | — |
+| Wave 6 · Host, storage and plug-in contracts | 23 Oct 2026 to 27 Oct 2026 (estimate) | 29 / 31 | 🟡 Now | — |
+| Wave 7 · Language, theming, the standalone app and massive graphs | 28 Oct 2026 to 30 Oct 2026 (estimate) | 41 / 41 | ✅ Done | — |
+| Wave 8 · Clusters, new views and the VS Code plugin | 31 Oct 2026 to 6 Nov 2026 (estimate) | 15 / 15 | ✅ Done | — |
+| Wave 9 · Slice 6 the mesh | 7 Nov 2026 to 13 Nov 2026 (estimate) | 26 / 26 | ✅ Done | — |
+| Wave 10 · Slice 7 clusters, lenses and process | 14 Nov 2026 to 16 Nov 2026 (estimate) | 25 / 25 | ✅ Done | — |
+| Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
+| Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
+| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 1 / 25 | ⏳ Later | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 1 / 9 | ⏳ Later | — |
+| Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 1 / 2 | ⏳ Later | — |
+| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 0 / 18 | ⏳ Later | — |
+| Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 0 / 9 | ⏳ Later | — |
+| Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 1 / 8 | ⏳ Later | — |
+| Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 0 / 5 | ⏳ Later | — |
+| Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 (estimate) | 0 / 10 | ⏳ Later | — |
+| Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (estimate) | 0 / 18 | ⏳ Later | — |
+| Wave 22 · Held: whiteboard brainstorming and working together | 18 Dec 2026 to 19 Dec 2026 (estimate) | 0 / 11 | ⏳ Later | — |
+| Wave 23 · Held: Copilot Cowork skill | 20 Dec 2026 to 21 Dec 2026 (estimate) | 0 / 7 | ⏳ Later | — |
+| Wave 24 · Held: text to graph with AI | 22 Dec 2026 to 24 Dec 2026 (estimate) | 0 / 7 | ⏳ Later | — |
+| Wave 25 · Held: project home page | 25 Dec 2026 to 26 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
+| Wave 26 · Held: developer site | 27 Dec 2026 to 28 Dec 2026 (estimate) | 0 / 1 | ⏳ Later | — |
+| Wave 27 · Held: graphs in a GitHub repository | 29 Dec 2026 to 31 Dec 2026 (estimate) | 0 / 4 | ⏳ Later | — |
+| Wave 28 · Held: Claude presents and decides in Claude Code | 1 Jan 2027 to 2 Jan 2027 (estimate) | 0 / 6 | ⏳ Later | — |
+| Wave 29 · Held: graphs and decisions in Claude chat | 3 Jan 2027 to 4 Jan 2027 (estimate) | 0 / 5 | ⏳ Later | — |
+| Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 0 / 10 | ⏳ Later | — |
+| Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 0 / 1 | ⏳ Later | — |
+| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 1 / 9 | ⏳ Later | — |
+| Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 0 / 10 | ⏳ Later | — |
+| Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 1 / 1 | ✅ Done | — |
+| Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 0 / 3 | ⏳ Later | — |
+| Roger’s held changes, after all waves | 23 Jan 2027 to 30 Jan 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
 
@@ -86,8 +108,6 @@ gantt
 
 - **Viewer aids** (W15): 6 of 6 proved
 
-## Now
-
 ### Wave 4 · Slice 4 finish and slice 5
 
 - **Editor server and its security** (C0): 11 of 11 proved
@@ -101,71 +121,83 @@ gantt
 - **WCAG 2.2 AA for every interface** (W34): 3 of 3 proved
 - **Tests make their own files** (W35): 2 of 2 proved
 - **Moving boxes** (W36): 6 of 6 proved
-- **Links, attachments and rich details** (W7): 11 of 12 proved
-- **Sources, steps and views across notes** (W10): 8 of 10 proved
-
-## Next
+- **Links, attachments and rich details** (W7): 12 of 12 proved
+- **Sources, steps and views across notes** (W10): 10 of 10 proved
 
 ### Wave 5 · Automated quality and releases
 
 - **Changes view and pull request review** (V1): 2 of 2 proved
-- **Project wiki and user guide** (D1): 5 of 5 proved
-- **Automated quality checks** (A1): 7 of 10 proved
+- **Project wiki and user guide** (D1): 8 of 8 proved
+- **Automated quality checks** (A1): 10 of 10 proved
 - **Library release on GitHub** (R1): 3 of 3 proved
+- **Every graph-spec rule checked in CI** (GS1): 4 of 4 proved
 
-### Wave 6 · Host, storage and plug-in contracts
+### Wave 7 · Language, theming, the standalone app and massive graphs
 
-- **Layer and contract tests, and tests picked by imports** (T1): 1 of 4 proved
-- **Host and storage contracts** (L1): 0 of 2 proved
-- **Plug-in interface** (P1): 0 of 5 proved
+- **Language, culture and direction** (G1): 11 of 11 proved
+- **Theming and the standard interface needs** (U1): 8 of 8 proved
+- **Standalone app** (H1): 3 of 3 proved
+- **Massive graphs on your own machine** (Z1): 19 of 19 proved
 
-## Later
+### Wave 8 · Clusters, new views and the VS Code plugin
 
-### Wave 7 · Language, theming and the standalone app
-
-- **Language, culture and direction** (G1): 2 of 11 proved
-- **Theming and the standard interface needs** (U1): 2 of 8 proved
-- **Standalone app** (H1): 0 of 1 proved
-
-### Wave 8 · VS Code plugin
-
-- **VS Code plugin** (H2): 0 of 1 proved
+- **Clusters on the shared groups engine** (V3): 8 of 8 proved
+- **New view types on the drawing marks** (V2): 6 of 6 proved
+- **VS Code plugin** (H2): 1 of 1 proved
 
 ### Wave 9 · Slice 6 the mesh
 
-- **Type and instance** (W16): 0 of 10 proved
-- **Certainty and contested links** (W17): 0 of 7 proved
-- **Time and provenance** (W18): 0 of 3 proved
-- **Mesh join** (W19): 0 of 2 proved
+- **Type and instance** (W16): 14 of 14 proved
+- **Certainty and contested links** (W17): 7 of 7 proved
+- **Time and provenance** (W18): 3 of 3 proved
+- **Mesh join** (W19): 2 of 2 proved
 
 ### Wave 10 · Slice 7 clusters, lenses and process
 
-- **Clusters and centroids** (W20): 0 of 10 proved
-- **Lenses as graph data** (W22): 0 of 3 proved
-- **Altitude and audience profiles** (W21): 0 of 9 proved
-- **Process core and views** (W23): 0 of 11 proved
+- **Cluster certainty** (W20): 2 of 2 proved
+- **Lenses as graph data** (W22): 3 of 3 proved
+- **Altitude and audience profiles** (W21): 9 of 9 proved
+- **Process core and views** (W23): 11 of 11 proved
 
 ### Wave 11 · Slice 8 permissions, AI and export
 
-- **Permissions** (W28): 0 of 8 proved
-- **AI query contract and write scoring** (W26): 0 of 7 proved
-- **Export gaps and secrets** (W27): 0 of 6 proved
+- **Permissions** (W28): 8 of 8 proved
+- **AI query contract and write scoring** (W26): 7 of 7 proved
+- **Export gaps and secrets** (W27): 6 of 6 proved
+- **Contexts: where links may join** (CX1): 6 of 6 proved
 
 ### Wave 12 · Slice 8 runs, drawing and profiles
 
-- **Runs, tests and debugger** (W24): 0 of 8 proved
-- **Trust in the drawing and the theme graph** (W25): 0 of 12 proved
-- **Personal profiles** (W29): 0 of 7 proved
+- **Runs, tests and debugger** (W24): 8 of 8 proved
+- **Trust in the drawing and the theme graph** (W25): 8 of 8 proved
+- **Personal profiles** (W29): 7 of 7 proved
+
+## Now
+
+### Wave 6 · Host, storage and plug-in contracts
+
+- **Trust model review** (TM1): 4 of 4 proved
+- **Layer and contract tests, and tests picked by imports** (T1): 4 of 4 proved
+- **Host and storage contracts** (L1): 2 of 2 proved
+- **Plug-in interface** (P1): 13 of 15 proved
+- **Graph format security** (GS4): 6 of 6 proved
+
+## Next
 
 ### Wave 13 · Slice 9 store, sync and network
 
-- **Encrypted local store and CRDT transport** (W30): 0 of 5 proved
+- **The graph spec's axioms, stated and checked** (GS8): 0 of 8 proved
+- **Encrypted local store and CRDT transport** (W30): 1 of 5 proved
 - **Peer-to-peer network fabric** (W31): 0 of 1 proved
+- **Connectors: one graph from many GQL sources** (CN1): 0 of 6 proved
+- **Updates across connectors through the CRDT** (CN3): 0 of 5 proved
 
 ### Wave 14 · Slice 9 web, corporate and iOS
 
-- **Web layer and corporate boundary** (W33): 0 of 8 proved
+- **Web layer and corporate boundary** (W33): 1 of 8 proved
 - **iOS app** (W32): 0 of 1 proved
+
+## Later
 
 ### Wave 15 · Obsidian community release
 
@@ -173,42 +205,90 @@ gantt
 
 ## Held
 
-### Wave 16 · Held: whiteboard board and graph
+### Wave 16 · Held: rules and looks
+
+- **Rules and looks** (RL1): 0 of 7 proved
+- **A picture for readers without ThoughtKnot** (RP1): 0 of 11 proved
+
+### Wave 17 · Held: calculated values and the table view
+
+- **Calculated values and the table view** (CV1): 0 of 9 proved
+
+### Wave 18 · Held: intents and the pole view
+
+- **Intents and the pole view** (IN1): 1 of 8 proved
+
+### Wave 19 · Held: AI suggestions for categories and intents
+
+- **AI suggestions for categories and intents** (AS1): 0 of 5 proved
+
+### Wave 20 · Held: discovery in large graphs
+
+- **Discovery in large graphs** (DX1): 0 of 10 proved
+
+### Wave 21 · Held: whiteboard board and graph
 
 - **Whiteboard: the board** (B1): 0 of 10 proved
 - **Whiteboard: board and graph** (B2): 0 of 8 proved
 
-### Wave 17 · Held: whiteboard brainstorming and working together
+### Wave 22 · Held: whiteboard brainstorming and working together
 
 - **Whiteboard: brainstorming** (B3): 0 of 5 proved
 - **Whiteboard: working together** (B4): 0 of 6 proved
 
-### Wave 18 · Held: Copilot Cowork skill
+### Wave 23 · Held: Copilot Cowork skill
 
 - **Copilot Cowork skill** (M1): 0 of 7 proved
 
-### Wave 19 · Held: text to graph with AI
+### Wave 24 · Held: text to graph with AI
 
 - **Text to graph with AI** (X1): 0 of 7 proved
 
-### Wave 20 · Held: project home page
+### Wave 25 · Held: project home page
 
-- **Project home page** (D2): 1 of 1 proved
+- **Project home page** (D2): 2 of 2 proved
 
-### Wave 21 · Held: developer site
+### Wave 26 · Held: developer site
 
 - **Developer site** (D3): 0 of 1 proved
 
-### Wave 22 · Held: graphs in a GitHub repository
+### Wave 27 · Held: graphs in a GitHub repository
 
 - **Graphs in a GitHub repository** (K1): 0 of 4 proved
 
-### Wave 23 · Held: Claude presents and decides in Claude Code
+### Wave 28 · Held: Claude presents and decides in Claude Code
 
 - **Claude presents and decides in Claude Code** (Y1): 0 of 6 proved
 
-### Wave 24 · Held: graphs and decisions in Claude chat
+### Wave 29 · Held: graphs and decisions in Claude chat
 
 - **Graphs and decisions in Claude chat** (Y2): 0 of 5 proved
+
+### Wave 30 · Held: the graph spec versioned and written down for other programs
+
+- **The graph spec versioned and repaired** (GS2): 0 of 5 proved
+- **The graph format written down for other programs** (GS3): 0 of 5 proved
+
+### Wave 31 · Held: AI rules in the graph spec that agree
+
+- **AI rules in the graph spec that agree** (GS5): 0 of 1 proved
+
+### Wave 32 · Held: a graph spec that reads easily, and its smaller gaps
+
+- **A graph spec that reads easily** (GS6): 0 of 4 proved
+- **Smaller graph-spec gaps** (GS7): 1 of 5 proved
+
+### Wave 33 · Held: data tables and cubes
+
+- **Data tables and cubes** (E1): 0 of 5 proved
+- **Connectors for text, CSV, Excel and SQLite files** (CN2): 0 of 5 proved
+
+### Wave 34 · Held: massive graphs read in parts
+
+- **Massive graphs read in parts** (Z2): 1 of 1 proved
+
+### Wave 35 · Held: storage of your choice
+
+- **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`931d434`](https://github.com/rogerbucks/thoughtknot/commit/931d434353ce8108a631acf5ee210fa7736e7c01) on 19 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`9061e97`](https://github.com/rogerbucks/thoughtknot/commit/9061e971b0dab206c5637536dc6b5c0ad9449704) on 24 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

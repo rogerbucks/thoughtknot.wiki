@@ -1,0 +1,111 @@
+# Plan versus actual
+
+When each wave was planned to finish, and when it did. The real dates make later plans better. A requirement counts as proved on the first day main held every test it names as written. The history on main starts on 9 Oct 2026, so work proved before then counts from that day.
+
+- **Waves finished:** 13 of 35 with requirements
+- **Average slip of a finished wave:** -16.8 days
+- **Rate now:** 42.71 a day, over the last seven days
+
+## Waves
+
+| Wave | Planned | Proved | First proved | Last proved | First release after | Slip |
+|---|---|---|---|---|---|---|
+| Wave 1 · Slice 3 finish | 4 Sept 2026 to 17 Sept 2026 | 27 / 27 | 13 Oct 2026 | 23 Oct 2026 | — | 36 days late |
+| Wave 2 · Slice 4 notes in the editor | 18 Sept 2026 to 1 Oct 2026 | 4 / 4 | 15 Oct 2026 | 15 Oct 2026 | 0.4.5 (15 Oct 2026) | 14 days late |
+| Wave 3 · Slice 4 viewer aids | 2 Oct 2026 to 15 Oct 2026 | 6 / 6 | 15 Oct 2026 | 15 Oct 2026 | 0.4.5 (15 Oct 2026) | on time |
+| Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 20 Oct 2026 (first plan to 29 Oct 2026) | 65 / 65 | 14 Oct 2026 | 20 Oct 2026 | — | on time; 9 days early from the first plan |
+| Wave 5 · Automated quality and releases | 21 Oct 2026 to 22 Oct 2026 (first plan to 12 Nov 2026) | 27 / 27 | 17 Oct 2026 | 24 Oct 2026 | — | 2 days late; 19 days early from the first plan |
+| Wave 6 · Host, storage and plug-in contracts | 23 Oct 2026 to 27 Oct 2026 (first plan to 26 Nov 2026) | 29 / 31 | 17 Oct 2026 | — | — | — |
+| Wave 7 · Language, theming, the standalone app and massive graphs | 28 Oct 2026 to 30 Oct 2026 (first plan to 10 Dec 2026) | 41 / 41 | 18 Oct 2026 | 24 Oct 2026 | — | 6 days early; 47 days early from the first plan |
+| Wave 8 · Clusters, new views and the VS Code plugin | 31 Oct 2026 to 6 Nov 2026 (first plan to 24 Dec 2026) | 15 / 15 | 22 Oct 2026 | 23 Oct 2026 | — | 14 days early; 62 days early from the first plan |
+| Wave 9 · Slice 6 the mesh | 7 Nov 2026 to 13 Nov 2026 (first plan to 17 Jan 2027) | 26 / 26 | 23 Oct 2026 | 24 Oct 2026 | — | 20 days early; 85 days early from the first plan |
+| Wave 10 · Slice 7 clusters, lenses and process | 14 Nov 2026 to 16 Nov 2026 (first plan to 31 Jan 2027) | 25 / 25 | 24 Oct 2026 | 24 Oct 2026 | — | 23 days early; 99 days early from the first plan |
+| Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (first plan to 14 Feb 2027) | 27 / 27 | 24 Oct 2026 | 24 Oct 2026 | — | 27 days early; 113 days early from the first plan |
+| Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (first plan to 28 Feb 2027) | 23 / 23 | 24 Oct 2026 | 24 Oct 2026 | — | 30 days early; 127 days early from the first plan |
+| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (first plan to 14 Mar 2027) | 1 / 25 | 23 Oct 2026 | — | — | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (first plan to 28 Mar 2027) | 1 / 9 | 23 Oct 2026 | — | — | — |
+| Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (first plan to 11 Apr 2027) | 1 / 2 | 19 Oct 2026 | — | — | — |
+| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 | 0 / 18 | — | — | — | — |
+| Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 | 0 / 9 | — | — | — | — |
+| Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 | 1 / 8 | 24 Oct 2026 | — | — | — |
+| Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 | 0 / 5 | — | — | — | — |
+| Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 | 0 / 10 | — | — | — | — |
+| Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (first plan to 25 Apr 2027) | 0 / 18 | — | — | — | — |
+| Wave 22 · Held: whiteboard brainstorming and working together | 18 Dec 2026 to 19 Dec 2026 (first plan to 9 May 2027) | 0 / 11 | — | — | — | — |
+| Wave 23 · Held: Copilot Cowork skill | 20 Dec 2026 to 21 Dec 2026 (first plan to 23 May 2027) | 0 / 7 | — | — | — | — |
+| Wave 24 · Held: text to graph with AI | 22 Dec 2026 to 24 Dec 2026 (first plan to 6 Jun 2027) | 0 / 7 | — | — | — | — |
+| Wave 25 · Held: project home page | 25 Dec 2026 to 26 Dec 2026 (first plan to 20 Jun 2027) | 2 / 2 | 18 Oct 2026 | 24 Oct 2026 | — | 63 days early; 239 days early from the first plan |
+| Wave 26 · Held: developer site | 27 Dec 2026 to 28 Dec 2026 (first plan to 4 Jul 2027) | 0 / 1 | — | — | — | — |
+| Wave 27 · Held: graphs in a GitHub repository | 29 Dec 2026 to 31 Dec 2026 (first plan to 18 Jul 2027) | 0 / 4 | — | — | — | — |
+| Wave 28 · Held: Claude presents and decides in Claude Code | 1 Jan 2027 to 2 Jan 2027 (first plan to 1 Aug 2027) | 0 / 6 | — | — | — | — |
+| Wave 29 · Held: graphs and decisions in Claude chat | 3 Jan 2027 to 4 Jan 2027 (first plan to 15 Aug 2027) | 0 / 5 | — | — | — | — |
+| Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (first plan to 29 Aug 2027) | 0 / 10 | — | — | — | — |
+| Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (first plan to 12 Sept 2027) | 0 / 1 | — | — | — | — |
+| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (first plan to 26 Sept 2027) | 1 / 9 | 20 Oct 2026 | — | — | — |
+| Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (first plan to 10 Oct 2027) | 0 / 10 | — | — | — | — |
+| Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (first plan to 8 Jan 2027) | 1 / 1 | 23 Oct 2026 | 23 Oct 2026 | — | 87 days early; 77 days early from the first plan |
+| Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (first plan to 12 Jan 2027) | 0 / 3 | — | — | — | — |
+| Roger’s held changes, after all waves | 23 Jan 2027 to 30 Jan 2027 (first plan to 24 Oct 2027) | — | — | — | — | — |
+
+A release is the first stable one published on or after the wave's last proved day. Slip is the days from the planned end to the last proved day. A wave planned again shows its first planned end too, so the first estimate is judged as well as the latest.
+
+## Forecast
+
+Each remaining wave, in plan order, at the rate of the last seven days. Each forecast counts the work of the waves before it. Sizes are the wave's workstreams: S about a day, M about a week, L more.
+
+| Wave | Left to prove | Forecast finish | Sizes |
+|---|---|---|---|
+| Wave 6 · Host, storage and plug-in contracts | 2 | 25 Oct 2026 | 2 S, 3 M |
+| Wave 13 · Slice 9 store, sync and network | 24 | 25 Oct 2026 | 2 M, 3 L |
+| Wave 14 · Slice 9 web, corporate and iOS | 8 | 25 Oct 2026 | 2 L |
+| Wave 15 · Obsidian community release | 1 | 25 Oct 2026 | 1 S |
+| Wave 16 · Held: rules and looks | 18 | 26 Oct 2026 | 2 M |
+| Wave 17 · Held: calculated values and the table view | 9 | 26 Oct 2026 | 1 L |
+| Wave 18 · Held: intents and the pole view | 7 | 26 Oct 2026 | 1 L |
+| Wave 19 · Held: AI suggestions for categories and intents | 5 | 26 Oct 2026 | 1 M |
+| Wave 20 · Held: discovery in large graphs | 10 | 26 Oct 2026 | 1 L |
+| Wave 21 · Held: whiteboard board and graph | 18 | 27 Oct 2026 | 2 M |
+| Wave 22 · Held: whiteboard brainstorming and working together | 11 | 27 Oct 2026 | 2 M |
+| Wave 23 · Held: Copilot Cowork skill | 7 | 27 Oct 2026 | 1 M |
+| Wave 24 · Held: text to graph with AI | 7 | 27 Oct 2026 | 1 M |
+| Wave 26 · Held: developer site | 1 | 27 Oct 2026 | 1 S |
+| Wave 27 · Held: graphs in a GitHub repository | 4 | 28 Oct 2026 | 1 S |
+| Wave 28 · Held: Claude presents and decides in Claude Code | 6 | 28 Oct 2026 | 1 M |
+| Wave 29 · Held: graphs and decisions in Claude chat | 5 | 28 Oct 2026 | 1 M |
+| Wave 30 · Held: the graph spec versioned and written down for other programs | 10 | 28 Oct 2026 | 2 M |
+| Wave 31 · Held: AI rules in the graph spec that agree | 1 | 28 Oct 2026 | 1 S |
+| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 8 | 28 Oct 2026 | 1 S, 1 M |
+| Wave 33 · Held: data tables and cubes | 10 | 29 Oct 2026 | 2 M |
+| Wave 35 · Held: storage of your choice | 3 | 29 Oct 2026 | 1 M |
+
+## Capacity each week
+
+How much of the Claude Max plan each week used, written by hand in `requirements/capacity.json`, beside what that week proved. It is the one input the repository cannot measure.
+
+| Week ending | Max plan used | Proved that week | Note |
+|---|---|---|---|
+| 18 Oct 2026 | — | 227 | First week on record: usage was not written down. |
+
+## Proved each day
+
+| Day | Proved that day | Proved in all |
+|---|---|---|
+| 9 Oct 2026 | 149 | 149 |
+| 10 Oct 2026 | 25 | 174 |
+| 11 Oct 2026 | 17 | 191 |
+| 12 Oct 2026 | 3 | 194 |
+| 13 Oct 2026 | 84 | 278 |
+| 14 Oct 2026 | 51 | 329 |
+| 15 Oct 2026 | 18 | 347 |
+| 16 Oct 2026 | 28 | 375 |
+| 17 Oct 2026 | 12 | 387 |
+| 18 Oct 2026 | 31 | 418 |
+| 19 Oct 2026 | 30 | 448 |
+| 20 Oct 2026 | 29 | 477 |
+| 21 Oct 2026 | 16 | 493 |
+| 22 Oct 2026 | 47 | 540 |
+| 23 Oct 2026 | 43 | 583 |
+| 24 Oct 2026 | 103 | 686 |
+
+---
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`9061e97`](https://github.com/rogerbucks/thoughtknot/commit/9061e971b0dab206c5637536dc6b5c0ad9449704) on 24 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

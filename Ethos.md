@@ -1,6 +1,6 @@
 # Ethos
 
-What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 16 of 24 rules checked automatically.
+What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 21 of 24 rules checked automatically.
 
 ## 1. Everyone can use it
 
@@ -11,7 +11,7 @@ Graph notes are for every reader, whatever their sight, hands or way of reading.
 | Every view of every host meets WCAG 2.2 AA in the light and the dark theme. | ✅ Checked automatically | `wcag_aa`, `wcag_new_hosts`, `contrast_both_themes` |
 | Everything can be done with the keyboard alone. | ✅ Checked automatically | `keyboard_reach`, `keyboard_any_device`, `a11y_keyboard_auto` |
 | Every control has a name and says its state, and every drawing has a text version. | ✅ Checked automatically | `a11y_semantics_auto`, `screen_reader_text` |
-| Motion stops when asked, colour never carries meaning alone, and text can grow to twice its size. | 🟡 Being built (3 of 4 proved) | `motion_reduced_respected`, `colour_never_alone`, `forced_colours`, `text_scaling` |
+| Motion stops when asked, colour never carries meaning alone, and text can grow to twice its size. | ✅ Checked automatically | `motion_reduced_respected`, `colour_never_alone`, `forced_colours`, `text_scaling` |
 
 ## 2. It speaks your language and fits your culture
 
@@ -19,10 +19,10 @@ A reader should never have to read in a language, a direction or a format that i
 
 | Rule | State | Checked by |
 |---|---|---|
-| Every word the reader sees comes from one catalogue, so it can be translated, and follows the host's language. | 🟡 Being built (0 of 3 proved) | `words_catalogue`, `translations_as_files`, `language_follows_host` |
-| Numbers, dates, times and lists are written and sorted the reader's way. | 🟡 Being built (0 of 2 proved) | `locale_formats`, `locale_sorting` |
-| Right-to-left languages read right to left, checked in test languages on every view. | 🟡 Being built (2 of 4 proved) | `rtl_mirrors`, `bidi_labels`, `rtl_drawing_direction`, `pseudo_locales_checked` |
-| A language or culture setting never changes a byte of what is saved. | 🟡 Being built (0 of 1 proved) | `locale_never_changes_bytes` |
+| Every word the reader sees comes from one catalogue, so it can be translated, and follows the host's language. | ✅ Checked automatically | `words_catalogue`, `translations_as_files`, `language_follows_host` |
+| Numbers, dates, times and lists are written and sorted the reader's way. | ✅ Checked automatically | `locale_formats`, `locale_sorting` |
+| Right-to-left languages read right to left, checked in test languages on every view. | ✅ Checked automatically | `rtl_mirrors`, `bidi_labels`, `rtl_drawing_direction`, `pseudo_locales_checked` |
+| A language or culture setting never changes a byte of what is saved. | ✅ Checked automatically | `locale_never_changes_bytes` |
 | Words and pictures avoid idioms, jokes, gestures and symbols that only make sense in one culture. | ⚪ Not checked yet | Nothing checks this yet: a word list like the plain-language jargon list is the next step. |
 
 ## 3. Plain words
@@ -75,7 +75,7 @@ Anyone may fork it, change it and send their work back, and the name stays with 
 | Every commit in a pull request is signed off, saying its author may send it under the licence. | 👤 Checked by a person | A box on the pull request template; an automatic check on each commit is the next step. |
 | A security problem is reported in private and fixed before it is made public (SECURITY.md). | ✅ Checked automatically | `security_policy` |
 
-A name in the last column is a requirement in [`requirements/editor-requirements.gql`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.gql), proved by the tests it names.
+A name in the last column is a requirement in [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`931d434`](https://github.com/rogerbucks/thoughtknot/commit/931d434353ce8108a631acf5ee210fa7736e7c01) on 19 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`9061e97`](https://github.com/rogerbucks/thoughtknot/commit/9061e971b0dab206c5637536dc6b5c0ad9449704) on 24 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

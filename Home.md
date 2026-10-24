@@ -30,9 +30,9 @@ The [Roadmap](Roadmap) shows when each part lands.
 ## Where things stand
 
 - **Version:** 0.7.1
-- **Now:** Wave 4 · Slice 4 finish and slice 5 (16 Oct 2026 to 29 Oct 2026)
-- **Requirements proved:** 427 of 638 ▓▓▓▓▓▓▓░░░ 67%
-- **Questions waiting for an answer:** 7 ([Open questions](Open-questions))
+- **Now:** Wave 6 · Host, storage and plug-in contracts (23 Oct 2026 to 27 Oct 2026)
+- **Requirements proved:** 686 of 861 ▓▓▓▓▓▓▓▓░░ 80%
+- **Questions waiting for an answer:** 6 ([Open questions](Open-questions))
 
 ## Start here
 

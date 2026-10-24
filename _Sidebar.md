@@ -7,6 +7,7 @@
 - [Ethos](Ethos)
 - [Status](Status)
 - [Roadmap](Roadmap)
+- [Plan versus actual](Plan-vs-actual)
 - [Decisions](Decisions)
 - [Open questions](Open-questions)
 - [Quality](Quality)
@@ -21,7 +22,13 @@
 
 **Designs**
 - [Claude presents and decides design](Claude-presents-and-decides-design)
+- [Clusters design](Clusters-design)
+- [Connectors design](Connectors-design)
 - [Copilot Cowork skill design](Copilot-Cowork-skill-design)
 - [Design review](Design-review)
+- [Graph axioms design](Graph-axioms-design)
+- [Massive graphs design](Massive-graphs-design)
+- [Picture for readers design](Picture-for-readers-design)
+- [Rules intents and calculated values design](Rules-intents-and-calculated-values-design)
 - [Text to graph design](Text-to-graph-design)
 - [Whiteboard design](Whiteboard-design)
