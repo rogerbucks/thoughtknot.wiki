@@ -167,7 +167,7 @@ flowchart TB
   core_steps["Steps, sources and import<br/><i>:Area</i> · 7 files"]
   core_settings["Settings<br/><i>:Area</i> · 4 files"]
   core_mesh["The graph mesh<br/><i>:Area</i> · 7 files"]
-  core_plugins["Plug-ins<br/><i>:Area</i> · 14 files"]
+  core_plugins["Plug-ins<br/><i>:Area</i> · 15 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 6 files"]
   core_massive["Huge graphs<br/><i>:Area</i> · 21 files"]
   core_words["Words and languages<br/><i>:Area</i> · 40 files"]
@@ -200,7 +200,7 @@ flowchart TB
   core_ai_systems -->|1| core_permissions
   core_ai -->|3| core_views
   core_ai_systems -->|2| core_proposals
-  core_ai -->|1| core_plugins
+  core_ai -->|2| core_plugins
   core_altitude -->|1| core_ai
   core_reading -->|3| core_style
   core_layout -->|8| core_reading
@@ -218,6 +218,8 @@ flowchart TB
   core_claude_gate -->|1| core_settings
   core_problems -->|19| core_reading
   core_problems -->|7| core_words
+  core_plugins -->|1| core_ai
+  core_plugins -->|8| core_words
   core_diagram_types -->|2| core_layout
   core_diagram_types -->|7| core_reading
   core_diagram_types -->|2| core_plugins
@@ -225,7 +227,6 @@ flowchart TB
   core_diagram_types -->|1| core_view_types
   core_diagram_types -->|4| core_words
   core_plugins -->|7| core_storage
-  core_plugins -->|7| core_words
   core_steps -->|3| core_export
   core_steps -->|9| core_words
   core_problems -->|3| core_editing
@@ -278,7 +279,7 @@ flowchart TB
   core_entry -->|13| core_reading
   core_entry -->|10| core_editing
   core_entry -->|6| core_storage
-  core_entry -->|4| core_plugins
+  core_entry -->|5| core_plugins
   core_entry -->|5| core_layout
   core_entry -->|5| core_problems
   core_entry -->|6| core_words
@@ -404,25 +405,25 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Words and languages | Every word the person reads, in one catalogue per area, with translations, test languages, direction and locale formats. | §42 | 40 | 3800 | 40 |
+| Words and languages | Every word the person reads, in one catalogue per area, with translations, test languages, direction and locale formats. | §42 | 40 | 3803 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 21 | 3052 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 2932 | 40 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 15 | 2670 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 15 | 2171 | 40 |
+| Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 15 | 2039 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 14 | 1766 | 40 |
-| Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 14 | 1991 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 13 | 2414 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 13 | 1954 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 12 | 2200 | 40 |
 | View types | The view types drawn without Graphviz: blocks, chords, density, ego, force, matrix, plan, treemap. | §7 | 12 | 1511 | 40 |
-| Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 11 | 1316 | 40 |
+| Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 11 | 1317 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1183 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 7 | 844 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 6 | 951 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 511 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 713 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 714 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 5 | 784 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 5 | 1008 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
@@ -447,6 +448,7 @@ Areas that import each other, which a split would have to untangle:
 - Editing the text ↔ Properties and lists
 - Editing the text ↔ Problems and fixes
 - Sending to an AI ↔ Settings
+- Sending to an AI ↔ Plug-ins
 - Reading and drawing a note ↔ The style graph
 - Layout ↔ Reading and drawing a note
 - Reading and drawing a note ↔ Words and languages
