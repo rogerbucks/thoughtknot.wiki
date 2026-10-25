@@ -78,4 +78,4 @@ Anyone may fork it, change it and send their work back, and the name stays with 
 A name in the last column is a requirement in [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`f76654a`](https://github.com/rogerbucks/thoughtknot/commit/f76654ab06c261a6577b1fa67fb1b1adb861dfc4) on 25 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`5b218cf`](https://github.com/rogerbucks/thoughtknot/commit/5b218cfa534c8761dafa4b1f0333193d1b7815da) on 25 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
