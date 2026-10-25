@@ -152,7 +152,7 @@ flowchart TB
   core_entry["The entry point<br/><i>:Area</i> · 5 files"]
   core_reading["Reading and drawing a note<br/><i>:Area</i> · 20 files"]
   core_problems["Problems and fixes<br/><i>:Area</i> · 7 files"]
-  core_layout["Layout<br/><i>:Area</i> · 21 files"]
+  core_layout["Layout<br/><i>:Area</i> · 25 files"]
   core_editing["Editing the text<br/><i>:Area</i> · 15 files"]
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
   core_style["The style graph<br/><i>:Area</i> · 12 files"]
@@ -240,7 +240,7 @@ flowchart TB
   core_views -->|3| core_layout
   core_views -->|12| core_words
   core_views -->|2| core_properties
-  core_layout -->|9| core_plugins
+  core_layout -->|10| core_plugins
   core_words -->|2| core_reading
   core_reading -->|1| core_notes
   core_reading -->|3| core_paths
@@ -315,7 +315,7 @@ flowchart TB
   core_layout -->|1| core_ai
   core_layout -->|1| core_entry
   core_layout -->|1| core_settings
-  core_layout -->|5| core_diagram_types
+  core_layout -->|6| core_diagram_types
   core_layout -->|1| core_view_types
   core_lenses -->|1| core_words
   core_paths -->|9| core_reading
@@ -413,13 +413,13 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Words and languages | Every word the person reads, in one catalogue per area, with translations, test languages, direction and locale formats. | §42 | 40 | 3829 | 40 |
+| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 25 | 4476 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 22 | 3364 | 40 |
-| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 21 | 3720 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 2961 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 15 | 2171 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 15 | 2122 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 14 | 1766 | 40 |
-| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 13 | 2521 | 40 |
+| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 13 | 2520 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 13 | 1954 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 12 | 2200 | 40 |
 | View types | The view types drawn without Graphviz: blocks, chords, density, ego, force, matrix, plan, treemap. | §7 | 12 | 1511 | 40 |
