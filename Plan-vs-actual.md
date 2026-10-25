@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 14 of 35 with requirements
 - **Average slip of a finished wave:** -15.8 days
-- **Rate now:** 45.00 a day, over the last seven days
+- **Rate now:** 45.14 a day, over the last seven days
 
 ## Waves
 
@@ -105,7 +105,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 22 Oct 2026 | 48 | 542 |
 | 23 Oct 2026 | 43 | 585 |
 | 24 Oct 2026 | 115 | 700 |
-| 25 Oct 2026 | 34 | 734 |
+| 25 Oct 2026 | 35 | 735 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`b9db2e5`](https://github.com/rogerbucks/thoughtknot/commit/b9db2e5afd0352dfd039c6357d76ad06eb57e6ae) on 25 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`44f6044`](https://github.com/rogerbucks/thoughtknot/commit/44f6044c58fb790b152f90ae8cb0d3478c09e7ee) on 25 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
