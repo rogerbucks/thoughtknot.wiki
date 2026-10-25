@@ -68,7 +68,7 @@ gantt
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 4 / 38 | ⏳ Later | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 6 / 31 | ⏳ Later | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 6 / 42 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 1 / 2 | ⏳ Later | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 0 / 18 | ⏳ Later | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 0 / 9 | ⏳ Later | — |
@@ -198,6 +198,7 @@ gantt
 - **Security response protocol** (SR1): 5 of 5 proved
 - **Live layout: the loop, the glide and the six layers** (LE2): 0 of 4 proved
 - **Projections: all on** (PJ1): 0 of 11 proved
+- **View presets by need: saved, safe and portable** (VP1): 0 of 11 proved
 
 ## Later
 
@@ -294,4 +295,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`21920c5`](https://github.com/rogerbucks/thoughtknot/commit/21920c5492f743a43238e9c9aeec29139295bce1) on 25 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`b0f4e33`](https://github.com/rogerbucks/thoughtknot/commit/b0f4e333991d05eaae0ba20e460d73818d60ad48) on 25 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

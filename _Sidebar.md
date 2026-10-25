@@ -33,4 +33,5 @@
 - [Picture for readers design](Picture-for-readers-design)
 - [Rules intents and calculated values design](Rules-intents-and-calculated-values-design)
 - [Text to graph design](Text-to-graph-design)
+- [View presets design](View-presets-design)
 - [Whiteboard design](Whiteboard-design)
