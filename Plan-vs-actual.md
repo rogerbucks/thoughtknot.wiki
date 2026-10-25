@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 14 of 35 with requirements
 - **Average slip of a finished wave:** -15.8 days
-- **Rate now:** 44.86 a day, over the last seven days
+- **Rate now:** 45.00 a day, over the last seven days
 
 ## Waves
 
@@ -63,7 +63,7 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 18 · Held: intents and the pole view | 7 | 28 Oct 2026 | 1 L |
 | Wave 19 · Held: AI suggestions for categories and intents | 5 | 28 Oct 2026 | 1 M |
 | Wave 20 · Held: discovery in large graphs | 10 | 28 Oct 2026 | 1 L |
-| Wave 21 · Held: whiteboard board and graph | 18 | 29 Oct 2026 | 2 M |
+| Wave 21 · Held: whiteboard board and graph | 18 | 28 Oct 2026 | 2 M |
 | Wave 22 · Held: whiteboard brainstorming and working together | 11 | 29 Oct 2026 | 2 M |
 | Wave 23 · Held: Copilot Cowork skill | 7 | 29 Oct 2026 | 1 M |
 | Wave 24 · Held: text to graph with AI | 7 | 29 Oct 2026 | 1 M |
@@ -102,10 +102,10 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 19 Oct 2026 | 30 | 449 |
 | 20 Oct 2026 | 29 | 478 |
 | 21 Oct 2026 | 16 | 494 |
-| 22 Oct 2026 | 47 | 541 |
-| 23 Oct 2026 | 43 | 584 |
-| 24 Oct 2026 | 115 | 699 |
-| 25 Oct 2026 | 34 | 733 |
+| 22 Oct 2026 | 48 | 542 |
+| 23 Oct 2026 | 43 | 585 |
+| 24 Oct 2026 | 115 | 700 |
+| 25 Oct 2026 | 34 | 734 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`5b218cf`](https://github.com/rogerbucks/thoughtknot/commit/5b218cfa534c8761dafa4b1f0333193d1b7815da) on 25 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`654efe4`](https://github.com/rogerbucks/thoughtknot/commit/654efe405f403ad4a6becbe74e411f4016b1887e) on 25 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
