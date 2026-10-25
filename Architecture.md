@@ -100,7 +100,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, details, quick info, massive and space views, untangling. | §3 | 80 | 12243 | 80 |
+| The graph view | The drawing on the card: painting, selection, details, quick info, massive and space views, untangling. | §3 | 80 | 12273 | 80 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 17 | 2096 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 15 | 1067 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
@@ -170,7 +170,7 @@ flowchart TB
   core_mesh["The graph mesh<br/><i>:Area</i> · 7 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 15 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 6 files"]
-  core_massive["Huge graphs<br/><i>:Area</i> · 22 files"]
+  core_massive["Huge graphs<br/><i>:Area</i> · 23 files"]
   core_words["Words and languages<br/><i>:Area</i> · 40 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
   core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
@@ -414,7 +414,7 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Words and languages | Every word the person reads, in one catalogue per area, with translations, test languages, direction and locale formats. | §42 | 40 | 3859 | 40 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 26 | 5056 | 40 |
-| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 22 | 3565 | 40 |
+| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 23 | 3831 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 2966 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 15 | 2171 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 15 | 2122 | 40 |
