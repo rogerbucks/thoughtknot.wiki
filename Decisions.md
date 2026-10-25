@@ -15,4 +15,4 @@ Every question the project has answered, newest first.
 | Q-13 | Some original design decisions were not recovered and others survive only as paraphrase: do the requirements resting on them stand? | Review each of the four requirements before slice 7 starts, and until then they stand as written. | 16 Oct 2026 |
 
 ---
-_Made from `requirements/editor-requirements.md` at [`5ca69e2`](https://github.com/rogerbucks/thoughtknot/commit/5ca69e2c9b303114459d7fb0c05d51ec6383edd3) on 25 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`5fd47c7`](https://github.com/rogerbucks/thoughtknot/commit/5fd47c76efc02f8641e2a20abf24e5a393918285) on 25 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

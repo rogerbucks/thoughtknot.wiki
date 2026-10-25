@@ -28,6 +28,7 @@
 - [Data formats design](Data-formats-design)
 - [Design review](Design-review)
 - [Graph axioms design](Graph-axioms-design)
+- [Layout engine design](Layout-engine-design)
 - [Massive graphs design](Massive-graphs-design)
 - [Picture for readers design](Picture-for-readers-design)
 - [Rules intents and calculated values design](Rules-intents-and-calculated-values-design)
