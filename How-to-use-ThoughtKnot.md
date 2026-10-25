@@ -161,11 +161,11 @@ itself, so it is always complete.
 | **View preset** | A way of seeing graphs, named by what it helps with. It sets the Drawing settings below, each still yours to change. | Default, Focus support, Calm and predictable, Detail first, Big picture first, Reading support |
 | **Direction** | Which way a drawing runs: the best fit, or always one of the directions the locked style allows. | Best fit, Left to right, Top to bottom |
 | **Focus reaches** | How far focus reaches from a selected thing: its own links, or those of the things at their other ends too. | One step, Two steps |
-| **Labels by zoom** | Whether a link’s label shows only when zoomed in far enough to read it; a graph’s View menu can change it. | On, Off |
-| **Busy hubs folded** | Whether a thing with many links draws them folded into one stub marked with their count; a graph’s View menu can change it. | On, Off |
-| **Groups folded** | Whether each group draws as one box showing how many things it holds; a graph’s View menu can change it. | On, Off |
-| **Parallel links merged** | Whether links running between the same two groups share one trunk; a graph’s View menu can change it. | On, Off |
-| **ThoughtKnot layout engine** | Whether ThoughtKnot lays graphs out by its own engine, the default. Off lays them out by Graphviz, as before. | On, Off |
+| **Hide labels too small to read** | Whether a link’s label shows only when zoomed in far enough to read it; a graph’s View menu can change it. | On, Off |
+| **Fold busy things** | Whether a thing with many links draws them folded into one stub marked with their count; a graph’s View menu can change it. | On, Off |
+| **Fold groups** | Whether each group draws as one box showing how many things it holds; a graph’s View menu can change it. | On, Off |
+| **Bundle links between groups** | Whether links running between the same two groups share one trunk; a graph’s View menu can change it. | On, Off |
+| **Lay out with ThoughtKnot** | Whether ThoughtKnot lays graphs out itself, the default. Off lays them out with Graphviz, as before. | On, Off |
 | **Draw notes as callouts** | Whether each note written above a thing or link is drawn on the drawing as a callout, joined to its thing by a dashed line. Off unless you turn it on; a note always shows in its thing’s details. | On, Off |
 | **Mini-map** | A small copy of the whole drawing with the part in view outlined; tap or drag it to move the view. Shown never, only when the drawing is bigger than its view, or always. | Off, When the drawing does not fit, Always |
 | **Keep the details open** | Whether the details panel stays open beside the drawing, or below it where the card is narrow. While nothing is chosen, it shows a summary of the graph. Off unless you turn it on. | On, Off |

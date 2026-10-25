@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 14 of 35 with requirements
 - **Average slip of a finished wave:** -15.8 days
-- **Rate now:** 44.29 a day, over the last seven days
+- **Rate now:** 44.71 a day, over the last seven days
 
 ## Waves
 
@@ -83,7 +83,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 
 | Week ending | Max plan used | Proved that week | Note |
 |---|---|---|---|
-| 18 Oct 2026 | — | 227 | First week on record: usage was not written down. |
+| 18 Oct 2026 | — | 228 | First week on record: usage was not written down. |
 
 ## Proved each day
 
@@ -93,19 +93,19 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 10 Oct 2026 | 25 | 174 |
 | 11 Oct 2026 | 17 | 191 |
 | 12 Oct 2026 | 3 | 194 |
-| 13 Oct 2026 | 84 | 278 |
-| 14 Oct 2026 | 51 | 329 |
-| 15 Oct 2026 | 18 | 347 |
-| 16 Oct 2026 | 28 | 375 |
-| 17 Oct 2026 | 12 | 387 |
-| 18 Oct 2026 | 31 | 418 |
-| 19 Oct 2026 | 30 | 448 |
-| 20 Oct 2026 | 29 | 477 |
-| 21 Oct 2026 | 16 | 493 |
-| 22 Oct 2026 | 47 | 540 |
-| 23 Oct 2026 | 43 | 583 |
-| 24 Oct 2026 | 115 | 698 |
-| 25 Oct 2026 | 30 | 728 |
+| 13 Oct 2026 | 85 | 279 |
+| 14 Oct 2026 | 51 | 330 |
+| 15 Oct 2026 | 18 | 348 |
+| 16 Oct 2026 | 28 | 376 |
+| 17 Oct 2026 | 12 | 388 |
+| 18 Oct 2026 | 31 | 419 |
+| 19 Oct 2026 | 30 | 449 |
+| 20 Oct 2026 | 29 | 478 |
+| 21 Oct 2026 | 16 | 494 |
+| 22 Oct 2026 | 47 | 541 |
+| 23 Oct 2026 | 43 | 584 |
+| 24 Oct 2026 | 115 | 699 |
+| 25 Oct 2026 | 33 | 732 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`c9d429a`](https://github.com/rogerbucks/thoughtknot/commit/c9d429ac36c9c8a46976171600bd90e34918c960) on 25 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`f76654a`](https://github.com/rogerbucks/thoughtknot/commit/f76654ab06c261a6577b1fa67fb1b1adb861dfc4) on 25 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
