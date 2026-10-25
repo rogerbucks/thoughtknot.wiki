@@ -166,7 +166,7 @@ flowchart TB
   core_links_images["Links and images<br/><i>:Area</i> · 8 files"]
   core_ai["Sending to an AI<br/><i>:Area</i> · 11 files"]
   core_steps["Steps, sources and import<br/><i>:Area</i> · 7 files"]
-  core_settings["Settings<br/><i>:Area</i> · 4 files"]
+  core_settings["Settings<br/><i>:Area</i> · 5 files"]
   core_mesh["The graph mesh<br/><i>:Area</i> · 7 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 15 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 6 files"]
@@ -273,6 +273,7 @@ flowchart TB
   core_links_images -->|1| core_steps
   core_links_images -->|1| core_entry
   core_entry -->|2| core_lenses
+  core_entry -->|4| core_settings
   core_mesh -->|1| core_editing
   core_mesh -->|8| core_reading
   core_plugins -->|4| core_first_run
@@ -298,7 +299,6 @@ flowchart TB
   core_entry -->|11| core_views
   core_entry -->|2| core_massive
   core_entry -->|5| core_steps
-  core_entry -->|3| core_settings
   core_entry -->|1| core_notes
   core_entry -->|8| core_proposals
   core_entry -->|7| core_ai
@@ -367,7 +367,7 @@ flowchart TB
   core_words -->|2| core_settings
   core_settings -->|1| core_layout
   core_settings -->|2| core_ai
-  core_settings -->|2| core_words
+  core_settings -->|3| core_words
   core_steps -->|12| core_reading
   core_steps -->|1| core_layout
   core_massive -->|1| core_diagram_types
@@ -412,7 +412,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Words and languages | Every word the person reads, in one catalogue per area, with translations, test languages, direction and locale formats. | §42 | 40 | 3829 | 40 |
+| Words and languages | Every word the person reads, in one catalogue per area, with translations, test languages, direction and locale formats. | §42 | 40 | 3851 | 40 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 25 | 4476 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 22 | 3364 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 2961 | 40 |
@@ -430,13 +430,13 @@ flowchart TB
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 7 | 844 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 6 | 951 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 511 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 722 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 737 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 5 | 787 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 5 | 1008 | 40 |
+| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 5 | 898 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
 | Notes on things | The `///` comment lines a thing or link owns, and the note they make. | §24 | 4 | 305 | 40 |
 | Properties and lists | Every property of a thing or link, shown inline or in the inspector, lists among them. | §14 | 4 | 899 | 40 |
-| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 4 | 632 | 40 |
 | Altitude | The altitude and topic index of a note, moving between altitudes, drafts at the bands next to a thing, and a transition that changes depth. | §32 | 4 | 231 | 40 |
 | Runs and the debugger | Test runs of a process, stepped and paused, intent checks kept live, saved scenarios and playback. | §35 | 4 | 744 | 40 |
 | First run, shortcuts and theme | The first graph from an example, every keyboard shortcut in one list, and the interface's design tokens. | §44 | 3 | 350 | 40 |
