@@ -25,6 +25,7 @@
 - [Clusters design](Clusters-design)
 - [Connectors design](Connectors-design)
 - [Copilot Cowork skill design](Copilot-Cowork-skill-design)
+- [Data formats design](Data-formats-design)
 - [Design review](Design-review)
 - [Graph axioms design](Graph-axioms-design)
 - [Massive graphs design](Massive-graphs-design)
