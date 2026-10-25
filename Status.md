@@ -2,7 +2,7 @@
 
 - **Version:** 0.7.1
 - **Now:** Wave 13 · Slice 9 store, sync and network (24 Nov 2026 to 25 Nov 2026)
-- **Requirements proved:** 711 of 930 ▓▓▓▓▓▓▓▓░░ 76%
+- **Requirements proved:** 712 of 931 ▓▓▓▓▓▓▓▓░░ 76%
 - **Questions waiting for an answer:** 6 ([Open questions](Open-questions))
 
 ## By slice
@@ -18,9 +18,9 @@
 | 7 | 34 / 34 | ▓▓▓▓▓▓▓▓▓▓ 100% |
 | 8 | 55 / 55 | ▓▓▓▓▓▓▓▓▓▓ 100% |
 | 9 | 1 / 39 | ░░░░░░░░░░ 3% |
-| 10 | 66 / 245 | ▓▓▓░░░░░░░ 27% |
+| 10 | 67 / 246 | ▓▓▓░░░░░░░ 27% |
 
 A requirement is **proved** when every test it names is written and passing in CI. Each requirement, with its build status, is tracked on the [requirements project](https://github.com/rogerbucks/thoughtknot/projects).
 
 ---
-_Made from `requirements/editor-requirements.md` at [`99c5bda`](https://github.com/rogerbucks/thoughtknot/commit/99c5bdaf5ca099e1808008a81f63b14d65be66cf) on 25 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`f75fa7d`](https://github.com/rogerbucks/thoughtknot/commit/f75fa7d0174ecb6fb79cc7de10a68b63e3294a01) on 25 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
