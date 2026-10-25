@@ -209,6 +209,7 @@ The app's own theme always wins: each token reads the app's own colours where it
 | `--gn-motion-dot` | motion | how long a dot takes to travel a moving link |
 | `--gn-motion-step` | motion | how long a dot takes to run from one step of a path to the next |
 | `--gn-motion-pulse` | motion | how long the step now on takes to swell, then again to shrink |
+| `--gn-motion-fade` | motion | how long the view in space takes to fade in over the flat drawing, or out |
 | `--gn-ease-even` | motion | the easing of a movement that loops at an even speed |
 | `--gn-ease-soft` | motion | the easing of a movement that starts and stops softly |
 
