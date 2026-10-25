@@ -31,7 +31,7 @@ The [Roadmap](Roadmap) shows when each part lands.
 
 - **Version:** 0.7.1
 - **Now:** Wave 13 · Slice 9 store, sync and network (24 Nov 2026 to 25 Nov 2026)
-- **Requirements proved:** 716 of 935 ▓▓▓▓▓▓▓▓░░ 77%
+- **Requirements proved:** 720 of 939 ▓▓▓▓▓▓▓▓░░ 77%
 - **Questions waiting for an answer:** 6 ([Open questions](Open-questions))
 
 ## Start here
