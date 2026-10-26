@@ -76,21 +76,41 @@ table: a split would have to untangle them first.
 flowchart TB
   display_shell["The display shell<br/><i>:Area</i> · 15 files"]
   display_editor["The text editor<br/><i>:Area</i> · 17 files"]
-  display_graph_view["The graph view<br/><i>:Area</i> · 80 files"]
+  display_graph_view["The graph view<br/><i>:Area</i> · 50 files"]
+  display_massive["Huge-graph views<br/><i>:Area</i> · 10 files"]
+  display_space["The space view<br/><i>:Area</i> · 6 files"]
+  display_details["Details and quick info<br/><i>:Area</i> · 10 files"]
+  display_untangle["Untangling<br/><i>:Area</i> · 4 files"]
   display_properties["Property forms<br/><i>:Area</i> · 4 files"]
   display_links["Links panel<br/><i>:Area</i> · 2 files"]
   display_export["Export form<br/><i>:Area</i> · 2 files"]
   display_images["Images<br/><i>:Area</i> · 2 files"]
   display_proposals["Proposal strip<br/><i>:Area</i> · 2 files"]
   display_editor -->|10| display_shell
-  display_editor -->|8| display_graph_view
+  display_editor -->|6| display_graph_view
+  display_editor -->|2| display_massive
   display_export -->|2| display_shell
-  display_graph_view -->|47| display_shell
+  display_graph_view -->|31| display_shell
   display_graph_view -->|2| display_images
-  display_graph_view -->|2| display_properties
-  display_graph_view -->|2| display_links
+  display_details -->|11| display_shell
+  display_details -->|1| display_properties
+  display_details -->|14| display_graph_view
+  display_details -->|2| display_untangle
+  display_graph_view -->|1| display_links
   display_graph_view -->|3| display_export
   display_graph_view -->|3| display_proposals
+  display_graph_view -->|6| display_space
+  display_graph_view -->|9| display_details
+  display_massive -->|4| display_shell
+  display_massive -->|7| display_graph_view
+  display_massive -->|1| display_space
+  display_massive -->|1| display_details
+  display_details -->|1| display_links
+  display_graph_view -->|1| display_untangle
+  display_space -->|8| display_graph_view
+  display_space -->|1| display_shell
+  display_space -->|2| display_details
+  display_graph_view -->|1| display_properties
   display_links -->|1| display_graph_view
   display_links -->|2| display_shell
   display_properties -->|2| display_shell
@@ -100,9 +120,13 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, details, quick info, massive and space views, untangling. | §3 | 80 | 12432 | 80 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 50 | 7691 | 60 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 17 | 2096 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 15 | 1067 | 40 |
+| Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 10 | 998 | 40 |
+| Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 10 | 1745 | 40 |
+| The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 6 | 1563 | 40 |
+| Untangling | Finding the way round a tangled drawing: the banner, the finder and the legend. | §25 | 4 | 435 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
 | Links panel | The list of links and their marks and types. | §18 | 2 | 199 | 40 |
 | Export form | The export form and its types. | §16 | 2 | 228 | 40 |
@@ -111,8 +135,10 @@ flowchart TB
 
 Areas that import each other, which a split would have to untangle:
 
+- Details and quick info ↔ The graph view
 - The graph view ↔ Links panel
 - The graph view ↔ Proposal strip
+- The graph view ↔ The space view
 
 ### Graph format library (JavaScript) (`packages/graph-spec`)
 
@@ -171,7 +197,8 @@ flowchart TB
   core_plugins["Plug-ins<br/><i>:Area</i> · 15 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 6 files"]
   core_massive["Huge graphs<br/><i>:Area</i> · 23 files"]
-  core_words["Words and languages<br/><i>:Area</i> · 40 files"]
+  core_words["Words and languages<br/><i>:Area</i> · 11 files"]
+  core_word_catalogues["Word catalogues<br/><i>:Area</i> · 29 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
   core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
   core_export_code["Export to code<br/><i>:Area</i> · 3 files"]
@@ -218,6 +245,7 @@ flowchart TB
   core_storage -->|2| core_proposals
   core_storage -->|1| core_style
   core_storage -->|1| core_words
+  core_words -->|27| core_word_catalogues
   core_claude_gate -->|3| core_ai
   core_claude_gate -->|2| core_words
   core_claude_gate -->|1| core_settings
@@ -412,7 +440,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Words and languages | Every word the person reads, in one catalogue per area, with translations, test languages, direction and locale formats. | §42 | 40 | 3871 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2752 | 40 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 27 | 5351 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 23 | 4078 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 2973 | 40 |
@@ -424,6 +452,7 @@ flowchart TB
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 12 | 2247 | 40 |
 | View types | The view types drawn without Graphviz: blocks, chords, density, ego, force, matrix, plan, treemap. | §7 | 12 | 1522 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 11 | 1317 | 40 |
+| Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1119 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1183 | 40 |
