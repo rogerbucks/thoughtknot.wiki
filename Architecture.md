@@ -196,7 +196,7 @@ flowchart TB
   core_mesh["The graph mesh<br/><i>:Area</i> · 7 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 15 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 6 files"]
-  core_massive["Huge graphs<br/><i>:Area</i> · 23 files"]
+  core_massive["Huge graphs<br/><i>:Area</i> · 24 files"]
   core_words["Words and languages<br/><i>:Area</i> · 11 files"]
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 29 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
@@ -291,7 +291,7 @@ flowchart TB
   core_export -->|3| core_views
   core_massive -->|2| core_plugins
   core_massive -->|5| core_style
-  core_massive -->|3| core_words
+  core_massive -->|4| core_words
   core_problems -->|1| core_entry
   core_hosts -->|1| core_ai
   core_hosts -->|2| core_layout
@@ -442,7 +442,7 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2759 | 40 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 27 | 5354 | 40 |
-| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 23 | 4194 | 40 |
+| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 24 | 4293 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 2973 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 15 | 2171 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 15 | 2122 | 40 |
