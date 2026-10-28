@@ -180,7 +180,7 @@ flowchart TB
   core_entry["The entry point<br/><i>:Area</i> · 5 files"]
   core_reading["Reading and drawing a note<br/><i>:Area</i> · 20 files"]
   core_problems["Problems and fixes<br/><i>:Area</i> · 7 files"]
-  core_layout["Layout<br/><i>:Area</i> · 32 files"]
+  core_layout["Layout<br/><i>:Area</i> · 33 files"]
   core_editing["Editing the text<br/><i>:Area</i> · 15 files"]
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
   core_style["The style graph<br/><i>:Area</i> · 12 files"]
@@ -278,7 +278,7 @@ flowchart TB
   core_views -->|4| core_layout
   core_views -->|12| core_words
   core_views -->|3| core_properties
-  core_layout -->|10| core_plugins
+  core_layout -->|11| core_plugins
   core_words -->|2| core_reading
   core_reading -->|1| core_notes
   core_reading -->|3| core_paths
@@ -465,10 +465,10 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 32 | 6219 | 40 |
+| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 33 | 6468 | 40 |
 | Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2811 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 28 | 4742 | 40 |
-| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 3003 | 40 |
+| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 3008 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 15 | 2171 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 15 | 2122 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 14 | 2692 | 40 |
