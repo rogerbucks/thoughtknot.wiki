@@ -78,4 +78,4 @@ A graph can name one in its first line, such as `// graph: reader · schema deci
 | `decision@1` | The standard schema for a decision: a question, the options that answer it, and the reasons for and against each. |
 
 ---
-_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`42f3044`](https://github.com/rogerbucks/thoughtknot/commit/42f3044b0ed5a85930a596742881d277c8a9c330) on 28 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`a2e418a`](https://github.com/rogerbucks/thoughtknot/commit/a2e418a8edd22355b20e1bf8092df14f564095fe) on 28 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
