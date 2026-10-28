@@ -30,8 +30,8 @@ The [Roadmap](Roadmap) shows when each part lands.
 ## Where things stand
 
 - **Version:** 0.7.1
-- **Now:** Wave 13 · Slice 9 store, sync and network (24 Nov 2026 to 25 Nov 2026)
-- **Requirements proved:** 749 of 968 ▓▓▓▓▓▓▓▓░░ 77%
+- **Now:** Wave 5 · Automated quality and releases (21 Oct 2026 to 22 Oct 2026)
+- **Requirements proved:** 749 of 969 ▓▓▓▓▓▓▓▓░░ 77%
 - **Questions waiting for an answer:** 6 ([Open questions](Open-questions))
 
 ## Start here
