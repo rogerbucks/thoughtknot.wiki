@@ -22,7 +22,7 @@ flowchart LR
    and VS Code.
 5. If your code throws while running, ThoughtKnot catches it and names your plug-in. A drawing is never left blank.
 
-The interface is version `1.1`. It and each extension point carry a version, major.minor:
+The interface is version `1.2`. It and each extension point carry a version, major.minor:
 
 - A plug-in built for the same major and a minor no higher loads. Any other is refused.
 - Name each point with the version you built for, such as `exports@1.0`. A point named with no version counts as
@@ -46,6 +46,7 @@ way a host runs one it did not ship: in a worker, held to each point's contract.
 | `steps` | A step that makes a graph from others, named under its id. Its graph keeps the lowest trust and strictest class it was given. |
 | `ai` | An AI service’s request shape. It only shapes the body and reads the reply; the core keeps the gate and the person’s yes, and the host the key. |
 | `diagrams` | A diagram type, named under its id, that a style graph chooses. It gives back boxes, lines and text as data, and the core draws them. |
+| `layouts` | A layout, named under its id, offered in the View menu. It gives back a spot for each thing as data, and the core draws it in every view. |
 
 Diagram types, graph steps and sources, storage, AI providers and commands join these one at a time, each with its own
 contract checks.
