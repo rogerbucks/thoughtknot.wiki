@@ -312,6 +312,7 @@ flowchart TB
   core_links_images -->|1| core_entry
   core_entry -->|2| core_lenses
   core_entry -->|5| core_settings
+  core_entry -->|6| core_style
   core_mesh -->|1| core_editing
   core_mesh -->|8| core_reading
   core_plugins -->|4| core_first_run
@@ -327,7 +328,6 @@ flowchart TB
   core_entry -->|6| core_layout
   core_entry -->|5| core_problems
   core_entry -->|6| core_words
-  core_entry -->|5| core_style
   core_entry -->|2| core_first_run
   core_entry -->|4| core_paths
   core_entry -->|3| core_properties
@@ -466,7 +466,7 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 35 | 6792 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2840 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2842 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 28 | 4754 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 2997 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 15 | 2171 | 40 |
@@ -474,18 +474,18 @@ flowchart TB
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 14 | 2694 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 14 | 1766 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 13 | 1954 | 40 |
-| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 12 | 2264 | 40 |
+| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 12 | 2293 | 40 |
 | View types | The view types drawn without Graphviz: blocks, chords, density, ego, force, matrix, plan, treemap. | §7 | 12 | 1527 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 11 | 1317 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1119 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1210 | 40 |
-| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 7 | 994 | 40 |
+| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 7 | 1000 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 7 | 862 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 6 | 951 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 511 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 748 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 749 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 5 | 787 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 5 | 1008 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
