@@ -2,7 +2,7 @@
 
 - **Version:** 0.7.1
 - **Now:** Wave 5 · Automated quality and releases (21 Oct 2026 to 22 Oct 2026)
-- **Requirements proved:** 787 of 992 ▓▓▓▓▓▓▓▓░░ 79%
+- **Requirements proved:** 788 of 992 ▓▓▓▓▓▓▓▓░░ 79%
 - **Questions waiting for an answer:** 6 ([Open questions](Open-questions))
 
 ## By slice
@@ -18,9 +18,9 @@
 | 7 | 34 / 34 | ▓▓▓▓▓▓▓▓▓▓ 100% |
 | 8 | 55 / 55 | ▓▓▓▓▓▓▓▓▓▓ 100% |
 | 9 | 19 / 39 | ▓▓▓▓▓░░░░░ 49% |
-| 10 | 113 / 295 | ▓▓▓▓░░░░░░ 38% |
+| 10 | 114 / 295 | ▓▓▓▓░░░░░░ 39% |
 
 A requirement is **proved** when every test it names is written and passing in CI. Each requirement, with its build status, is tracked on the [requirements project](https://github.com/rogerbucks/thoughtknot/projects).
 
 ---
-_Made from `requirements/editor-requirements.md` at [`2afef1c`](https://github.com/rogerbucks/thoughtknot/commit/2afef1c4c5cb48c527e1032141baff91bf8a2460) on 28 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`45fca94`](https://github.com/rogerbucks/thoughtknot/commit/45fca946bd388c57e5289891077b9c38a300d116) on 28 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
