@@ -1,6 +1,6 @@
 # Ethos
 
-What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 23 of 30 rules checked automatically.
+What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 24 of 30 rules checked automatically.
 
 ## 1. Everyone can use it
 
@@ -82,7 +82,7 @@ A reader who loses their place loses their thought. Whatever the view or the pro
 | Rule | State | Checked by |
 |---|---|---|
 | The person's place, focus, selection and zoom are kept across a change of layout, a filter, opening or folding a group, and a switch between 2D, 2.5D and 3D. | ✅ Checked automatically | `view_switch_view_only`, `cluster_in_place`, `scale_filter_live` |
-| Things glide from where they were to where they go, aligned first so the drawing does not spin or jump. Reduced motion shows the end at once, and a move by the person stops the glide. | 🟡 Being built (2 of 3 proved) | `space_glide`, `layout_glide`, `motion_reduced_respected` |
+| Things glide from where they were to where they go, aligned first so the drawing does not spin or jump. Reduced motion shows the end at once, and a move by the person stops the glide. | ✅ Checked automatically | `space_glide`, `layout_glide`, `motion_reduced_respected` |
 | Nothing moves or recentres unless the person asked: a pinned thing stays put, a layout runs again only when asked, and the first click only selects. | 🟡 Being built (1 of 3 proved) | `view_presets_predictable`, `layout_checks_gated`, `sketch_click_rule` |
 | Every change of view has a way back: a group folds back where it opened, and a preset can be undone in one step. | 🟡 Being built (1 of 2 proved) | `cluster_fold_back`, `view_presets_predictable` |
 | Orientation cues stay: the minimap shows the whole drawing and where the view is, and the thing in focus is always marked. | ✅ Checked automatically | `orientation_cues`, `mini_map`, `mini_map_shape` |
@@ -91,4 +91,4 @@ A reader who loses their place loses their thought. Whatever the view or the pro
 A name in the last column is a requirement in [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`2cc6b5c`](https://github.com/rogerbucks/thoughtknot/commit/2cc6b5cef2b7ef07e744a365491144c0c552f9f6) on 28 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`f483904`](https://github.com/rogerbucks/thoughtknot/commit/f483904a8339ca6c4e7701591f854e88ccde1505) on 28 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
