@@ -151,6 +151,7 @@ flowchart TB
   lib_views["Views as text<br/><i>:Area</i> · 2 files"]
   lib_layout["The layout source<br/><i>:Area</i> · 1 files"]
   lib_mesh["The mesh<br/><i>:Area</i> · 6 files"]
+  lib_axioms["The axioms<br/><i>:Area</i> · 1 files"]
   lib_clusters["Clusters<br/><i>:Area</i> · 5 files"]
   lib_altitude["Altitude<br/><i>:Area</i> · 2 files"]
   lib_lenses["Lenses<br/><i>:Area</i> · 1 files"]
@@ -164,11 +165,12 @@ flowchart TB
 | Joins and change sets | Graphs joined by claim with trust and a three-way merge, and change sets checked before they apply. | §51 | 13 | 1957 | 40 |
 | The mesh | Graphs joined into one mesh: certainty, time, text merges, same-as links, types and contexts. | §27 | 6 | 654 | 40 |
 | Clusters | Clusters and their centroids, cycles, groups for a huge graph, and how tightly each cluster holds. | §31 | 5 | 597 | 40 |
-| The library's entry point | The one API every caller requires, the command-line checker and its build. | §51 | 3 | 314 | 40 |
+| The library's entry point | The one API every caller requires, the command-line checker and its build. | §51 | 3 | 317 | 40 |
 | Views as text | Every view of a graph, and relationships, legends and paths written as Mermaid text. | §7 | 2 | 91 | 40 |
 | Altitude | Altitude as a query parameter, audience profiles, and the altitude and topic index. | §32 | 2 | 291 | 40 |
 | The process core | The eight kinds every process view reads, transitions and guards, and a run's log with its current states. | §34 | 2 | 304 | 40 |
 | The layout source | The Graphviz layout source the core hands to its worker, the same byte for byte as the Python one. | §9 | 1 | 315 | 40 |
+| The axioms | The few laws every graph obeys, and the check that finds each one a graph breaks. | §64 | 1 | 152 | 40 |
 | Lenses | A lens as graph data: a saved query that answers fresh and is flagged when a schema it uses changes. | §33 | 1 | 104 | 40 |
 
 ### Core (`packages/core`)
