@@ -158,7 +158,8 @@ itself, so it is always complete.
 
 | Setting | What it does | Choices |
 |---|---|---|
-| **View preset** | A way of seeing graphs, named by what it helps with. It sets the Drawing settings below, each still yours to change. | Default, Focus support, Calm and predictable, Detail first, Big picture first, Reading support |
+| **View preset** | A way of seeing graphs, named by what it helps with. It sets the Drawing settings below, each still yours to change. | Default, Focus support, Calm and predictable, Detail first, Big picture first, Reading support, Your own |
+| **Your own view preset** | Paste the text of a view preset file to use it as Your own. It is checked first. Export writes the preset in use, as you have set it, to a file. | — |
 | **Direction** | Which way a drawing runs: the best fit, or always one of the directions the locked style allows. | Best fit, Left to right, Top to bottom |
 | **Focus reaches** | How far focus reaches from a selected thing: its own links, or those of the things at their other ends too. | One step, Two steps |
 | **Hide labels too small to read** | Whether a link’s label shows only when zoomed in far enough to read it; a graph’s View menu can change it. | On, Off |
