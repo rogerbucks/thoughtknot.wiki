@@ -183,6 +183,7 @@ flowchart TB
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
   core_style["The style graph<br/><i>:Area</i> · 12 files"]
   core_board["The whiteboard<br/><i>:Area</i> · 1 files"]
+  core_sketch["Drawings on the graph<br/><i>:Area</i> · 2 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 5 files"]
   core_views["Views and untangling<br/><i>:Area</i> · 14 files"]
   core_paths["Paths and motion<br/><i>:Area</i> · 5 files"]
@@ -396,6 +397,15 @@ flowchart TB
   core_settings -->|1| core_layout
   core_settings -->|2| core_ai
   core_settings -->|3| core_words
+  core_sketch -->|3| core_words
+  core_sketch -->|2| core_layout
+  core_sketch -->|1| core_entry
+  core_sketch -->|2| core_plugins
+  core_sketch -->|1| core_massive
+  core_sketch -->|1| core_style
+  core_sketch -->|2| core_reading
+  core_sketch -->|1| core_board
+  core_sketch -->|1| core_editing
   core_steps -->|12| core_reading
   core_steps -->|1| core_layout
   core_massive -->|2| core_diagram_types
@@ -440,10 +450,10 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2762 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2784 | 40 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 27 | 5363 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 26 | 4516 | 40 |
-| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 2973 | 40 |
+| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 2985 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 15 | 2171 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 15 | 2122 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 14 | 2688 | 40 |
@@ -472,11 +482,12 @@ flowchart TB
 | Export to code | Exporting a graph to code: its gap summary, a setting's boundary rules, and secrets held by name only. | §38 | 3 | 398 | 40 |
 | Process core and views | One process core under every process view, what each view cannot show, and edits from any view written into the core. | §34 | 3 | 377 | 40 |
 | Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder. | §10 | 3 | 184 | 40 |
+| Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked and drawn in every view. | §70 | 2 | 414 | 40 |
 | Permissions | Who may read or write a thing through a surface the engine serves, and how a change is previewed and confirmed. | §39 | 2 | 486 | 40 |
 | AI systems | An outside AI system querying the knowledge under its permissions, and the scoring of the writes it proposes. | §37 | 2 | 433 | 40 |
 | Lenses | The lenses a person can open: the ready-made ones, the saved ones, and how often and how lately each is run. | §33 | 2 | 198 | 40 |
 | Build and command line | The build of the layout worker, and the layout source written from the command line. | §9 | 2 | 61 | 40 |
-| The whiteboard | A whiteboard kept as a board graph in the note: read, written and checked. | §45 | 1 | 185 | 40 |
+| The whiteboard | A whiteboard kept as a board graph in the note: read, written and checked. | §45 | 1 | 209 | 40 |
 | What Claude may see | What the browser editor may show Claude, and never a credential. | §26 | 1 | 172 | 40 |
 
 Areas that import each other, which a split would have to untangle:
@@ -623,6 +634,7 @@ flowchart LR
   [design review](Design-review).
 - The whiteboard, a board for brainstorming with several people that decomposes into graph items:
   [whiteboard design](Whiteboard-design).
+- Freehand ink, shapes and notes drawn on a graph, pinned to what they mark: [drawings design](Drawings-design).
 - Graph notes in Microsoft 365 Copilot Cowork: [Copilot Cowork skill design](Copilot-Cowork-skill-design).
 - An AI breaking prose into a graph shown as a proposal: [text to graph design](Text-to-graph-design).
 - Claude showing a graph, walking you through it and taking your decision: [Claude presents and decides design](Claude-presents-and-decides-design).

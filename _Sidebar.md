@@ -27,6 +27,7 @@
 - [Copilot Cowork skill design](Copilot-Cowork-skill-design)
 - [Data formats design](Data-formats-design)
 - [Design review](Design-review)
+- [Drawings design](Drawings-design)
 - [Graph axioms design](Graph-axioms-design)
 - [Layout engine design](Layout-engine-design)
 - [Massive graphs design](Massive-graphs-design)
