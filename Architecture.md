@@ -178,7 +178,7 @@ flowchart TB
   core_entry["The entry point<br/><i>:Area</i> · 5 files"]
   core_reading["Reading and drawing a note<br/><i>:Area</i> · 20 files"]
   core_problems["Problems and fixes<br/><i>:Area</i> · 7 files"]
-  core_layout["Layout<br/><i>:Area</i> · 27 files"]
+  core_layout["Layout<br/><i>:Area</i> · 28 files"]
   core_editing["Editing the text<br/><i>:Area</i> · 15 files"]
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
   core_style["The style graph<br/><i>:Area</i> · 12 files"]
@@ -264,7 +264,7 @@ flowchart TB
   core_steps -->|3| core_export
   core_steps -->|9| core_words
   core_problems -->|3| core_editing
-  core_massive -->|20| core_layout
+  core_massive -->|21| core_layout
   core_views -->|15| core_reading
   core_views -->|4| core_layout
   core_views -->|12| core_words
@@ -344,7 +344,7 @@ flowchart TB
   core_layout -->|1| core_ai
   core_layout -->|1| core_entry
   core_layout -->|1| core_settings
-  core_layout -->|7| core_diagram_types
+  core_layout -->|8| core_diagram_types
   core_layout -->|1| core_view_types
   core_lenses -->|1| core_words
   core_paths -->|9| core_reading
@@ -451,8 +451,8 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2784 | 40 |
-| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 27 | 5363 | 40 |
-| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 26 | 4516 | 40 |
+| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 28 | 5605 | 40 |
+| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 26 | 4505 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 2985 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 15 | 2171 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 15 | 2122 | 40 |
