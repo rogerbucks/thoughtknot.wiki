@@ -166,6 +166,7 @@ itself, so it is always complete.
 | **Fold groups** | Whether each group draws as one box showing how many things it holds; a graph’s View menu can change it. | On, Off |
 | **Bundle links between groups** | Whether links running between the same two groups share one trunk; a graph’s View menu can change it. | On, Off |
 | **Lay out with ThoughtKnot** | Whether ThoughtKnot lays graphs out itself, the default. Off lays them out with Graphviz, as before. | On, Off |
+| **Lanes by kind** | Whether kinds that link in order each get a lane, or a plane in space; a graph’s View menu can change it. | On, Off |
 | **Draw notes as callouts** | Whether each note written above a thing or link is drawn on the drawing as a callout, joined to its thing by a dashed line. Off unless you turn it on; a note always shows in its thing’s details. | On, Off |
 | **Mini-map** | A small copy of the whole drawing with the part in view outlined; tap or drag it to move the view. Shown never, only when the drawing is bigger than its view, or always. | Off, When the drawing does not fit, Always |
 | **Keep the details open** | Whether the details panel stays open beside the drawing, or below it where the card is narrow. While nothing is chosen, it shows a summary of the graph. Off unless you turn it on. | On, Off |

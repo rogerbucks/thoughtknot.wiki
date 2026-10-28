@@ -68,7 +68,7 @@ gantt
 | Wave 10 · Slice 7 clusters, lenses and process | 14 Nov 2026 to 16 Nov 2026 (estimate) | 25 / 25 | ✅ Done | — |
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
-| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 14 / 53 | ⏳ Later | — |
+| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 15 / 54 | ⏳ Later | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 9 / 42 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 1 / 2 | ⏳ Later | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 0 / 18 | ⏳ Later | — |
@@ -192,7 +192,7 @@ gantt
 - **Peer-to-peer network fabric** (W31): 0 of 1 proved
 - **Connectors: one graph from many GQL sources** (CN1): 0 of 6 proved
 - **Updates across connectors through the CRDT** (CN3): 0 of 5 proved
-- **Our own layout engine: never text, groups as boxes, strategies** (LE1): 8 of 13 proved
+- **Our own layout engine: never text, groups as boxes, strategies** (LE1): 9 of 14 proved
 - **Drawings on the graph: ink, shapes and notes** (DR1): 5 of 11 proved
 
 ### Wave 14 · Slice 9 web, corporate and iOS
@@ -299,4 +299,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`c571f5d`](https://github.com/rogerbucks/thoughtknot/commit/c571f5d48bab5c353e758a5c1aae17108dbdf2f8) on 28 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`ef22478`](https://github.com/rogerbucks/thoughtknot/commit/ef224786f0a8f93deab1068c4b2d645e04cab693) on 28 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
