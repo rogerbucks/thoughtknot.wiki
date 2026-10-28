@@ -27,6 +27,7 @@ flowchart TB
   end
   subgraph core["Core"]
     core_part["Core<br/><i>:Part</i>"]
+    sync_part["Sync between devices<br/><i>:Part</i>"]
     built_in_exports["Built-in data exports<br/><i>:Part</i>"]
   end
   subgraph library["Graph format library"]
@@ -58,7 +59,7 @@ flowchart TB
 | **Plug-ins** | Add exports, theme colours and, later, diagram types, steps, storage and AI providers, through one checked interface. | — |
 | **Apps** | Put the editor where people work, each through a small adapter of its own. | [Obsidian plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/obsidian/GUIDE.md)<br/>[Browser editor, from Claude Code](https://github.com/rogerbucks/thoughtknot/blob/main/packages/claude-code/GUIDE.md)<br/>[Standalone app (Tauri)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/app/GUIDE.md)<br/>[VS Code plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/vscode/GUIDE.md) |
 | **Display layer** | Draws the card, the details and the forms with the web page alone, the same in every app. | [Display layer](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
-| **Core** | Works out what to draw, the problems and their fixes, and every edit, with no app inside. | [Core](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md)<br/>[Built-in data exports](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
+| **Core** | Works out what to draw, the problems and their fixes, and every edit, with no app inside. | [Core](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md)<br/>[Sync between devices](https://github.com/rogerbucks/thoughtknot/blob/main/packages/sync/GUIDE.md)<br/>[Built-in data exports](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
 | **Graph format library** | Reads a graph written in a note and checks it against the rules, in JavaScript and Python. | [Graph format library (JavaScript)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/graph-spec/GUIDE.md)<br/>[Graph format library (Python)](https://github.com/rogerbucks/thoughtknot/blob/main/python/graph_spec/GUIDE.md) |
 
 ## How the code is structured
@@ -558,6 +559,17 @@ Areas that import each other, which a split would have to untangle:
 - Settings ↔ Words and languages
 - Huge graphs ↔ The graph mesh
 - The style graph ↔ Views and untangling
+
+### Sync between devices (`packages/sync`)
+
+```mermaid
+flowchart TB
+  sync_stack["Sync: the five layers<br/><i>:Area</i> · 12 files"]
+```
+
+| Area | What it does | Spec | Files | Lines | Ceiling |
+| --- | --- | --- | ---: | ---: | ---: |
+| Sync: the five layers | Notes as Automerge text, sealed at rest and on the wire, checked by the engine before they replicate, read by a projection, and one interface for every editor. | §40 | 12 | 1106 | 40 |
 
 ## The interfaces
 

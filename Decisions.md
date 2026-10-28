@@ -4,6 +4,8 @@ Every question the project has answered, newest first.
 
 | | Question | Decision | Date |
 |---|---|---|---|
+| Q-11 | How is the CRDT interface designed for several editors on desktop and phone, and how does the canonical text map to the Automerge document? | Each note is one Automerge text, with stable anchors on its blocks and statements (option C). Every editor, desktop, phone or AI, opens, edits, follows and anchors a note through one interface, and each device writes only its own change file. | 28 Oct 2026 |
+| Q-12 | The owner's open points on the five-layer stack, theming and the list of views: which parts stay? | All stay (option B): the five layers, the theme graph and all 12 views. The view picker shows six by default, force, timeline, matrix, tree map, radial and ego, and the rest under More views. | 28 Oct 2026 |
 | Q-01 | How does the graph mesh connect to external AI tools: through MCP, an API, or file export? | Through MCP: a local MCP server built from the library release, with an MCP App for drawing graphs and taking decisions in Claude (mcp_app); an API or file export may follow. | 19 Oct 2026 |
 | Q-14 | Are permission-bearing types excluded from automatic apply? The recommended answer is yes, always reviewed. | Yes, and more: no AI write applies by itself. A person always applies it, and the score only sorts the review queue (ai_write_scoring). | 19 Oct 2026 |
 | Q-02 | How is the open-source library distributed and versioned? | GitHub releases only, with semantic version tags, and never npm (lib_github_release). | 16 Oct 2026 |
@@ -15,4 +17,4 @@ Every question the project has answered, newest first.
 | Q-13 | Some original design decisions were not recovered and others survive only as paraphrase: do the requirements resting on them stand? | Review each of the four requirements before slice 7 starts, and until then they stand as written. | 16 Oct 2026 |
 
 ---
-_Made from `requirements/editor-requirements.md` at [`9ef3039`](https://github.com/rogerbucks/thoughtknot/commit/9ef3039bede02fbbc986eb1106cdf560cb26e708) on 28 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`2add989`](https://github.com/rogerbucks/thoughtknot/commit/2add989d5cce3f9e67a91f7550aeca65637b1c31) on 28 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

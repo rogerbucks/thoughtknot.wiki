@@ -26,6 +26,7 @@ flowchart TB
   end
   subgraph core["Core"]
     core_part["Core<br/><i>:Part</i>"]
+    sync_part["Sync between devices<br/><i>:Part</i>"]
     built_in_exports["Built-in data exports<br/><i>:Part</i>"]
   end
   subgraph library["Graph format library"]

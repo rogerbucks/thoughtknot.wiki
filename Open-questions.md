@@ -12,13 +12,11 @@ Questions still waiting for an answer, by the slice that needs them first.
 
 ## Slice 8
 
-- **Q-12** The owner's open points on the five-layer stack, theming and the list of views: which parts stay?
 - **Q-15** Should side-effect stubbing be revisited if the graph ever drives real applications directly?
 
 ## Slice 9
 
 - **Q-10** Which ready-made or custom tooling gives access across devices?
-- **Q-11** How is the CRDT interface designed for several editors on desktop and phone, and how does the canonical text map to the Automerge document?
 
 ---
-_Made from `requirements/editor-requirements.md` at [`9ef3039`](https://github.com/rogerbucks/thoughtknot/commit/9ef3039bede02fbbc986eb1106cdf560cb26e708) on 28 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`2add989`](https://github.com/rogerbucks/thoughtknot/commit/2add989d5cce3f9e67a91f7550aeca65637b1c31) on 28 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
