@@ -79,7 +79,7 @@ flowchart TB
   display_editor["The text editor<br/><i>:Area</i> · 17 files"]
   display_graph_view["The graph view<br/><i>:Area</i> · 58 files"]
   display_massive["Huge-graph views<br/><i>:Area</i> · 10 files"]
-  display_space["The space view<br/><i>:Area</i> · 8 files"]
+  display_space["The space view<br/><i>:Area</i> · 9 files"]
   display_details["Details and quick info<br/><i>:Area</i> · 10 files"]
   display_untangle["Untangling<br/><i>:Area</i> · 4 files"]
   display_properties["Property forms<br/><i>:Area</i> · 4 files"]
@@ -108,9 +108,9 @@ flowchart TB
   display_massive -->|1| display_details
   display_details -->|1| display_links
   display_graph_view -->|1| display_untangle
-  display_space -->|12| display_graph_view
+  display_space -->|14| display_graph_view
   display_space -->|2| display_details
-  display_space -->|1| display_shell
+  display_space -->|2| display_shell
   display_graph_view -->|1| display_properties
   display_links -->|1| display_graph_view
   display_links -->|2| display_shell
@@ -126,7 +126,7 @@ flowchart TB
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 15 | 1067 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 10 | 998 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 10 | 1750 | 40 |
-| The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 8 | 1869 | 40 |
+| The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 9 | 1991 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder and the legend. | §25 | 4 | 435 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
 | Links panel | The list of links and their marks and types. | §18 | 2 | 199 | 40 |
@@ -200,7 +200,7 @@ flowchart TB
   core_mesh["The graph mesh<br/><i>:Area</i> · 7 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 17 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 6 files"]
-  core_massive["Huge graphs<br/><i>:Area</i> · 28 files"]
+  core_massive["Huge graphs<br/><i>:Area</i> · 29 files"]
   core_words["Words and languages<br/><i>:Area</i> · 11 files"]
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 29 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
@@ -471,8 +471,8 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 39 | 7044 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2891 | 40 |
-| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 28 | 4756 | 40 |
+| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 29 | 4847 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2893 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 3019 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, treemap. | §7 | 19 | 2456 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 17 | 2327 | 40 |
