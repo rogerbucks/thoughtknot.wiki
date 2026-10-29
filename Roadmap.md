@@ -18,13 +18,12 @@ gantt
   Wave 10 · Slice 7 clusters  lenses and process :done, 2026-11-14, 2026-11-16
   Wave 11 · Slice 8 permissions  AI and export :done, 2026-11-17, 2026-11-20
   Wave 12 · Slice 8 runs  drawing and profiles :done, 2026-11-21, 2026-11-23
+  Wave 15 · Obsidian community release :done, 2026-12-01, 2026-12-02
   section Now
   Wave 5 · Automated quality and releases :crit, 2026-10-21, 2026-10-22
   section Next
   Wave 13 · Slice 9 store  sync and network :2026-11-24, 2026-11-25
   Wave 14 · Slice 9 web  corporate and iOS :2026-11-26, 2026-11-30
-  section Later
-  Wave 15 · Obsidian community release :2026-12-01, 2026-12-02
   section Held
   Wave 16 · Held  rules and looks :2026-12-03, 2026-12-04
   Wave 17 · Held  calculated values and the table view :2026-12-05, 2026-12-07
@@ -68,9 +67,9 @@ gantt
 | Wave 10 · Slice 7 clusters, lenses and process | 14 Nov 2026 to 16 Nov 2026 (estimate) | 25 / 25 | ✅ Done | — |
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
-| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 49 / 55 | ⏳ Later | — |
+| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 50 / 55 | ⏳ Later | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 34 / 44 | ⏳ Later | — |
-| Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 1 / 2 | ⏳ Later | — |
+| Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 0 / 18 | ⏳ Later | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 0 / 9 | ⏳ Later | — |
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 1 / 8 | ⏳ Later | — |
@@ -172,6 +171,10 @@ gantt
 - **Trust in the drawing and the theme graph** (W25): 8 of 8 proved
 - **Personal profiles** (W29): 7 of 7 proved
 
+### Wave 15 · Obsidian community release
+
+- **Obsidian community release** (R2): 2 of 2 proved
+
 ## Now
 
 ### Wave 5 · Automated quality and releases
@@ -193,7 +196,7 @@ gantt
 - **Connectors: one graph from many GQL sources** (CN1): 6 of 6 proved
 - **Updates across connectors through the CRDT** (CN3): 5 of 5 proved
 - **Our own layout engine: never text, groups as boxes, strategies** (LE1): 15 of 15 proved
-- **Drawings on the graph: ink, shapes and notes** (DR1): 5 of 11 proved
+- **Drawings on the graph: ink, shapes and notes** (DR1): 6 of 11 proved
 
 ### Wave 14 · Slice 9 web, corporate and iOS
 
@@ -203,12 +206,6 @@ gantt
 - **Live layout: the loop, the glide and the six layers** (LE2): 6 of 6 proved
 - **Projections: all on** (PJ1): 7 of 11 proved
 - **View presets by need: saved, safe and portable** (VP1): 8 of 11 proved
-
-## Later
-
-### Wave 15 · Obsidian community release
-
-- **Obsidian community release** (R2): 1 of 2 proved
 
 ## Held
 
@@ -299,4 +296,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`c365364`](https://github.com/rogerbucks/thoughtknot/commit/c36536466f1203a86ca46862542dec2bd6c1058f) on 29 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`b9e16f6`](https://github.com/rogerbucks/thoughtknot/commit/b9e16f686ebce079ace9edf46d38e7c653d72659) on 29 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
