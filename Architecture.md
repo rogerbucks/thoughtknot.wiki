@@ -77,7 +77,7 @@ table: a split would have to untangle them first.
 flowchart TB
   display_shell["The display shell<br/><i>:Area</i> · 15 files"]
   display_editor["The text editor<br/><i>:Area</i> · 17 files"]
-  display_graph_view["The graph view<br/><i>:Area</i> · 55 files"]
+  display_graph_view["The graph view<br/><i>:Area</i> · 56 files"]
   display_massive["Huge-graph views<br/><i>:Area</i> · 10 files"]
   display_space["The space view<br/><i>:Area</i> · 8 files"]
   display_details["Details and quick info<br/><i>:Area</i> · 10 files"]
@@ -121,7 +121,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 55 | 8585 | 60 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 56 | 8704 | 60 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 17 | 2097 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 15 | 1067 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 10 | 998 | 40 |
@@ -184,7 +184,7 @@ flowchart TB
   core_layout["Layout<br/><i>:Area</i> · 39 files"]
   core_editing["Editing the text<br/><i>:Area</i> · 15 files"]
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
-  core_style["The style graph<br/><i>:Area</i> · 15 files"]
+  core_style["The style graph<br/><i>:Area</i> · 16 files"]
   core_board["The whiteboard<br/><i>:Area</i> · 1 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 2 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 5 files"]
@@ -407,6 +407,7 @@ flowchart TB
   core_proposals -->|15| core_words
   core_proposals -->|1| core_problems
   core_proposals -->|1| core_export
+  core_style -->|5| core_views
   core_words -->|2| core_settings
   core_settings -->|1| core_layout
   core_settings -->|2| core_ai
@@ -436,7 +437,6 @@ flowchart TB
   core_style -->|2| core_paths
   core_style -->|19| core_reading
   core_style -->|2| core_links_images
-  core_style -->|4| core_views
   core_style -->|10| core_words
   core_style -->|5| core_diagram_types
   core_style -->|1| core_problems
@@ -452,7 +452,7 @@ flowchart TB
   core_mesh -->|1| core_words
   core_diagram_types -->|2| core_properties
   core_views -->|1| core_massive
-  core_views -->|7| core_style
+  core_views -->|8| core_style
   core_views -->|2| core_entry
   core_views -->|1| core_paths
   core_views -->|1| core_settings
@@ -468,13 +468,13 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 39 | 7044 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2868 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2870 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 28 | 4756 | 40 |
-| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 3017 | 40 |
+| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 3019 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 17 | 2324 | 40 |
+| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 16 | 2672 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 15 | 2171 | 40 |
-| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 15 | 2617 | 40 |
-| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 14 | 2698 | 40 |
+| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 14 | 2719 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 14 | 1766 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 13 | 1954 | 40 |
 | View types | The view types drawn without Graphviz: blocks, chords, density, ego, force, matrix, plan, treemap. | §7 | 12 | 1527 | 40 |
@@ -492,7 +492,7 @@ flowchart TB
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 5 | 1008 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
 | Notes on things | The `///` comment lines a thing or link owns, and the note they make. | §24 | 4 | 305 | 40 |
-| Properties and lists | Every property of a thing or link, shown inline or in the inspector, lists among them. | §14 | 4 | 899 | 40 |
+| Properties and lists | Every property of a thing or link, shown inline or in the inspector, lists among them. | §14 | 4 | 913 | 40 |
 | Altitude | The altitude and topic index of a note, moving between altitudes, drafts at the bands next to a thing, and a transition that changes depth. | §32 | 4 | 231 | 40 |
 | Runs and the debugger | Test runs of a process, stepped and paused, intent checks kept live, saved scenarios and playback. | §35 | 4 | 744 | 40 |
 | First run, shortcuts and theme | The first graph from an example, every keyboard shortcut in one list, and the interface's design tokens. | §44 | 3 | 358 | 40 |
@@ -556,9 +556,9 @@ Areas that import each other, which a split would have to untangle:
 - Links and images ↔ The style graph
 - Plug-ins ↔ The style graph
 - Plug-ins ↔ Steps, sources and import
+- The style graph ↔ Views and untangling
 - Settings ↔ Words and languages
 - Huge graphs ↔ The graph mesh
-- The style graph ↔ Views and untangling
 
 ### Sync between devices (`packages/sync`)
 
