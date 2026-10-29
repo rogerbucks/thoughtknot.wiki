@@ -67,7 +67,7 @@ gantt
 | Wave 10 · Slice 7 clusters, lenses and process | 14 Nov 2026 to 16 Nov 2026 (estimate) | 25 / 25 | ✅ Done | — |
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
-| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 50 / 55 | ⏳ Later | — |
+| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 51 / 55 | ⏳ Later | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 34 / 44 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 0 / 18 | ⏳ Later | — |
@@ -196,7 +196,7 @@ gantt
 - **Connectors: one graph from many GQL sources** (CN1): 6 of 6 proved
 - **Updates across connectors through the CRDT** (CN3): 5 of 5 proved
 - **Our own layout engine: never text, groups as boxes, strategies** (LE1): 15 of 15 proved
-- **Drawings on the graph: ink, shapes and notes** (DR1): 6 of 11 proved
+- **Drawings on the graph: ink, shapes and notes** (DR1): 7 of 11 proved
 
 ### Wave 14 · Slice 9 web, corporate and iOS
 
@@ -296,4 +296,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`b9e16f6`](https://github.com/rogerbucks/thoughtknot/commit/b9e16f686ebce079ace9edf46d38e7c653d72659) on 29 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`6076236`](https://github.com/rogerbucks/thoughtknot/commit/6076236ac33fff8df7d672b9a237b31da0e48695) on 29 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

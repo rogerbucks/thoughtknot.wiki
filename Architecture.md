@@ -81,7 +81,7 @@ flowchart TB
   display_editor["The text editor<br/><i>:Area</i> · 17 files"]
   display_graph_view["The graph view<br/><i>:Area</i> · 58 files"]
   display_massive["Huge-graph views<br/><i>:Area</i> · 10 files"]
-  display_sketch["Drawing on the graph<br/><i>:Area</i> · 1 files"]
+  display_sketch["Drawing on the graph<br/><i>:Area</i> · 2 files"]
   display_space["The space view<br/><i>:Area</i> · 10 files"]
   display_details["Details and quick info<br/><i>:Area</i> · 10 files"]
   display_untangle["Untangling<br/><i>:Area</i> · 4 files"]
@@ -135,11 +135,11 @@ flowchart TB
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 10 | 1750 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder and the legend. | §25 | 4 | 435 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
+| Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 2 | 416 | 40 |
 | Links panel | The list of links and their marks and types. | §18 | 2 | 199 | 40 |
 | Export form | The export form and its types. | §16 | 2 | 228 | 40 |
 | Images | Image sources and still frames. | §18 | 2 | 74 | 40 |
 | Proposal strip | Proposals marked on the drawing and the strip that reviews them. | §17 | 2 | 236 | 40 |
-| Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 1 | 390 | 40 |
 
 Areas that import each other, which a split would have to untangle:
 
@@ -205,7 +205,7 @@ flowchart TB
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
   core_style["The style graph<br/><i>:Area</i> · 16 files"]
   core_board["The whiteboard<br/><i>:Area</i> · 1 files"]
-  core_sketch["Drawings on the graph<br/><i>:Area</i> · 3 files"]
+  core_sketch["Drawings on the graph<br/><i>:Area</i> · 4 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 5 files"]
   core_views["Views and untangling<br/><i>:Area</i> · 14 files"]
   core_paths["Paths and motion<br/><i>:Area</i> · 5 files"]
@@ -359,7 +359,7 @@ flowchart TB
   core_entry -->|2| core_diagram_types
   core_entry -->|13| core_views
   core_entry -->|2| core_massive
-  core_entry -->|2| core_sketch
+  core_entry -->|3| core_sketch
   core_entry -->|5| core_steps
   core_entry -->|1| core_connectors
   core_entry -->|1| core_notes
@@ -436,14 +436,16 @@ flowchart TB
   core_settings -->|1| core_layout
   core_settings -->|2| core_ai
   core_settings -->|4| core_words
-  core_sketch -->|4| core_reading
-  core_sketch -->|3| core_layout
-  core_sketch -->|3| core_plugins
+  core_sketch -->|6| core_reading
+  core_sketch -->|4| core_layout
+  core_sketch -->|4| core_plugins
   core_sketch -->|3| core_editing
-  core_sketch -->|4| core_words
+  core_sketch -->|5| core_words
   core_sketch -->|1| core_entry
   core_sketch -->|1| core_massive
   core_sketch -->|1| core_style
+  core_sketch -->|2| core_proposals
+  core_sketch -->|1| core_steps
   core_sketch -->|1| core_board
   core_steps -->|12| core_reading
   core_steps -->|1| core_layout
@@ -495,7 +497,7 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 39 | 7044 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 29 | 4847 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2931 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2937 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 3019 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, treemap. | §7 | 19 | 2456 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 17 | 2327 | 40 |
@@ -513,15 +515,15 @@ flowchart TB
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 7 | 862 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 6 | 951 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 511 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 786 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 787 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 5 | 791 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 5 | 1008 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
 | Notes on things | The `///` comment lines a thing or link owns, and the note they make. | §24 | 4 | 305 | 40 |
+| Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. | §70 | 4 | 862 | 40 |
 | Properties and lists | Every property of a thing or link, shown inline or in the inspector, lists among them. | §14 | 4 | 913 | 40 |
 | Altitude | The altitude and topic index of a note, moving between altitudes, drafts at the bands next to a thing, and a transition that changes depth. | §32 | 4 | 231 | 40 |
 | Runs and the debugger | Test runs of a process, stepped and paused, intent checks kept live, saved scenarios and playback. | §35 | 4 | 744 | 40 |
-| Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked and drawn in every view. | §70 | 3 | 730 | 40 |
 | First run, shortcuts and theme | The first graph from an example, every keyboard shortcut in one list, and the interface's design tokens. | §44 | 3 | 358 | 40 |
 | Export to code | Exporting a graph to code: its gap summary, a setting's boundary rules, and secrets held by name only. | §38 | 3 | 398 | 40 |
 | Process core and views | One process core under every process view, what each view cannot show, and edits from any view written into the core. | §34 | 3 | 377 | 40 |
