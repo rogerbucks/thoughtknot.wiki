@@ -135,7 +135,7 @@ flowchart TB
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 10 | 1750 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder and the legend. | §25 | 4 | 435 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
-| Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 2 | 416 | 40 |
+| Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 2 | 417 | 40 |
 | Links panel | The list of links and their marks and types. | §18 | 2 | 199 | 40 |
 | Export form | The export form and its types. | §16 | 2 | 228 | 40 |
 | Images | Image sources and still frames. | §18 | 2 | 74 | 40 |
