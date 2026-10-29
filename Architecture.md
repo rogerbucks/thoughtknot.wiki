@@ -79,7 +79,8 @@ flowchart TB
   display_editor["The text editor<br/><i>:Area</i> · 17 files"]
   display_graph_view["The graph view<br/><i>:Area</i> · 58 files"]
   display_massive["Huge-graph views<br/><i>:Area</i> · 10 files"]
-  display_space["The space view<br/><i>:Area</i> · 9 files"]
+  display_sketch["Drawing on the graph<br/><i>:Area</i> · 1 files"]
+  display_space["The space view<br/><i>:Area</i> · 10 files"]
   display_details["Details and quick info<br/><i>:Area</i> · 10 files"]
   display_untangle["Untangling<br/><i>:Area</i> · 4 files"]
   display_properties["Property forms<br/><i>:Area</i> · 4 files"]
@@ -91,7 +92,7 @@ flowchart TB
   display_editor -->|6| display_graph_view
   display_editor -->|2| display_massive
   display_export -->|2| display_shell
-  display_graph_view -->|34| display_shell
+  display_graph_view -->|35| display_shell
   display_graph_view -->|2| display_images
   display_details -->|11| display_shell
   display_details -->|1| display_properties
@@ -99,6 +100,7 @@ flowchart TB
   display_details -->|2| display_untangle
   display_graph_view -->|1| display_links
   display_graph_view -->|12| display_details
+  display_graph_view -->|3| display_sketch
   display_graph_view -->|3| display_export
   display_graph_view -->|3| display_proposals
   display_graph_view -->|6| display_space
@@ -108,7 +110,9 @@ flowchart TB
   display_massive -->|1| display_details
   display_details -->|1| display_links
   display_graph_view -->|1| display_untangle
-  display_space -->|14| display_graph_view
+  display_sketch -->|3| display_graph_view
+  display_sketch -->|1| display_shell
+  display_space -->|16| display_graph_view
   display_space -->|2| display_details
   display_space -->|2| display_shell
   display_graph_view -->|1| display_properties
@@ -121,23 +125,25 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 58 | 8819 | 60 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 58 | 8834 | 60 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 17 | 2097 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 15 | 1067 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 10 | 998 | 40 |
+| The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 10 | 2071 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 10 | 1750 | 40 |
-| The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 9 | 1991 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder and the legend. | §25 | 4 | 435 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
 | Links panel | The list of links and their marks and types. | §18 | 2 | 199 | 40 |
 | Export form | The export form and its types. | §16 | 2 | 228 | 40 |
 | Images | Image sources and still frames. | §18 | 2 | 74 | 40 |
 | Proposal strip | Proposals marked on the drawing and the strip that reviews them. | §17 | 2 | 236 | 40 |
+| Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 1 | 359 | 40 |
 
 Areas that import each other, which a split would have to untangle:
 
 - Details and quick info ↔ The graph view
 - The graph view ↔ Links panel
+- The graph view ↔ Drawing on the graph
 - The graph view ↔ Proposal strip
 - The graph view ↔ The space view
 
@@ -186,7 +192,7 @@ flowchart TB
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
   core_style["The style graph<br/><i>:Area</i> · 16 files"]
   core_board["The whiteboard<br/><i>:Area</i> · 1 files"]
-  core_sketch["Drawings on the graph<br/><i>:Area</i> · 2 files"]
+  core_sketch["Drawings on the graph<br/><i>:Area</i> · 3 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 5 files"]
   core_views["Views and untangling<br/><i>:Area</i> · 14 files"]
   core_paths["Paths and motion<br/><i>:Area</i> · 5 files"]
@@ -337,6 +343,7 @@ flowchart TB
   core_entry -->|2| core_diagram_types
   core_entry -->|13| core_views
   core_entry -->|2| core_massive
+  core_entry -->|2| core_sketch
   core_entry -->|5| core_steps
   core_entry -->|1| core_connectors
   core_entry -->|1| core_notes
@@ -413,15 +420,15 @@ flowchart TB
   core_settings -->|1| core_layout
   core_settings -->|2| core_ai
   core_settings -->|4| core_words
-  core_sketch -->|3| core_words
-  core_sketch -->|2| core_layout
+  core_sketch -->|4| core_reading
+  core_sketch -->|3| core_layout
+  core_sketch -->|3| core_plugins
+  core_sketch -->|3| core_editing
+  core_sketch -->|4| core_words
   core_sketch -->|1| core_entry
-  core_sketch -->|2| core_plugins
   core_sketch -->|1| core_massive
   core_sketch -->|1| core_style
-  core_sketch -->|2| core_reading
   core_sketch -->|1| core_board
-  core_sketch -->|1| core_editing
   core_steps -->|12| core_reading
   core_steps -->|1| core_layout
   core_massive -->|2| core_diagram_types
@@ -472,7 +479,7 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 39 | 7044 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 29 | 4847 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2895 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2928 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 3019 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, treemap. | §7 | 19 | 2456 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 17 | 2327 | 40 |
@@ -498,11 +505,11 @@ flowchart TB
 | Properties and lists | Every property of a thing or link, shown inline or in the inspector, lists among them. | §14 | 4 | 913 | 40 |
 | Altitude | The altitude and topic index of a note, moving between altitudes, drafts at the bands next to a thing, and a transition that changes depth. | §32 | 4 | 231 | 40 |
 | Runs and the debugger | Test runs of a process, stepped and paused, intent checks kept live, saved scenarios and playback. | §35 | 4 | 744 | 40 |
+| Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked and drawn in every view. | §70 | 3 | 662 | 40 |
 | First run, shortcuts and theme | The first graph from an example, every keyboard shortcut in one list, and the interface's design tokens. | §44 | 3 | 358 | 40 |
 | Export to code | Exporting a graph to code: its gap summary, a setting's boundary rules, and secrets held by name only. | §38 | 3 | 398 | 40 |
 | Process core and views | One process core under every process view, what each view cannot show, and edits from any view written into the core. | §34 | 3 | 377 | 40 |
 | Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder. | §10 | 3 | 184 | 40 |
-| Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked and drawn in every view. | §70 | 2 | 414 | 40 |
 | Permissions | Who may read or write a thing through a surface the engine serves, and how a change is previewed and confirmed. | §39 | 2 | 503 | 40 |
 | AI systems | An outside AI system querying the knowledge under its permissions, and the scoring of the writes it proposes. | §37 | 2 | 433 | 40 |
 | Lenses | The lenses a person can open: the ready-made ones, the saved ones, and how often and how lately each is run. | §33 | 2 | 198 | 40 |
@@ -544,6 +551,7 @@ Areas that import each other, which a split would have to untangle:
 - The entry point ↔ Exports
 - The entry point ↔ Views and untangling
 - The entry point ↔ Huge graphs
+- The entry point ↔ Drawings on the graph
 - The entry point ↔ The graph mesh
 - Properties and lists ↔ Reading and drawing a note
 - Properties and lists ↔ The style graph
