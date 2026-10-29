@@ -28,11 +28,12 @@ Every problem the reader raises has a stable code, the same in JavaScript and Py
 | `GN203` | '{text}' is not a date | write DATE 'YYYY-MM-DD' | — | JavaScript, Python |
 | `GN204` | '{text}' is not an instant | write DATETIME 'YYYY-MM-DDTHH:MM:SS+HH:MM' | — | JavaScript, Python |
 | `GN205` | '{text}' has no offset | add its offset from UTC, such as +10:00 | §9 | JavaScript, Python |
-| `GN206` | '{text}' is not an instant: in UTC it falls outside years 1 to 9999 | write DATETIME 'YYYY-MM-DDTHH:MM:SS+HH:MM' within years 1 to 9999 | — | Python |
+| `GN206` | '{text}' is not an instant: in UTC it falls outside years 1 to 9999 | write DATETIME 'YYYY-MM-DDTHH:MM:SS+HH:MM' within years 1 to 9999 | — | JavaScript, Python |
 | `GN207` | '{token}' is not a value a graph can hold | use 'text', a number, TRUE, FALSE, DATE '…' or DATETIME '…' — no lists, no expressions | — | JavaScript, Python |
 | `GN208` | id {written} is not text | write id: {quoted} — a thing's id is always text | §3 | JavaScript, Python |
 | `GN209` | SET would change {var}'s id, and a thing's id never changes | write the right thing, then link {var} to it or supersede it | §3 | JavaScript, Python |
 | `GN210` | unexpected '{token}' | a data block ends after its INSERT and SET | §3 | JavaScript, Python |
+| `GN211` | '{text}' is too big to hold exactly | write it as text, in quotes | §9 | JavaScript, Python |
 | `GN301` | [{written}] has no colon, and graph {graph} has no relationship type called {written} | a relationship type is written with its colon: [:{type}] | — | JavaScript, Python |
 | `GN302` | [{written}] has no colon, and graph {graph} has relationship types {types} and {last}, which differ only by case | write the one meant with its colon, such as [:{type}] | — | JavaScript, Python |
 | `GN303` | this is a query block | queries ask questions of a graph; they are not data | — | JavaScript, Python |
@@ -78,4 +79,4 @@ A graph can name one in its first line, such as `// graph: reader · schema deci
 | `decision@1` | The standard schema for a decision: a question, the options that answer it, and the reasons for and against each. |
 
 ---
-_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`e31eb48`](https://github.com/rogerbucks/thoughtknot/commit/e31eb482deabf3e3caf2d4dc6981a7232f9615ea) on 29 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`d93e42a`](https://github.com/rogerbucks/thoughtknot/commit/d93e42a9606c4154402aa73adfcce92a39b12d74) on 29 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

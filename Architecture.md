@@ -154,7 +154,7 @@ Areas that import each other, which a split would have to untangle:
 ```mermaid
 flowchart TB
   lib_entry["The library's entry point<br/><i>:Area</i> · 3 files"]
-  lib_reading["Reading a graph<br/><i>:Area</i> · 16 files"]
+  lib_reading["Reading a graph<br/><i>:Area</i> · 17 files"]
   lib_rules["The rules<br/><i>:Area</i> · 15 files"]
   lib_joins["Joins and change sets<br/><i>:Area</i> · 13 files"]
   lib_views["Views as text<br/><i>:Area</i> · 2 files"]
@@ -169,18 +169,18 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Reading a graph | Reads a note's graph text into a store and a plain graph, with its values, times and hashes. | §51 | 16 | 1395 | 40 |
-| The rules | The spec's rules run on a graph: types, readings, paths, certainty, provenance, judgements and completeness. | §51 | 15 | 1511 | 40 |
-| Joins and change sets | Graphs joined by claim with trust and a three-way merge, and change sets checked before they apply. | §51 | 13 | 1957 | 40 |
-| The mesh | Graphs joined into one mesh: certainty, time, text merges, same-as links, types and contexts. | §27 | 6 | 654 | 40 |
-| Clusters | Clusters and their centroids, cycles, groups for a huge graph, and how tightly each cluster holds. | §31 | 5 | 597 | 40 |
-| The library's entry point | The one API every caller requires, the command-line checker and its build. | §51 | 3 | 317 | 40 |
-| Views as text | Every view of a graph, and relationships, legends and paths written as Mermaid text. | §7 | 2 | 91 | 40 |
-| Altitude | Altitude as a query parameter, audience profiles, and the altitude and topic index. | §32 | 2 | 291 | 40 |
-| The process core | The eight kinds every process view reads, transitions and guards, and a run's log with its current states. | §34 | 2 | 304 | 40 |
-| The layout source | The Graphviz layout source the core hands to its worker, the same byte for byte as the Python one. | §9 | 1 | 315 | 40 |
-| The axioms | The few laws every graph obeys, and the check that finds each one a graph breaks. | §64 | 1 | 152 | 40 |
-| Lenses | A lens as graph data: a saved query that answers fresh and is flagged when a schema it uses changes. | §33 | 1 | 104 | 40 |
+| Reading a graph | Reads a note's graph text into a store and a plain graph, with its values, times and hashes. | §51 | 17 | 1552 | 40 |
+| The rules | The spec's rules run on a graph: types, readings, paths, certainty, provenance, judgements and completeness. | §51 | 15 | 1530 | 40 |
+| Joins and change sets | Graphs joined by claim with trust and a three-way merge, and change sets checked before they apply. | §51 | 13 | 1998 | 40 |
+| The mesh | Graphs joined into one mesh: certainty, time, text merges, same-as links, types and contexts. | §27 | 6 | 661 | 40 |
+| Clusters | Clusters and their centroids, cycles, groups for a huge graph, and how tightly each cluster holds. | §31 | 5 | 605 | 40 |
+| The library's entry point | The one API every caller requires, the command-line checker and its build. | §51 | 3 | 348 | 40 |
+| Views as text | Every view of a graph, and relationships, legends and paths written as Mermaid text. | §7 | 2 | 93 | 40 |
+| Altitude | Altitude as a query parameter, audience profiles, and the altitude and topic index. | §32 | 2 | 293 | 40 |
+| The process core | The eight kinds every process view reads, transitions and guards, and a run's log with its current states. | §34 | 2 | 314 | 40 |
+| The layout source | The Graphviz layout source the core hands to its worker, the same byte for byte as the Python one. | §9 | 1 | 345 | 40 |
+| The axioms | The few laws every graph obeys, and the check that finds each one a graph breaks. | §64 | 1 | 153 | 40 |
+| Lenses | A lens as graph data: a saved query that answers fresh and is flagged when a schema it uses changes. | §33 | 1 | 106 | 40 |
 
 ### The work and personal boundary (`packages/boundary`)
 
@@ -497,7 +497,7 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 39 | 7044 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 29 | 4847 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2942 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2945 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3187 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, treemap. | §7 | 19 | 2456 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 17 | 2327 | 40 |
@@ -513,7 +513,7 @@ flowchart TB
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1210 | 40 |
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 7 | 1056 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 7 | 862 | 40 |
-| Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 6 | 975 | 40 |
+| Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 6 | 986 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 511 | 40 |
 | The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 781 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 5 | 791 | 40 |
