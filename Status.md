@@ -23,4 +23,4 @@
 A requirement is **proved** when every test it names is written and passing in CI. Each requirement, with its build status, is tracked on the [requirements project](https://github.com/rogerbucks/thoughtknot/projects).
 
 ---
-_Made from `requirements/editor-requirements.md` at [`ec221e7`](https://github.com/rogerbucks/thoughtknot/commit/ec221e7572d5cfbc70543f8ee4cf830a1ea674f5) on 29 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`2f4257a`](https://github.com/rogerbucks/thoughtknot/commit/2f4257ad4d82b61a1f634f5d934dcba60b52fe5a) on 29 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
