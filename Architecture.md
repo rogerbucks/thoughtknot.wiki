@@ -476,7 +476,7 @@ flowchart TB
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 15 | 2171 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 14 | 2719 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 14 | 1766 | 40 |
-| View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, matrix, plan, treemap. | §7 | 14 | 1773 | 40 |
+| View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, matrix, plan, treemap. | §7 | 14 | 1778 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 13 | 1954 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 11 | 1317 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1121 | 40 |
