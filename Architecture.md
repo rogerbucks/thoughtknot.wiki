@@ -21,6 +21,7 @@ flowchart TB
     claude_code["Browser editor, from Claude Code<br/><i>:Part</i>"]
     standalone["Standalone app (Tauri)<br/><i>:Part</i>"]
     vscode["VS Code plugin<br/><i>:Part</i>"]
+    web_part["The web layer<br/><i>:Part</i>"]
   end
   subgraph display["Display layer"]
     display_part["Display layer<br/><i>:Part</i>"]
@@ -28,6 +29,7 @@ flowchart TB
   subgraph core["Core"]
     core_part["Core<br/><i>:Part</i>"]
     sync_part["Sync between devices<br/><i>:Part</i>"]
+    boundary_part["The work and personal boundary<br/><i>:Part</i>"]
     built_in_exports["Built-in data exports<br/><i>:Part</i>"]
   end
   subgraph library["Graph format library"]
@@ -57,9 +59,9 @@ flowchart TB
 | Layer | What it does | Parts |
 |---|---|---|
 | **Plug-ins** | Add exports, theme colours and, later, diagram types, steps, storage and AI providers, through one checked interface. | — |
-| **Apps** | Put the editor where people work, each through a small adapter of its own. | [Obsidian plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/obsidian/GUIDE.md)<br/>[Browser editor, from Claude Code](https://github.com/rogerbucks/thoughtknot/blob/main/packages/claude-code/GUIDE.md)<br/>[Standalone app (Tauri)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/app/GUIDE.md)<br/>[VS Code plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/vscode/GUIDE.md) |
+| **Apps** | Put the editor where people work, each through a small adapter of its own. | [Obsidian plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/obsidian/GUIDE.md)<br/>[Browser editor, from Claude Code](https://github.com/rogerbucks/thoughtknot/blob/main/packages/claude-code/GUIDE.md)<br/>[Standalone app (Tauri)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/app/GUIDE.md)<br/>[VS Code plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/vscode/GUIDE.md)<br/>[The web layer](https://github.com/rogerbucks/thoughtknot/blob/main/packages/web/GUIDE.md) |
 | **Display layer** | Draws the card, the details and the forms with the web page alone, the same in every app. | [Display layer](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
-| **Core** | Works out what to draw, the problems and their fixes, and every edit, with no app inside. | [Core](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md)<br/>[Sync between devices](https://github.com/rogerbucks/thoughtknot/blob/main/packages/sync/GUIDE.md)<br/>[Built-in data exports](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
+| **Core** | Works out what to draw, the problems and their fixes, and every edit, with no app inside. | [Core](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md)<br/>[Sync between devices](https://github.com/rogerbucks/thoughtknot/blob/main/packages/sync/GUIDE.md)<br/>[The work and personal boundary](https://github.com/rogerbucks/thoughtknot/blob/main/packages/boundary/GUIDE.md)<br/>[Built-in data exports](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
 | **Graph format library** | Reads a graph written in a note and checks it against the rules, in JavaScript and Python. | [Graph format library (JavaScript)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/graph-spec/GUIDE.md)<br/>[Graph format library (Python)](https://github.com/rogerbucks/thoughtknot/blob/main/python/graph_spec/GUIDE.md) |
 
 ## How the code is structured
@@ -179,6 +181,17 @@ flowchart TB
 | The layout source | The Graphviz layout source the core hands to its worker, the same byte for byte as the Python one. | §9 | 1 | 315 | 40 |
 | The axioms | The few laws every graph obeys, and the check that finds each one a graph breaks. | §64 | 1 | 152 | 40 |
 | Lenses | A lens as graph data: a saved query that answers fresh and is flagged when a schema it uses changes. | §33 | 1 | 104 | 40 |
+
+### The work and personal boundary (`packages/boundary`)
+
+```mermaid
+flowchart TB
+  boundary_rules["The boundary<br/><i>:Area</i> · 6 files"]
+```
+
+| Area | What it does | Spec | Files | Lines | Ceiling |
+| --- | --- | --- | ---: | ---: | ---: |
+| The boundary | What may cross from the personal layer to a corporate one: a setting, a parcel with no key, the platform's permissions first, and filtered views. | §40 | 6 | 483 | 40 |
 
 ### Core (`packages/core`)
 
@@ -320,6 +333,9 @@ flowchart TB
   core_entry -->|2| core_lenses
   core_entry -->|5| core_settings
   core_entry -->|9| core_style
+  core_entry -->|1| core_export_code
+  core_entry -->|11| core_export
+  core_entry -->|1| core_permissions
   core_mesh -->|1| core_editing
   core_mesh -->|8| core_reading
   core_plugins -->|11| core_layout
@@ -339,7 +355,6 @@ flowchart TB
   core_entry -->|4| core_paths
   core_entry -->|3| core_properties
   core_entry -->|5| core_links_images
-  core_entry -->|9| core_export
   core_entry -->|2| core_diagram_types
   core_entry -->|13| core_views
   core_entry -->|2| core_massive
@@ -497,7 +512,7 @@ flowchart TB
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 7 | 862 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 6 | 951 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 511 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 780 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 786 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 5 | 791 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 5 | 1008 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
@@ -540,6 +555,7 @@ Areas that import each other, which a split would have to untangle:
 - Huge graphs ↔ Views and untangling
 - Exports ↔ Paths and motion
 - Huge graphs ↔ The style graph
+- The entry point ↔ Exports
 - Plug-ins ↔ View types
 - The entry point ↔ Reading and drawing a note
 - The entry point ↔ Storage and changes
@@ -548,7 +564,6 @@ Areas that import each other, which a split would have to untangle:
 - The entry point ↔ First run, shortcuts and theme
 - The entry point ↔ Paths and motion
 - The entry point ↔ Links and images
-- The entry point ↔ Exports
 - The entry point ↔ Views and untangling
 - The entry point ↔ Huge graphs
 - The entry point ↔ Drawings on the graph
@@ -581,6 +596,17 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Sync: the five layers | Notes as Automerge text, sealed at rest and on the wire, checked by the engine before they replicate, read by a projection, and one interface for every editor. | §40 | 12 | 1106 | 40 |
+
+### The web layer (`packages/web`)
+
+```mermaid
+flowchart TB
+  web_site["The web layer<br/><i>:Area</i> · 2 files"]
+```
+
+| Area | What it does | Spec | Files | Lines | Ceiling |
+| --- | --- | --- | ---: | ---: | ---: |
+| The web layer | A read-only site of static files, built from a parcel alone, to host where the owner controls. | §40 | 2 | 90 | 40 |
 
 ## The interfaces
 

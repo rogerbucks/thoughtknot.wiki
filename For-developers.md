@@ -20,6 +20,7 @@ flowchart TB
     claude_code["Browser editor, from Claude Code<br/><i>:Part</i>"]
     standalone["Standalone app (Tauri)<br/><i>:Part</i>"]
     vscode["VS Code plugin<br/><i>:Part</i>"]
+    web_part["The web layer<br/><i>:Part</i>"]
   end
   subgraph display["Display layer"]
     display_part["Display layer<br/><i>:Part</i>"]
@@ -27,6 +28,7 @@ flowchart TB
   subgraph core["Core"]
     core_part["Core<br/><i>:Part</i>"]
     sync_part["Sync between devices<br/><i>:Part</i>"]
+    boundary_part["The work and personal boundary<br/><i>:Part</i>"]
     built_in_exports["Built-in data exports<br/><i>:Part</i>"]
   end
   subgraph library["Graph format library"]
