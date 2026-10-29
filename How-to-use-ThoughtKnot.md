@@ -144,6 +144,7 @@ itself, so it is always complete.
 | **Use AI models** | Whether the editor may send anything to an AI model. Even when on, nothing is sent until you send it. It goes only to a model set up below, once you have seen exactly what it will send. | Off: nothing is ever sent, On: send only when I say |
 | **Classifications** | The classifications a note may carry, lowest first, one per line. | — |
 | **Unlabelled notes count as** | The classification a note with no classification counts as when it would be sent to an AI model. The most sensitive until you choose: nothing at it is ever sent, so an unlabelled note goes to no model. | — |
+| **Unlabelled repository files count as** | The classification a file of a note’s repository with no classification counts as, when you review its change with Claude. The lowest until you choose a stricter one. | — |
 | **AI models** | Each AI model the editor may ask, and its purpose. Each has a ceiling: the highest classification of note it may be sent, or a row of the destination matrix. | — |
 | **Destination matrix note** | The note that holds the vault’s destination matrix, by its path. A model can then take a row of it in place of a ceiling. | — |
 | **Matrix classes** | Classes of the matrix that go by another name than a classification, one per line as matrix name: classification. A class matched by neither is flagged and never sent. | — |

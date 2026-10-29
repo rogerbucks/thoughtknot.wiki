@@ -127,7 +127,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 58 | 8834 | 60 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 58 | 8838 | 60 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 17 | 2097 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 15 | 1067 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 10 | 998 | 40 |
@@ -198,7 +198,7 @@ flowchart TB
 ```mermaid
 flowchart TB
   core_entry["The entry point<br/><i>:Area</i> · 5 files"]
-  core_reading["Reading and drawing a note<br/><i>:Area</i> · 20 files"]
+  core_reading["Reading and drawing a note<br/><i>:Area</i> · 21 files"]
   core_problems["Problems and fixes<br/><i>:Area</i> · 7 files"]
   core_layout["Layout<br/><i>:Area</i> · 39 files"]
   core_editing["Editing the text<br/><i>:Area</i> · 15 files"]
@@ -269,7 +269,7 @@ flowchart TB
   core_storage -->|2| core_entry
   core_storage -->|2| core_proposals
   core_storage -->|1| core_style
-  core_storage -->|1| core_words
+  core_storage -->|3| core_words
   core_words -->|27| core_word_catalogues
   core_claude_gate -->|3| core_ai
   core_claude_gate -->|2| core_words
@@ -323,6 +323,7 @@ flowchart TB
   core_massive -->|2| core_plugins
   core_massive -->|5| core_style
   core_massive -->|4| core_words
+  core_storage -->|2| core_ai
   core_problems -->|1| core_entry
   core_hosts -->|1| core_ai
   core_hosts -->|2| core_layout
@@ -345,7 +346,7 @@ flowchart TB
   core_plugins -->|2| core_view_types
   core_mesh -->|3| core_process
   core_mesh -->|4| core_runs
-  core_entry -->|13| core_reading
+  core_entry -->|14| core_reading
   core_entry -->|10| core_editing
   core_entry -->|6| core_storage
   core_entry -->|5| core_plugins
@@ -404,7 +405,6 @@ flowchart TB
   core_reading -->|2| core_links_images
   core_reading -->|1| core_diagram_types
   core_reading -->|2| core_views
-  core_storage -->|1| core_ai
   core_notes -->|1| core_editing
   core_massive -->|1| core_entry
   core_editing -->|1| core_layout
@@ -497,8 +497,8 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 39 | 7044 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 29 | 4847 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2937 | 40 |
-| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 20 | 3019 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2942 | 40 |
+| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3187 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, treemap. | §7 | 19 | 2456 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 17 | 2327 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 16 | 2735 | 40 |
@@ -511,11 +511,11 @@ flowchart TB
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1210 | 40 |
-| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 7 | 1038 | 40 |
+| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 7 | 1056 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 7 | 862 | 40 |
-| Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 6 | 951 | 40 |
+| Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 6 | 975 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 511 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 787 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 781 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 5 | 791 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 5 | 1008 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
@@ -535,7 +535,7 @@ flowchart TB
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written and checked. | §45 | 1 | 209 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 1 | 297 | 40 |
 | Temporal security | What time can undo, and the rules that stop it: erasure through history, clocks, replay and expiry checked at use. | §65 | 1 | 284 | 40 |
-| What Claude may see | What the browser editor may show Claude, and never a credential. | §26 | 1 | 172 | 40 |
+| What Claude may see | What the browser editor may show Claude, and never a credential. | §26 | 1 | 174 | 40 |
 
 Areas that import each other, which a split would have to untangle:
 

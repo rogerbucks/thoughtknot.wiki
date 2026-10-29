@@ -91,4 +91,4 @@ A reader who loses their place loses their thought. Whatever the view or the pro
 A name in the last column is a requirement in [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`566dd5b`](https://github.com/rogerbucks/thoughtknot/commit/566dd5b763045eef21a8f86ce75f146643028392) on 29 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`99266d7`](https://github.com/rogerbucks/thoughtknot/commit/99266d7413fe2406ca397df8944e62153007630c) on 29 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
