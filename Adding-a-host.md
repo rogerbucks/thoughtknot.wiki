@@ -20,7 +20,7 @@ flowchart LR
 2. Call `installHost(yourAdapter)` once, before anything is drawn.
 3. Run the host contract against your adapter in your tests.
 
-The interface is at contract version `5`. The version changes with every change to `DisplayHost`.
+The interface is at contract version `6`. The version changes with every change to `DisplayHost`.
 
 ## What a host gives
 
@@ -43,6 +43,19 @@ Obsidian's adapter is the shortest example:
 [`packages/obsidian/src/display-host.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/obsidian/src/display-host.ts).
 The browser editor's is
 [`packages/claude-code/page/browser-host.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/claude-code/page/browser-host.ts).
+
+## The whole host
+
+`Host` is everything a host gives the core: its display, links, settings, secrets, notes, drafts and layouts. Build it
+from your app's own parts, as Obsidian's
+[`obsidian-host.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/obsidian/src/obsidian-host.ts) and
+the browser editor's
+[`editor-host.ts`](https://github.com/rogerbucks/thoughtknot/blob/main/packages/claude-code/page/editor-host.ts) do.
+Then run `hostServicesContract(make)` against it. A host that follows no links yet passes `{ links: false }`. Settings
+another program owns are marked `readOnly`, and a save is refused, saying why.
+
+Only your storage adapter writes a file. `test/host-adapters.test.js` fails a host package that writes one anywhere
+else, so no host keeps a note writer of its own.
 
 ## Check your host
 
