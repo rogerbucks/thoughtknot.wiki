@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 13 of 35 with requirements
 - **Average slip of a finished wave:** -17.2 days
-- **Rate now:** 39.00 a day, over the last seven days
+- **Rate now:** 39.14 a day, over the last seven days
 
 ## Waves
 
@@ -23,7 +23,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (first plan to 14 Feb 2027) | 27 / 27 | 24 Oct 2026 | 24 Oct 2026 | — | 27 days early; 113 days early from the first plan |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (first plan to 28 Feb 2027) | 23 / 23 | 24 Oct 2026 | 24 Oct 2026 | — | 30 days early; 127 days early from the first plan |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (first plan to 14 Mar 2027) | 49 / 55 | 23 Oct 2026 | — | — | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (first plan to 28 Mar 2027) | 25 / 44 | 23 Oct 2026 | — | — | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (first plan to 28 Mar 2027) | 26 / 44 | 23 Oct 2026 | — | — | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (first plan to 11 Apr 2027) | 1 / 2 | 19 Oct 2026 | — | — | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 | 0 / 18 | — | — | — | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 | 0 / 9 | — | — | — | — |
@@ -57,7 +57,7 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 |---|---|---|---|
 | Wave 5 · Automated quality and releases | 1 | 30 Oct 2026 | 3 S, 2 M |
 | Wave 13 · Slice 9 store, sync and network | 6 | 30 Oct 2026 | 5 M, 3 L |
-| Wave 14 · Slice 9 web, corporate and iOS | 19 | 30 Oct 2026 | 1 S, 2 M, 3 L |
+| Wave 14 · Slice 9 web, corporate and iOS | 18 | 30 Oct 2026 | 1 S, 2 M, 3 L |
 | Wave 15 · Obsidian community release | 1 | 30 Oct 2026 | 1 S |
 | Wave 16 · Held: rules and looks | 18 | 31 Oct 2026 | 2 M |
 | Wave 17 · Held: calculated values and the table view | 9 | 31 Oct 2026 | 1 L |
@@ -110,7 +110,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 26 Oct 2026 | 4 | 745 |
 | 27 Oct 2026 | 4 | 749 |
 | 28 Oct 2026 | 62 | 811 |
-| 29 Oct 2026 | 4 | 815 |
+| 29 Oct 2026 | 5 | 816 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`8a96f09`](https://github.com/rogerbucks/thoughtknot/commit/8a96f092343df31d57a0fa9eeccf87a5ab614e15) on 29 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`757f91e`](https://github.com/rogerbucks/thoughtknot/commit/757f91e49f865ad765f2f9f0d7c57d1d3baf4390) on 29 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
