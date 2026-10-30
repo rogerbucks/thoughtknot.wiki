@@ -59,7 +59,7 @@ gantt
 | Wave 2 · Slice 4 notes in the editor | 18 Sept 2026 to 1 Oct 2026 (estimate) | 4 / 4 | ✅ Done | — |
 | Wave 3 · Slice 4 viewer aids | 2 Oct 2026 to 15 Oct 2026 (estimate) | 6 / 6 | ✅ Done | 2 (0.4.3 to 0.4.5) |
 | Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 20 Oct 2026 (estimate) | 65 / 65 | ✅ Done | 3 (0.5.0 to 0.7.0) |
-| Wave 5 · Automated quality and releases | 21 Oct 2026 to 22 Oct 2026 (estimate) | 27 / 28 | 🔴 Behind | — |
+| Wave 5 · Automated quality and releases | 21 Oct 2026 to 22 Oct 2026 (estimate) | 28 / 29 | 🔴 Behind | — |
 | Wave 6 · Host, storage and plug-in contracts | 23 Oct 2026 to 27 Oct 2026 (estimate) | 31 / 31 | ✅ Done | — |
 | Wave 7 · Language, theming, the standalone app and massive graphs | 28 Oct 2026 to 30 Oct 2026 (estimate) | 41 / 41 | ✅ Done | — |
 | Wave 8 · Clusters, new views and the VS Code plugin | 31 Oct 2026 to 6 Nov 2026 (estimate) | 15 / 15 | ✅ Done | — |
@@ -181,7 +181,7 @@ gantt
 
 - **Changes view and pull request review** (V1): 2 of 2 proved
 - **Project wiki and user guide** (D1): 8 of 9 proved
-- **Automated quality checks** (A1): 10 of 10 proved
+- **Automated quality checks** (A1): 11 of 11 proved
 - **Library release on GitHub** (R1): 3 of 3 proved
 - **Every graph-spec rule checked in CI** (GS1): 4 of 4 proved
 
@@ -296,4 +296,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`9a4d470`](https://github.com/rogerbucks/thoughtknot/commit/9a4d47028cb1b1ce2825e474ae97cee76180817a) on 29 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`be90575`](https://github.com/rogerbucks/thoughtknot/commit/be90575041133e781a5c4ce789da3d6cc78e7814) on 30 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
