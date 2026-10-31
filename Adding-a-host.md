@@ -20,7 +20,7 @@ flowchart LR
 2. Call `installHost(yourAdapter)` once, before anything is drawn.
 3. Run the host contract against your adapter in your tests.
 
-The interface is at contract version `6`. The version changes with every change to `DisplayHost`.
+The interface is at contract version `7`. The version changes with every change to `DisplayHost`.
 
 ## What a host gives
 
@@ -35,6 +35,7 @@ Read from
 | `menu` | Required | Shows a menu of `entries` with its top left at `at`, in the window of `doc`. |
 | `sidePane` | Optional | A side pane of the host's own for a card's details, where it has one (§25, details_in_host_pane). Not set: none. |
 | `detailsLayout` | Optional | Where the details' last place, size and state are kept between sessions, in the host's own data (§25, sheet_layout_kept). `saved` gives what was kept, or nothing; `save` keeps a plain JSON value. Not set: the session only. |
+| `recent` | Optional | The graphs and things last opened, kept in the host's own data (risk NEURO-11). `visit` notes that the graph, or the thing of it, was opened in the note in front. `list` gives the kept visits, newest first, and `open` goes to one. Not set: none are kept. |
 | `noInlineStyle` | Optional | Whether the host's content security policy forbids inline styles (`style-src` without `'unsafe-inline'`), as the browser editor's page does (editor spec §26, cc_csp). The core writes the colours of a drawing as style attributes. Where they are forbidden the layer sets the same declarations through the CSSOM, which the policy allows. No style attribute is ever parsed from markup. Not set: styles stay attributes, as Obsidian has them. |
 | `language` | Optional | The language the host shows itself in, as a language tag: Obsidian's own, the display language of VS Code, the system's for the app and the browser page (editor spec §42, language_follows_host). The words are said in it when a translation for it is added, else in UK English. Numbers, days and lists are shown in its locale, and lists for the reader sorted in its order (locale_formats, locale_sorting). Not set: UK English. |
 | `direction` | Optional | The direction the host reads in, when it sets one of its own (editor spec §42, rtl_mirrors). Not set: the direction of its language, so an Arabic or Hebrew host mirrors the interface with no word from it. |
@@ -68,6 +69,7 @@ import { hostContract } from '@thoughtknot/core/display/host-contract';
 for (const check of hostContract(makeMyHost)) await check.run();
 ```
 
+- ☑ a notice of more than 80 characters is still shown after 10 seconds, and a short one is gone by a minute
 - ☑ an icon is drawn into its element, once, whether the host knows its name or not
 - ☑ the phone test is a true or false, asked each time
 - ☑ a notice shows its message as text, as given, markup and all

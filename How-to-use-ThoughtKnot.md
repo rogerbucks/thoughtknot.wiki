@@ -17,7 +17,7 @@ In any note, start a block with three backticks and the word `gql`, then list yo
 
 ````text
 ```gql
-// graph: my-first-graph
+// graph: my_first_graph
 (question:Question {title: 'Which laptop should I buy?'}),
 (light:Option {name: 'The light one'}),
 (fast:Option {name: 'The fast one'}),
@@ -32,9 +32,13 @@ In any note, start a block with three backticks and the word `gql`, then list yo
 
 You do not need to get it perfect. If something is wrong, ThoughtKnot says what, where, and how to fix it (see step 5).
 
-Rather start from something? Write only the `// graph:` line, and press **Start from an example** on the empty drawing.
-A small example is written for you, and a short tour shows what to do next. Skip it whenever you like. The command
-**Show the tour** opens it again.
+Rather start from something? Run the command **Insert an example graph**. It adds the block above to the end of your
+note, and the drawing appears at once. Or write only the `// graph:` line, and press **Start from an example** on the
+empty drawing. A small example is written for you, and a short tour shows what to do next. Skip it whenever you like.
+The command **Show the tour** opens it again.
+
+While you type in the editor, ThoughtKnot offers the rest of a word, a kind or a closing bracket after your cursor.
+Press Tab to take it, or keep typing to ignore it.
 
 ## 2. Move around the drawing
 
@@ -154,6 +158,7 @@ itself, so it is always complete.
 | Setting | What it does | Choices |
 |---|---|---|
 | **Indent** | How the editor indents the later lines of a thing it writes. | Two spaces, Four spaces, A tab |
+| **Redraw while typing** | When the drawing changes as you type a graph. Either way it keeps its zoom, and the boxes you did not change stay where they were. | After each pause in typing, When I press Done or leave the text |
 
 ### Drawing
 
@@ -173,6 +178,7 @@ itself, so it is always complete.
 | **Mini-map** | A small copy of the whole drawing with the part in view outlined; tap or drag it to move the view. Shown never, only when the drawing is bigger than its view, or always. | Off, When the drawing does not fit, Always |
 | **Keep the details open** | Whether the details panel stays open beside the drawing, or below it where the card is narrow. While nothing is chosen, it shows a summary of the graph. Off unless you turn it on. | On, Off |
 | **Tallest drawing in a note** | How much of the window a drawing in a note may take. A taller one is fitted inside, so the rest of the note stays in reach. | Half the window, Three quarters of the window, No limit |
+| **Easier reading** | Spreads out the text of the bar and the panels: a taller line, wider letters and wider words. It helps readers who find dense text tiring. Off unless you turn it on. | On, Off |
 
 ### Export
 
@@ -182,6 +188,8 @@ itself, so it is always complete.
 | **Companion note** | Whether an export saved into the vault also gets a short note linking the image to its source. | No companion note, Write a companion note |
 | **Export folder** | The vault folder exports are saved in; left empty, an export is saved next to its note. | — |
 | **Ask before exporting above** | Exports of a note above this classification ask you first. Choose one of the classifications set above. | — |
+| **Pictures for readers without ThoughtKnot** | Notes in these folders get a picture after each graph, so GitHub and other Markdown apps show it. Part folders with commas; write / for the whole vault. Left empty, a note gets pictures only once you turn them on for it. | — |
+| **Picture folder** | The vault folder the pictures are kept in. Left empty, they go where Obsidian keeps new attachments. | — |
 
 ### Proposals
 

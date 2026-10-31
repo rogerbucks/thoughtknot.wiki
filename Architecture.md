@@ -77,26 +77,27 @@ table: a split would have to untangle them first.
 
 ```mermaid
 flowchart TB
-  display_shell["The display shell<br/><i>:Area</i> · 15 files"]
-  display_editor["The text editor<br/><i>:Area</i> · 17 files"]
+  display_shell["The display shell<br/><i>:Area</i> · 16 files"]
+  display_editor["The text editor<br/><i>:Area</i> · 18 files"]
   display_graph_view["The graph view<br/><i>:Area</i> · 59 files"]
-  display_massive["Huge-graph views<br/><i>:Area</i> · 10 files"]
+  display_massive["Huge-graph views<br/><i>:Area</i> · 11 files"]
   display_sketch["Drawing on the graph<br/><i>:Area</i> · 2 files"]
-  display_space["The space view<br/><i>:Area</i> · 10 files"]
+  display_space["The space view<br/><i>:Area</i> · 11 files"]
   display_details["Details and quick info<br/><i>:Area</i> · 10 files"]
-  display_untangle["Untangling<br/><i>:Area</i> · 4 files"]
+  display_untangle["Untangling<br/><i>:Area</i> · 6 files"]
+  display_rules["Rules on the card<br/><i>:Area</i> · 2 files"]
   display_properties["Property forms<br/><i>:Area</i> · 4 files"]
   display_links["Links panel<br/><i>:Area</i> · 2 files"]
   display_export["Export form<br/><i>:Area</i> · 2 files"]
   display_images["Images<br/><i>:Area</i> · 2 files"]
   display_proposals["Proposal strip<br/><i>:Area</i> · 2 files"]
-  display_editor -->|10| display_shell
-  display_editor -->|6| display_graph_view
+  display_editor -->|11| display_shell
+  display_editor -->|7| display_graph_view
   display_editor -->|2| display_massive
   display_export -->|2| display_shell
-  display_graph_view -->|35| display_shell
+  display_graph_view -->|36| display_shell
   display_graph_view -->|2| display_images
-  display_details -->|11| display_shell
+  display_details -->|13| display_shell
   display_details -->|1| display_properties
   display_details -->|15| display_graph_view
   display_details -->|2| display_untangle
@@ -104,19 +105,23 @@ flowchart TB
   display_graph_view -->|12| display_details
   display_graph_view -->|3| display_sketch
   display_graph_view -->|3| display_export
+  display_graph_view -->|3| display_rules
   display_graph_view -->|3| display_proposals
   display_graph_view -->|6| display_space
   display_massive -->|4| display_shell
-  display_massive -->|7| display_graph_view
+  display_massive -->|8| display_graph_view
   display_massive -->|1| display_space
   display_massive -->|1| display_details
   display_details -->|1| display_links
+  display_rules -->|1| display_shell
+  display_rules -->|4| display_graph_view
   display_graph_view -->|1| display_untangle
   display_sketch -->|3| display_graph_view
   display_sketch -->|1| display_shell
   display_space -->|16| display_graph_view
   display_space -->|2| display_details
   display_space -->|2| display_shell
+  display_untangle -->|1| display_graph_view
   display_graph_view -->|1| display_properties
   display_links -->|1| display_graph_view
   display_links -->|2| display_shell
@@ -127,15 +132,16 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 59 | 8879 | 60 |
-| The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 17 | 2097 | 40 |
-| The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 15 | 1207 | 40 |
-| Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 10 | 998 | 40 |
-| The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 10 | 2071 | 40 |
-| Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 10 | 1750 | 40 |
-| Untangling | Finding the way round a tangled drawing: the banner, the finder and the legend. | §25 | 4 | 435 | 40 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 59 | 8994 | 60 |
+| The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 18 | 2186 | 40 |
+| The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 16 | 1292 | 40 |
+| Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 11 | 1009 | 40 |
+| The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 11 | 2133 | 40 |
+| Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 10 | 1778 | 40 |
+| Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 6 | 823 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
 | Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 2 | 417 | 40 |
+| Rules on the card | The marks and legend of the style graph's rules, and the form that tries or saves a rule. | §56 | 2 | 161 | 40 |
 | Links panel | The list of links and their marks and types. | §18 | 2 | 199 | 40 |
 | Export form | The export form and its types. | §16 | 2 | 237 | 40 |
 | Images | Image sources and still frames. | §18 | 2 | 74 | 40 |
@@ -146,8 +152,10 @@ Areas that import each other, which a split would have to untangle:
 - Details and quick info ↔ The graph view
 - The graph view ↔ Links panel
 - The graph view ↔ Drawing on the graph
+- The graph view ↔ Rules on the card
 - The graph view ↔ Proposal strip
 - The graph view ↔ The space view
+- The graph view ↔ Untangling
 
 ### Graph format library (JavaScript) (`packages/graph-spec`)
 
@@ -170,17 +178,17 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Reading a graph | Reads a note's graph text into a store and a plain graph, with its values, times and hashes. | §51 | 17 | 1552 | 40 |
-| The rules | The spec's rules run on a graph: types, readings, paths, certainty, provenance, judgements and completeness. | §51 | 15 | 1530 | 40 |
+| The rules | The spec's rules run on a graph: types, readings, paths, certainty, provenance, judgements and completeness. | §51 | 15 | 1548 | 40 |
 | Joins and change sets | Graphs joined by claim with trust and a three-way merge, and change sets checked before they apply. | §51 | 13 | 1998 | 40 |
 | The mesh | Graphs joined into one mesh: certainty, time, text merges, same-as links, types and contexts. | §27 | 6 | 661 | 40 |
 | Clusters | Clusters and their centroids, cycles, groups for a huge graph, and how tightly each cluster holds. | §31 | 5 | 605 | 40 |
-| The library's entry point | The one API every caller requires, the command-line checker and its build. | §51 | 3 | 348 | 40 |
+| The library's entry point | The one API every caller requires, the command-line checker and its build. | §51 | 3 | 352 | 40 |
 | Views as text | Every view of a graph, and relationships, legends and paths written as Mermaid text. | §7 | 2 | 93 | 40 |
 | Altitude | Altitude as a query parameter, audience profiles, and the altitude and topic index. | §32 | 2 | 293 | 40 |
 | The process core | The eight kinds every process view reads, transitions and guards, and a run's log with its current states. | §34 | 2 | 314 | 40 |
 | The layout source | The Graphviz layout source the core hands to its worker, the same byte for byte as the Python one. | §9 | 1 | 345 | 40 |
 | The axioms | The few laws every graph obeys, and the check that finds each one a graph breaks. | §64 | 1 | 153 | 40 |
-| Lenses | A lens as graph data: a saved query that answers fresh and is flagged when a schema it uses changes. | §33 | 1 | 106 | 40 |
+| Lenses | A lens as graph data: a saved query that answers fresh and is flagged when a schema it uses changes. | §33 | 1 | 163 | 40 |
 
 ### The work and personal boundary (`packages/boundary`)
 
@@ -197,29 +205,29 @@ flowchart TB
 
 ```mermaid
 flowchart TB
-  core_entry["The entry point<br/><i>:Area</i> · 5 files"]
+  core_entry["The entry point<br/><i>:Area</i> · 7 files"]
   core_reading["Reading and drawing a note<br/><i>:Area</i> · 21 files"]
   core_problems["Problems and fixes<br/><i>:Area</i> · 7 files"]
-  core_layout["Layout<br/><i>:Area</i> · 39 files"]
+  core_layout["Layout<br/><i>:Area</i> · 40 files"]
   core_editing["Editing the text<br/><i>:Area</i> · 15 files"]
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
-  core_style["The style graph<br/><i>:Area</i> · 16 files"]
+  core_style["The style graph<br/><i>:Area</i> · 21 files"]
   core_board["The whiteboard<br/><i>:Area</i> · 1 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 4 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 5 files"]
-  core_views["Views and untangling<br/><i>:Area</i> · 14 files"]
+  core_views["Views and untangling<br/><i>:Area</i> · 17 files"]
   core_paths["Paths and motion<br/><i>:Area</i> · 5 files"]
   core_properties["Properties and lists<br/><i>:Area</i> · 4 files"]
-  core_export["Exports<br/><i>:Area</i> · 14 files"]
+  core_export["Exports<br/><i>:Area</i> · 17 files"]
   core_proposals["Proposals<br/><i>:Area</i> · 13 files"]
   core_links_images["Links and images<br/><i>:Area</i> · 8 files"]
   core_ai["Sending to an AI<br/><i>:Area</i> · 11 files"]
   core_steps["Steps, sources and import<br/><i>:Area</i> · 7 files"]
-  core_settings["Settings<br/><i>:Area</i> · 7 files"]
+  core_settings["Settings<br/><i>:Area</i> · 9 files"]
   core_mesh["The graph mesh<br/><i>:Area</i> · 7 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 17 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 6 files"]
-  core_massive["Huge graphs<br/><i>:Area</i> · 29 files"]
+  core_massive["Huge graphs<br/><i>:Area</i> · 31 files"]
   core_words["Words and languages<br/><i>:Area</i> · 11 files"]
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 29 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
@@ -236,7 +244,7 @@ flowchart TB
   core_lenses["Lenses<br/><i>:Area</i> · 2 files"]
   core_claude_gate["What Claude may see<br/><i>:Area</i> · 1 files"]
   core_tools["Build and command line<br/><i>:Area</i> · 2 files"]
-  core_hosts["Host helpers<br/><i>:Area</i> · 3 files"]
+  core_hosts["Host helpers<br/><i>:Area</i> · 5 files"]
   core_view_types["View types<br/><i>:Area</i> · 19 files"]
   core_tools -->|2| core_reading
   core_tools -->|1| core_layout
@@ -293,10 +301,10 @@ flowchart TB
   core_steps -->|3| core_export
   core_steps -->|9| core_words
   core_problems -->|3| core_editing
-  core_massive -->|22| core_layout
-  core_views -->|15| core_reading
-  core_views -->|4| core_layout
-  core_views -->|12| core_words
+  core_massive -->|23| core_layout
+  core_views -->|18| core_reading
+  core_views -->|6| core_layout
+  core_views -->|13| core_words
   core_views -->|3| core_properties
   core_layout -->|13| core_plugins
   core_words -->|2| core_reading
@@ -307,19 +315,21 @@ flowchart TB
   core_reading -->|2| core_editing
   core_massive -->|1| core_views
   core_massive -->|13| core_reading
+  core_views -->|3| core_massive
+  core_views -->|11| core_style
   core_export_code -->|1| core_proposals
-  core_export -->|7| core_words
+  core_export -->|9| core_words
   core_export -->|1| core_notes
   core_export -->|3| core_layout
-  core_export -->|5| core_entry
-  core_export -->|8| core_reading
-  core_export -->|5| core_style
+  core_export -->|6| core_entry
+  core_export -->|13| core_reading
+  core_export -->|7| core_style
   core_export -->|3| core_paths
   core_export -->|1| core_first_run
   core_export -->|3| core_links_images
-  core_export -->|3| core_settings
-  core_export -->|3| core_views
-  core_export -->|2| core_sketch
+  core_export -->|4| core_settings
+  core_export -->|5| core_views
+  core_export -->|4| core_sketch
   core_massive -->|2| core_plugins
   core_massive -->|5| core_style
   core_massive -->|4| core_words
@@ -333,11 +343,12 @@ flowchart TB
   core_links_images -->|1| core_steps
   core_links_images -->|1| core_entry
   core_entry -->|2| core_lenses
-  core_entry -->|5| core_settings
-  core_entry -->|9| core_style
+  core_entry -->|6| core_settings
+  core_entry -->|12| core_style
   core_entry -->|1| core_export_code
-  core_entry -->|11| core_export
+  core_entry -->|14| core_export
   core_entry -->|1| core_permissions
+  core_entry -->|14| core_views
   core_mesh -->|1| core_editing
   core_mesh -->|8| core_reading
   core_plugins -->|11| core_layout
@@ -358,7 +369,6 @@ flowchart TB
   core_entry -->|3| core_properties
   core_entry -->|5| core_links_images
   core_entry -->|2| core_diagram_types
-  core_entry -->|13| core_views
   core_entry -->|2| core_massive
   core_entry -->|3| core_sketch
   core_entry -->|5| core_steps
@@ -368,6 +378,7 @@ flowchart TB
   core_entry -->|8| core_ai
   core_entry -->|1| core_claude_gate
   core_entry -->|1| core_view_types
+  core_entry -->|2| core_hosts
   core_entry -->|2| core_mesh
   core_entry -->|4| core_altitude
   core_entry -->|1| core_profiles
@@ -380,11 +391,12 @@ flowchart TB
   core_layout -->|1| core_ai
   core_layout -->|1| core_entry
   core_layout -->|1| core_settings
-  core_layout -->|15| core_diagram_types
+  core_layout -->|16| core_diagram_types
+  core_layout -->|1| core_views
+  core_layout -->|2| core_view_types
   core_layout -->|2| core_words
-  core_layout -->|1| core_view_types
   core_lenses -->|1| core_words
-  core_style -->|5| core_massive
+  core_style -->|6| core_massive
   core_paths -->|9| core_reading
   core_paths -->|2| core_layout
   core_paths -->|3| core_style
@@ -425,13 +437,19 @@ flowchart TB
   core_plugins -->|3| core_export
   core_plugins -->|2| core_steps
   core_process -->|1| core_runs
-  core_proposals -->|30| core_reading
-  core_proposals -->|4| core_properties
-  core_proposals -->|5| core_editing
+  core_proposals -->|31| core_reading
+  core_proposals -->|5| core_properties
+  core_proposals -->|6| core_editing
   core_proposals -->|15| core_words
   core_proposals -->|1| core_problems
   core_proposals -->|1| core_export
-  core_style -->|5| core_views
+  core_export -->|1| core_ai
+  core_export -->|1| core_proposals
+  core_export -->|1| core_problems
+  core_export -->|1| core_massive
+  core_style -->|21| core_reading
+  core_style -->|15| core_words
+  core_style -->|8| core_views
   core_words -->|2| core_settings
   core_settings -->|1| core_layout
   core_settings -->|2| core_ai
@@ -461,9 +479,7 @@ flowchart TB
   core_settings -->|1| core_editing
   core_style -->|10| core_layout
   core_style -->|2| core_paths
-  core_style -->|19| core_reading
   core_style -->|2| core_links_images
-  core_style -->|10| core_words
   core_style -->|5| core_diagram_types
   core_style -->|1| core_problems
   core_style -->|4| core_editing
@@ -477,8 +493,6 @@ flowchart TB
   core_mesh -->|1| core_entry
   core_mesh -->|1| core_words
   core_diagram_types -->|2| core_properties
-  core_views -->|1| core_massive
-  core_views -->|8| core_style
   core_views -->|2| core_entry
   core_views -->|1| core_paths
   core_views -->|1| core_settings
@@ -495,39 +509,39 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 39 | 7044 | 40 |
-| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 29 | 4847 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 2947 | 40 |
+| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 7383 | 40 |
+| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 31 | 5411 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 3096 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3187 | 40 |
+| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 21 | 3396 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, treemap. | §7 | 19 | 2456 | 40 |
+| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 17 | 3323 | 40 |
+| Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 17 | 2328 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 17 | 2327 | 40 |
-| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 16 | 2735 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 15 | 2171 | 40 |
-| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 14 | 2719 | 40 |
-| Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 14 | 1772 | 40 |
-| Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 13 | 1954 | 40 |
+| Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 13 | 2002 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 11 | 1317 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1121 | 40 |
+| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 9 | 1181 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 7 | 848 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1210 | 40 |
-| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 7 | 1056 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 7 | 862 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 6 | 986 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 511 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 5 | 782 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 5 | 791 | 40 |
-| Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 5 | 1008 | 40 |
+| Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 5 | 1005 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
+| Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder, the graphs and things last opened, the notes' earlier versions. | §10 | 5 | 283 | 40 |
 | Notes on things | The `///` comment lines a thing or link owns, and the note they make. | §24 | 4 | 305 | 40 |
-| Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. | §70 | 4 | 862 | 40 |
+| Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. | §70 | 4 | 864 | 40 |
 | Properties and lists | Every property of a thing or link, shown inline or in the inspector, lists among them. | §14 | 4 | 913 | 40 |
 | Altitude | The altitude and topic index of a note, moving between altitudes, drafts at the bands next to a thing, and a transition that changes depth. | §32 | 4 | 231 | 40 |
 | Runs and the debugger | Test runs of a process, stepped and paused, intent checks kept live, saved scenarios and playback. | §35 | 4 | 744 | 40 |
-| First run, shortcuts and theme | The first graph from an example, every keyboard shortcut in one list, and the interface's design tokens. | §44 | 3 | 358 | 40 |
+| First run, shortcuts and theme | The first graph from an example, every keyboard shortcut in one list, and the interface's design tokens. | §44 | 3 | 365 | 40 |
 | Export to code | Exporting a graph to code: its gap summary, a setting's boundary rules, and secrets held by name only. | §38 | 3 | 398 | 40 |
 | Process core and views | One process core under every process view, what each view cannot show, and edits from any view written into the core. | §34 | 3 | 377 | 40 |
-| Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder. | §10 | 3 | 184 | 40 |
 | Permissions | Who may read or write a thing through a surface the engine serves, and how a change is previewed and confirmed. | §39 | 2 | 503 | 40 |
 | AI systems | An outside AI system querying the knowledge under its permissions, and the scoring of the writes it proposes. | §37 | 2 | 433 | 40 |
 | Lenses | The lenses a person can open: the ready-made ones, the saved ones, and how often and how lately each is run. | §33 | 2 | 198 | 40 |
@@ -559,6 +573,7 @@ Areas that import each other, which a split would have to untangle:
 - Exports ↔ Paths and motion
 - Huge graphs ↔ The style graph
 - The entry point ↔ Exports
+- The entry point ↔ Views and untangling
 - Plug-ins ↔ View types
 - The entry point ↔ Reading and drawing a note
 - The entry point ↔ Storage and changes
@@ -567,13 +582,13 @@ Areas that import each other, which a split would have to untangle:
 - The entry point ↔ First run, shortcuts and theme
 - The entry point ↔ Paths and motion
 - The entry point ↔ Links and images
-- The entry point ↔ Views and untangling
 - The entry point ↔ Huge graphs
 - The entry point ↔ Drawings on the graph
 - The entry point ↔ The graph mesh
 - Properties and lists ↔ Reading and drawing a note
 - Properties and lists ↔ The style graph
 - Layout ↔ Settings
+- Layout ↔ Views and untangling
 - Layout ↔ View types
 - Paths and motion ↔ Reading and drawing a note
 - Paths and motion ↔ The style graph
@@ -585,6 +600,7 @@ Areas that import each other, which a split would have to untangle:
 - Links and images ↔ The style graph
 - Plug-ins ↔ The style graph
 - Plug-ins ↔ Steps, sources and import
+- Exports ↔ Proposals
 - The style graph ↔ Views and untangling
 - Settings ↔ Words and languages
 - Huge graphs ↔ The graph mesh
@@ -598,7 +614,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Sync: the five layers | Notes as Automerge text, sealed at rest and on the wire, checked by the engine before they replicate, read by a projection, and one interface for every editor. | §40 | 12 | 1106 | 40 |
+| Sync: the five layers | Notes as Automerge text, sealed at rest and on the wire, checked by the engine before they replicate, read by a projection, and one interface for every editor. | §40 | 12 | 1132 | 40 |
 
 ### The web layer (`packages/web`)
 

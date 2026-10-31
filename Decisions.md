@@ -4,6 +4,7 @@ Every question the project has answered, newest first.
 
 | | Question | Decision | Date |
 |---|---|---|---|
+| Q-17 | How should people explore a graph as a mind map from one thing, and where do its controls go? | One shared exploration for every view, opened a branch at a time, in all six shapes, with faint dashed cross-links. Its dials sit on screen in a sidebar, a strip on phones. Saving waits until it has been used. | 31 Oct 2026 |
 | Q-11 | How is the CRDT interface designed for several editors on desktop and phone, and how does the canonical text map to the Automerge document? | Each note is one Automerge text, with stable anchors on its blocks and statements (option C). Every editor, desktop, phone or AI, opens, edits, follows and anchors a note through one interface, and each device writes only its own change file. | 28 Oct 2026 |
 | Q-12 | The owner's open points on the five-layer stack, theming and the list of views: which parts stay? | All stay (option B): the five layers, the theme graph and all 12 views. The view picker shows six by default, force, timeline, matrix, tree map, radial and ego, and the rest under More views. | 28 Oct 2026 |
 | Q-01 | How does the graph mesh connect to external AI tools: through MCP, an API, or file export? | Through MCP: a local MCP server built from the library release, with an MCP App for drawing graphs and taking decisions in Claude (mcp_app); an API or file export may follow. | 19 Oct 2026 |
@@ -15,6 +16,7 @@ Every question the project has answered, newest first.
 | Q-06 | How do the authored notes and the graph store stay in step: export and import, or live sync? | Live and one way: the engine watches the notes and updates the store, and every edit is written to the text first. | 16 Oct 2026 |
 | Q-07 | Should contested links change query results directly, or only guide the eye? | Guide the eye: results stay the same, contested things are marked, and filtering them out is the user's choice. | 16 Oct 2026 |
 | Q-13 | Some original design decisions were not recovered and others survive only as paraphrase: do the requirements resting on them stand? | Review each of the four requirements before slice 7 starts, and until then they stand as written. | 16 Oct 2026 |
+| Q-16 | Where are the requirements edited: in a vault, or in this repository? | In this repository: requirements/editor-requirements.md is the one source, changed in a pull request like any file, and no vault holds them. Once graph notes can hold it, the graph moves into one. | 16 Oct 2026 |
 
 ---
-_Made from `requirements/editor-requirements.md` at [`be90575`](https://github.com/rogerbucks/thoughtknot/commit/be90575041133e781a5c4ce789da3d6cc78e7814) on 30 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`084b8cd`](https://github.com/rogerbucks/thoughtknot/commit/084b8cd659f5c9555213a0c915b750fcd76dc236) on 31 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

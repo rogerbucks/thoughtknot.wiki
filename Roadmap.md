@@ -67,10 +67,10 @@ gantt
 | Wave 10 · Slice 7 clusters, lenses and process | 14 Nov 2026 to 16 Nov 2026 (estimate) | 25 / 25 | ✅ Done | — |
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
-| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 53 / 55 | ⏳ Later | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 34 / 44 | ⏳ Later | — |
+| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 54 / 55 | ⏳ Later | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 41 / 63 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
-| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 0 / 18 | ⏳ Later | — |
+| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 17 / 18 | ⏳ Later | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 0 / 9 | ⏳ Later | — |
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 1 / 8 | ⏳ Later | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 0 / 5 | ⏳ Later | — |
@@ -196,7 +196,7 @@ gantt
 - **Connectors: one graph from many GQL sources** (CN1): 6 of 6 proved
 - **Updates across connectors through the CRDT** (CN3): 5 of 5 proved
 - **Our own layout engine: never text, groups as boxes, strategies** (LE1): 15 of 15 proved
-- **Drawings on the graph: ink, shapes and notes** (DR1): 9 of 11 proved
+- **Drawings on the graph: ink, shapes and notes** (DR1): 10 of 11 proved
 
 ### Wave 14 · Slice 9 web, corporate and iOS
 
@@ -206,13 +206,14 @@ gantt
 - **Live layout: the loop, the glide and the six layers** (LE2): 6 of 6 proved
 - **Projections: all on** (PJ1): 7 of 11 proved
 - **View presets by need: saved, safe and portable** (VP1): 8 of 11 proved
+- **Exploring from one thing: mind maps in every view** (MM1): 7 of 19 proved
 
 ## Held
 
 ### Wave 16 · Held: rules and looks
 
-- **Rules and looks** (RL1): 0 of 7 proved
-- **A picture for readers without ThoughtKnot** (RP1): 0 of 11 proved
+- **Rules and looks** (RL1): 7 of 7 proved
+- **A picture for readers without ThoughtKnot** (RP1): 10 of 11 proved
 
 ### Wave 17 · Held: calculated values and the table view
 
@@ -296,4 +297,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`be90575`](https://github.com/rogerbucks/thoughtknot/commit/be90575041133e781a5c4ce789da3d6cc78e7814) on 30 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`084b8cd`](https://github.com/rogerbucks/thoughtknot/commit/084b8cd659f5c9555213a0c915b750fcd76dc236) on 31 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

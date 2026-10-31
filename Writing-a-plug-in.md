@@ -190,6 +190,9 @@ The app's own theme always wins: each token reads the app's own colours where it
 | `--gn-font-size-l` | type | the large text of a heading in the interface |
 | `--gn-font-size-text-s` | type | text a step smaller than the note’s own |
 | `--gn-code-size` | type | the size of code |
+| `--gn-line-height` | type | the height of a line of the interface’s text, in times its size |
+| `--gn-letter-spacing` | type | the space added between letters of the interface’s text |
+| `--gn-word-spacing` | type | the space added between words of the interface’s text |
 | `--gn-font-weight-bold` | type | the weight of bold text |
 | `--gn-font-weight-semibold` | type | the weight of a label that stands out |
 | `--gn-icon-xs` | spacing | the size of a small icon |
