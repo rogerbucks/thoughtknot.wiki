@@ -106,7 +106,7 @@ flowchart TB
   display_details -->|1| display_controls
   display_details -->|2| display_untangle
   display_graph_view -->|1| display_links
-  display_graph_view -->|7| display_space
+  display_graph_view -->|8| display_space
   display_graph_view -->|3| display_table
   display_untangle -->|1| display_controls
   display_graph_view -->|12| display_details
@@ -141,10 +141,10 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 60 | 9642 | 60 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 60 | 9665 | 60 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 18 | 2186 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 16 | 1293 | 40 |
-| The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 12 | 2219 | 40 |
+| The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 12 | 2224 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 11 | 1009 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 10 | 1779 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 6 | 968 | 40 |
@@ -346,6 +346,7 @@ flowchart TB
   core_massive -->|5| core_style
   core_massive -->|4| core_words
   core_storage -->|2| core_ai
+  core_layout -->|3| core_view_types
   core_problems -->|1| core_entry
   core_hosts -->|1| core_ai
   core_hosts -->|2| core_layout
@@ -405,7 +406,6 @@ flowchart TB
   core_layout -->|1| core_settings
   core_layout -->|16| core_diagram_types
   core_layout -->|1| core_views
-  core_layout -->|2| core_view_types
   core_layout -->|2| core_words
   core_lenses -->|1| core_words
   core_style -->|6| core_massive
@@ -521,8 +521,8 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 7394 | 40 |
-| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 32 | 5629 | 40 |
+| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 7409 | 40 |
+| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 32 | 5638 | 40 |
 | Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 3257 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 23 | 3763 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3187 | 40 |
@@ -584,6 +584,7 @@ Areas that import each other, which a split would have to untangle:
 - Huge graphs ↔ Views and untangling
 - Exports ↔ Paths and motion
 - Huge graphs ↔ The style graph
+- Layout ↔ View types
 - The entry point ↔ Exports
 - The entry point ↔ Views and untangling
 - Plug-ins ↔ View types
@@ -601,7 +602,6 @@ Areas that import each other, which a split would have to untangle:
 - Properties and lists ↔ The style graph
 - Layout ↔ Settings
 - Layout ↔ Views and untangling
-- Layout ↔ View types
 - Paths and motion ↔ Reading and drawing a note
 - Paths and motion ↔ The style graph
 - Links and images ↔ Reading and drawing a note
