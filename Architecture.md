@@ -132,7 +132,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 59 | 8994 | 60 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 59 | 9033 | 60 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 18 | 2186 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 16 | 1292 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 11 | 1009 | 40 |
@@ -511,7 +511,7 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 7383 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 31 | 5444 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 3096 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 3094 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3187 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 21 | 3396 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, treemap. | §7 | 19 | 2456 | 40 |
@@ -530,7 +530,7 @@ flowchart TB
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 7 | 862 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 6 | 986 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 511 | 40 |
-| Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 5 | 791 | 40 |
+| Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 5 | 770 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 5 | 1005 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
 | Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder, the graphs and things last opened, the notes' earlier versions. | §10 | 5 | 283 | 40 |

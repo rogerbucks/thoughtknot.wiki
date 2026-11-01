@@ -83,7 +83,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 
 | Week ending | Max plan used | Proved that week | Note |
 |---|---|---|---|
-| 18 Oct 2026 | — | 228 | First week on record: usage was not written down. |
+| 18 Oct 2026 | — | 229 | First week on record: usage was not written down. |
 
 ## Proved each day
 
@@ -93,26 +93,26 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 10 Oct 2026 | 25 | 174 |
 | 11 Oct 2026 | 17 | 191 |
 | 12 Oct 2026 | 3 | 194 |
-| 13 Oct 2026 | 85 | 279 |
-| 14 Oct 2026 | 51 | 330 |
-| 15 Oct 2026 | 18 | 348 |
-| 16 Oct 2026 | 28 | 376 |
-| 17 Oct 2026 | 12 | 388 |
-| 18 Oct 2026 | 31 | 419 |
-| 19 Oct 2026 | 30 | 449 |
-| 20 Oct 2026 | 28 | 477 |
-| 21 Oct 2026 | 16 | 493 |
-| 22 Oct 2026 | 48 | 541 |
-| 23 Oct 2026 | 43 | 584 |
-| 24 Oct 2026 | 115 | 699 |
-| 25 Oct 2026 | 41 | 740 |
-| 26 Oct 2026 | 4 | 744 |
-| 27 Oct 2026 | 4 | 748 |
-| 28 Oct 2026 | 62 | 810 |
-| 29 Oct 2026 | 18 | 828 |
-| 30 Oct 2026 | 18 | 846 |
-| 31 Oct 2026 | 12 | 858 |
-| 1 Nov 2026 | 2 | 860 |
+| 13 Oct 2026 | 86 | 280 |
+| 14 Oct 2026 | 51 | 331 |
+| 15 Oct 2026 | 18 | 349 |
+| 16 Oct 2026 | 28 | 377 |
+| 17 Oct 2026 | 12 | 389 |
+| 18 Oct 2026 | 31 | 420 |
+| 19 Oct 2026 | 30 | 450 |
+| 20 Oct 2026 | 28 | 478 |
+| 21 Oct 2026 | 16 | 494 |
+| 22 Oct 2026 | 50 | 544 |
+| 23 Oct 2026 | 43 | 587 |
+| 24 Oct 2026 | 115 | 702 |
+| 25 Oct 2026 | 41 | 743 |
+| 26 Oct 2026 | 4 | 747 |
+| 27 Oct 2026 | 4 | 751 |
+| 28 Oct 2026 | 62 | 813 |
+| 29 Oct 2026 | 18 | 831 |
+| 30 Oct 2026 | 18 | 849 |
+| 31 Oct 2026 | 12 | 861 |
+| 1 Nov 2026 | 2 | 863 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`8dd600f`](https://github.com/rogerbucks/thoughtknot/commit/8dd600f2de81de54274c77abc869e71ce55e98f5) on 1 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`0b16d52`](https://github.com/rogerbucks/thoughtknot/commit/0b16d52305aaf289fbf50f1775ae1badf73d6703) on 1 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
