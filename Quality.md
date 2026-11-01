@@ -4,7 +4,7 @@ The figures every release is held to. A release that does worse on any of them f
 
 | Measure | Figure | What it means |
 |---|---|---|
-| Tests covering the code | 99.2% | How much of the code the tests run |
+| Tests covering the code | 96.8% | How much of the code the tests run |
 | Flaky tests | 0 | Tests that pass and fail without a change |
 | Known vulnerabilities in dependencies | 0 | From `npm audit` |
 | Secrets found in the code | 0 | Passwords, keys or tokens left in the code |
@@ -15,4 +15,4 @@ The figures every release is held to. A release that does worse on any of them f
 Measured on 9 Oct 2026.
 
 ---
-_Made from `quality/baseline.json` at [`be90575`](https://github.com/rogerbucks/thoughtknot/commit/be90575041133e781a5c4ce789da3d6cc78e7814) on 30 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `quality/baseline.json` at [`e8c1bc1`](https://github.com/rogerbucks/thoughtknot/commit/e8c1bc1864891e4d984c084936fa0215e4e8ef82) on 1 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

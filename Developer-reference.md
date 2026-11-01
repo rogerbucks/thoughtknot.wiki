@@ -9,7 +9,7 @@ The numbers and lists a plug-in, a host or a tool that reads graph notes is buil
 | Interface | Version | Changes when |
 |---|---|---|
 | Plug-in interface (`PLUGIN_API`) | `1.2` | A plug-in built for another version is refused. |
-| Host interface (`HOST_CONTRACT_VERSION`) | `6` | Every change to `DisplayHost`. |
+| Host interface (`HOST_CONTRACT_VERSION`) | `7` | Every change to `DisplayHost`. |
 
 ## Problem codes
 
@@ -79,4 +79,4 @@ A graph can name one in its first line, such as `// graph: reader · schema deci
 | `decision@1` | The standard schema for a decision: a question, the options that answer it, and the reasons for and against each. |
 
 ---
-_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`be90575`](https://github.com/rogerbucks/thoughtknot/commit/be90575041133e781a5c4ce789da3d6cc78e7814) on 30 Oct 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`e8c1bc1`](https://github.com/rogerbucks/thoughtknot/commit/e8c1bc1864891e4d984c084936fa0215e4e8ef82) on 1 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
