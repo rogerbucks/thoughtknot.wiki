@@ -149,7 +149,7 @@ flowchart TB
 | The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 5 | 672 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
 | On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 3 | 214 | 40 |
-| Rules on the card | The marks and legend of the style graph's rules, and the form that tries or saves a rule. | §56 | 3 | 569 | 40 |
+| Rules on the card | The marks and legend of the style graph's rules, and the form that tries or saves a rule. | §56 | 3 | 651 | 40 |
 | Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 2 | 417 | 40 |
 | Links panel | The list of links and their marks and types. | §18 | 2 | 199 | 40 |
 | Export form | The export form and its types. | §16 | 2 | 237 | 40 |
@@ -221,7 +221,7 @@ flowchart TB
   core_layout["Layout<br/><i>:Area</i> · 40 files"]
   core_editing["Editing the text<br/><i>:Area</i> · 15 files"]
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
-  core_style["The style graph<br/><i>:Area</i> · 22 files"]
+  core_style["The style graph<br/><i>:Area</i> · 23 files"]
   core_board["The whiteboard<br/><i>:Area</i> · 1 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 4 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 5 files"]
@@ -354,7 +354,7 @@ flowchart TB
   core_links_images -->|1| core_entry
   core_entry -->|2| core_lenses
   core_entry -->|6| core_settings
-  core_entry -->|13| core_style
+  core_entry -->|14| core_style
   core_entry -->|1| core_export_code
   core_entry -->|14| core_export
   core_entry -->|1| core_permissions
@@ -457,8 +457,9 @@ flowchart TB
   core_export -->|1| core_proposals
   core_export -->|1| core_problems
   core_export -->|1| core_massive
-  core_style -->|16| core_words
-  core_style -->|21| core_reading
+  core_style -->|17| core_words
+  core_style -->|23| core_reading
+  core_style -->|6| core_editing
   core_style -->|8| core_views
   core_words -->|2| core_settings
   core_settings -->|1| core_layout
@@ -492,7 +493,6 @@ flowchart TB
   core_style -->|2| core_links_images
   core_style -->|5| core_diagram_types
   core_style -->|1| core_problems
-  core_style -->|4| core_editing
   core_style -->|1| core_plugins
   core_style -->|1| core_properties
   core_temporal -->|1| core_reading
@@ -521,8 +521,8 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 7383 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 31 | 5533 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 3187 | 40 |
-| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 22 | 3646 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 3203 | 40 |
+| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 23 | 3763 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3187 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, treemap. | §7 | 19 | 2456 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 17 | 3365 | 40 |
@@ -534,7 +534,7 @@ flowchart TB
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1121 | 40 |
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 9 | 1181 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 7 | 860 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 7 | 862 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1210 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 7 | 862 | 40 |
