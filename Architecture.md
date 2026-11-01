@@ -85,7 +85,7 @@ flowchart TB
   display_space["The space view<br/><i>:Area</i> · 12 files"]
   display_details["Details and quick info<br/><i>:Area</i> · 10 files"]
   display_untangle["Untangling<br/><i>:Area</i> · 6 files"]
-  display_controls["On-screen controls<br/><i>:Area</i> · 5 files"]
+  display_controls["On-screen controls<br/><i>:Area</i> · 6 files"]
   display_rules["Rules on the card<br/><i>:Area</i> · 3 files"]
   display_table["The table<br/><i>:Area</i> · 6 files"]
   display_properties["Property forms<br/><i>:Area</i> · 4 files"]
@@ -121,6 +121,7 @@ flowchart TB
   display_details -->|1| display_links
   display_rules -->|2| display_shell
   display_rules -->|4| display_graph_view
+  display_graph_view -->|4| display_controls
   display_graph_view -->|1| display_untangle
   display_sketch -->|3| display_graph_view
   display_sketch -->|1| display_shell
@@ -130,7 +131,6 @@ flowchart TB
   display_space -->|1| display_shell
   display_table -->|2| display_graph_view
   display_untangle -->|1| display_graph_view
-  display_graph_view -->|3| display_controls
   display_graph_view -->|1| display_properties
   display_links -->|1| display_graph_view
   display_links -->|2| display_shell
@@ -148,8 +148,8 @@ flowchart TB
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 11 | 1009 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 10 | 1779 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 6 | 968 | 40 |
+| On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 6 | 356 | 40 |
 | The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 6 | 772 | 40 |
-| On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 5 | 296 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
 | Rules on the card | The marks and legend of the style graph's rules, and the form that tries or saves a rule. | §56 | 3 | 651 | 40 |
 | Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 2 | 417 | 40 |
