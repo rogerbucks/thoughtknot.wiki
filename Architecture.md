@@ -87,7 +87,7 @@ flowchart TB
   display_untangle["Untangling<br/><i>:Area</i> · 6 files"]
   display_controls["On-screen controls<br/><i>:Area</i> · 2 files"]
   display_rules["Rules on the card<br/><i>:Area</i> · 3 files"]
-  display_table["The table<br/><i>:Area</i> · 3 files"]
+  display_table["The table<br/><i>:Area</i> · 5 files"]
   display_properties["Property forms<br/><i>:Area</i> · 4 files"]
   display_links["Links panel<br/><i>:Area</i> · 2 files"]
   display_export["Export form<br/><i>:Area</i> · 2 files"]
@@ -145,9 +145,9 @@ flowchart TB
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 11 | 2160 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 10 | 1779 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 6 | 882 | 40 |
+| The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 5 | 672 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
 | Rules on the card | The marks and legend of the style graph's rules, and the form that tries or saves a rule. | §56 | 3 | 569 | 40 |
-| The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 3 | 564 | 40 |
 | Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 2 | 417 | 40 |
 | On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 2 | 118 | 40 |
 | Links panel | The list of links and their marks and types. | §18 | 2 | 199 | 40 |
