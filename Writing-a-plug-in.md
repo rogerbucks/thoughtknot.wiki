@@ -168,6 +168,12 @@ The app's own theme always wins: each token reads the app's own colours where it
 | `--gn-hue-red` | colour | the red of a mark that says a thing went wrong |
 | `--gn-hue-orange` | colour | the orange of a mark that says a thing needs a look |
 | `--gn-hue-green` | colour | the green of a mark that says a thing is well |
+| `--gn-branch-0` | colour | the first main branch of a mind map, and all reached through it |
+| `--gn-branch-1` | colour | the second main branch of a mind map, and all reached through it |
+| `--gn-branch-2` | colour | the third main branch of a mind map, and all reached through it |
+| `--gn-branch-3` | colour | the fourth main branch of a mind map, and all reached through it |
+| `--gn-branch-4` | colour | the fifth main branch of a mind map, and all reached through it |
+| `--gn-branch-5` | colour | the sixth main branch of a mind map, and all reached through it |
 | `--gn-code-background` | colour | the background of a block of code |
 | `--gn-code-normal` | colour | the text of code |
 | `--gn-code-keyword` | colour | a keyword in highlighted code |
