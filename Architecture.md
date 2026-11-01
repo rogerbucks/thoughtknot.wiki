@@ -79,14 +79,13 @@ table: a split would have to untangle them first.
 flowchart TB
   display_shell["The display shell<br/><i>:Area</i> · 16 files"]
   display_editor["The text editor<br/><i>:Area</i> · 18 files"]
-  display_graph_view["The graph view<br/><i>:Area</i> · 58 files"]
+  display_graph_view["The graph view<br/><i>:Area</i> · 59 files"]
   display_massive["Huge-graph views<br/><i>:Area</i> · 11 files"]
   display_sketch["Drawing on the graph<br/><i>:Area</i> · 2 files"]
   display_space["The space view<br/><i>:Area</i> · 11 files"]
   display_details["Details and quick info<br/><i>:Area</i> · 10 files"]
   display_untangle["Untangling<br/><i>:Area</i> · 6 files"]
   display_controls["On-screen controls<br/><i>:Area</i> · 3 files"]
-  display_edit["Editing in place<br/><i>:Area</i> · 1 files"]
   display_rules["Rules on the card<br/><i>:Area</i> · 3 files"]
   display_table["The table<br/><i>:Area</i> · 5 files"]
   display_properties["Property forms<br/><i>:Area</i> · 4 files"]
@@ -98,7 +97,7 @@ flowchart TB
   display_editor -->|7| display_graph_view
   display_editor -->|2| display_massive
   display_export -->|2| display_shell
-  display_graph_view -->|36| display_shell
+  display_graph_view -->|37| display_shell
   display_graph_view -->|2| display_images
   display_details -->|13| display_shell
   display_details -->|1| display_properties
@@ -106,11 +105,8 @@ flowchart TB
   display_details -->|1| display_controls
   display_details -->|2| display_untangle
   display_graph_view -->|1| display_links
-  display_edit -->|1| display_shell
-  display_edit -->|3| display_graph_view
   display_untangle -->|1| display_controls
   display_graph_view -->|12| display_details
-  display_graph_view -->|1| display_edit
   display_graph_view -->|3| display_sketch
   display_graph_view -->|3| display_export
   display_graph_view -->|3| display_rules
@@ -143,7 +139,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 58 | 9022 | 60 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 59 | 9176 | 60 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 18 | 2186 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 16 | 1292 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 11 | 1009 | 40 |
@@ -159,13 +155,11 @@ flowchart TB
 | Export form | The export form and its types. | §16 | 2 | 237 | 40 |
 | Images | Image sources and still frames. | §18 | 2 | 74 | 40 |
 | Proposal strip | Proposals marked on the drawing and the strip that reviews them. | §17 | 2 | 236 | 40 |
-| Editing in place | The editor beside a selected thing, and the keys that rename, add and link things where they are drawn. | §72 | 1 | 154 | 40 |
 
 Areas that import each other, which a split would have to untangle:
 
 - Details and quick info ↔ The graph view
 - The graph view ↔ Links panel
-- Editing in place ↔ The graph view
 - The graph view ↔ Drawing on the graph
 - The graph view ↔ Rules on the card
 - The graph view ↔ Proposal strip
