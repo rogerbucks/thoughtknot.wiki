@@ -68,7 +68,7 @@ gantt
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 54 / 55 | ⏳ Later | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 47 / 74 | ⏳ Later | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 48 / 74 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 20 / 21 | ⏳ Later | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 0 / 9 | ⏳ Later | — |
@@ -207,7 +207,7 @@ gantt
 - **Projections: all on** (PJ1): 7 of 11 proved
 - **View presets by need: saved, safe and portable** (VP1): 8 of 11 proved
 - **Exploring from one thing: mind maps in every view** (MM1): 7 of 19 proved
-- **Editing in every view** (ED1): 6 of 11 proved
+- **Editing in every view** (ED1): 7 of 11 proved
 
 ## Held
 
@@ -298,4 +298,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`3d66414`](https://github.com/rogerbucks/thoughtknot/commit/3d66414e9ffbcf13e8d97099b6bd291f2c22f490) on 1 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`6770935`](https://github.com/rogerbucks/thoughtknot/commit/6770935a255179bb7b3a14c9169a724c250c2102) on 1 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
