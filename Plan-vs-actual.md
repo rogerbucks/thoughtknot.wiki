@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 14 of 35 with requirements
 - **Average slip of a finished wave:** -17.9 days
-- **Rate now:** 16.86 a day, over the last seven days
+- **Rate now:** 17.14 a day, over the last seven days
 
 ## Waves
 
@@ -59,12 +59,12 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 13 · Slice 9 store, sync and network | 1 | 2 Nov 2026 | 5 M, 3 L |
 | Wave 14 · Slice 9 web, corporate and iOS | 22 | 3 Nov 2026 | 1 S, 3 M, 3 L |
 | Wave 16 · Held: rules and looks | 1 | 3 Nov 2026 | 2 M |
-| Wave 17 · Held: calculated values and the table view | 9 | 4 Nov 2026 | 1 L |
+| Wave 17 · Held: calculated values and the table view | 9 | 3 Nov 2026 | 1 L |
 | Wave 18 · Held: intents and the pole view | 7 | 4 Nov 2026 | 1 L |
 | Wave 19 · Held: AI suggestions for categories and intents | 5 | 4 Nov 2026 | 1 M |
 | Wave 20 · Held: discovery in large graphs | 10 | 5 Nov 2026 | 1 L |
 | Wave 21 · Held: whiteboard board and graph | 18 | 6 Nov 2026 | 2 M |
-| Wave 22 · Held: whiteboard brainstorming and working together | 11 | 7 Nov 2026 | 2 M |
+| Wave 22 · Held: whiteboard brainstorming and working together | 11 | 6 Nov 2026 | 2 M |
 | Wave 23 · Held: Copilot Cowork skill | 7 | 7 Nov 2026 | 1 M |
 | Wave 24 · Held: text to graph with AI | 7 | 7 Nov 2026 | 1 M |
 | Wave 26 · Held: developer site | 1 | 7 Nov 2026 | 1 S |
@@ -112,6 +112,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 29 Oct 2026 | 18 | 828 |
 | 30 Oct 2026 | 18 | 846 |
 | 31 Oct 2026 | 12 | 858 |
+| 1 Nov 2026 | 2 | 860 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`e8c1bc1`](https://github.com/rogerbucks/thoughtknot/commit/e8c1bc1864891e4d984c084936fa0215e4e8ef82) on 1 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`8dd600f`](https://github.com/rogerbucks/thoughtknot/commit/8dd600f2de81de54274c77abc869e71ce55e98f5) on 1 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
