@@ -97,7 +97,7 @@ flowchart TB
   display_editor -->|7| display_graph_view
   display_editor -->|2| display_massive
   display_export -->|2| display_shell
-  display_graph_view -->|37| display_shell
+  display_graph_view -->|38| display_shell
   display_graph_view -->|2| display_images
   display_details -->|13| display_shell
   display_details -->|1| display_properties
@@ -139,7 +139,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 59 | 9176 | 60 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 59 | 9255 | 60 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 18 | 2186 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 16 | 1292 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 11 | 1009 | 40 |
@@ -259,8 +259,8 @@ flowchart TB
   core_tools -->|2| core_reading
   core_tools -->|1| core_layout
   core_drawing_trust -->|1| core_first_run
-  core_editing -->|23| core_reading
-  core_editing -->|3| core_properties
+  core_editing -->|25| core_reading
+  core_editing -->|4| core_properties
   core_editing -->|3| core_problems
   core_editing -->|8| core_words
   core_ai -->|4| core_reading
@@ -521,14 +521,14 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 7383 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 31 | 5533 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 3212 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 3228 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 23 | 3763 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3187 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, treemap. | §7 | 19 | 2456 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 17 | 3365 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 17 | 2328 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 17 | 2327 | 40 |
-| Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2208 | 40 |
+| Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2295 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 13 | 2002 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 11 | 1317 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1121 | 40 |
@@ -549,7 +549,7 @@ flowchart TB
 | Properties and lists | Every property of a thing or link, shown inline or in the inspector, lists among them. | §14 | 4 | 913 | 40 |
 | Altitude | The altitude and topic index of a note, moving between altitudes, drafts at the bands next to a thing, and a transition that changes depth. | §32 | 4 | 231 | 40 |
 | Runs and the debugger | Test runs of a process, stepped and paused, intent checks kept live, saved scenarios and playback. | §35 | 4 | 744 | 40 |
-| First run, shortcuts and theme | The first graph from an example, every keyboard shortcut in one list, and the interface's design tokens. | §44 | 3 | 377 | 40 |
+| First run, shortcuts and theme | The first graph from an example, every keyboard shortcut in one list, and the interface's design tokens. | §44 | 3 | 381 | 40 |
 | Export to code | Exporting a graph to code: its gap summary, a setting's boundary rules, and secrets held by name only. | §38 | 3 | 398 | 40 |
 | Process core and views | One process core under every process view, what each view cannot show, and edits from any view written into the core. | §34 | 3 | 377 | 40 |
 | Permissions | Who may read or write a thing through a surface the engine serves, and how a change is previewed and confirmed. | §39 | 2 | 503 | 40 |
