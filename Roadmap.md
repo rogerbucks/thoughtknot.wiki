@@ -68,7 +68,7 @@ gantt
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 54 / 55 | ⏳ Later | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 52 / 74 | ⏳ Later | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 52 / 75 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 20 / 21 | ⏳ Later | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 0 / 9 | ⏳ Later | — |
@@ -203,7 +203,7 @@ gantt
 - **Web layer and corporate boundary** (W33): 8 of 8 proved
 - **iOS app** (W32): 0 of 3 proved
 - **Security response protocol** (SR1): 5 of 5 proved
-- **Live layout: the loop, the glide and the six layers** (LE2): 6 of 6 proved
+- **Live layout: the loop, the glide and the six layers** (LE2): 6 of 7 proved
 - **Projections: all on** (PJ1): 7 of 11 proved
 - **View presets by need: saved, safe and portable** (VP1): 8 of 11 proved
 - **Exploring from one thing: mind maps in every view** (MM1): 7 of 19 proved
@@ -298,4 +298,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`6d7362e`](https://github.com/rogerbucks/thoughtknot/commit/6d7362ef688c58cb882832fecdaa2323e3a2d8fb) on 1 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`e41e2cc`](https://github.com/rogerbucks/thoughtknot/commit/e41e2cc186dd814b11ca9f06ff7e2930ad976dbe) on 1 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
