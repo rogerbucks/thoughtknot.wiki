@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 14 of 35 with requirements
 - **Average slip of a finished wave:** -17.9 days
-- **Rate now:** 20.14 a day, over the last seven days
+- **Rate now:** 20.43 a day, over the last seven days
 
 ## Waves
 
@@ -66,7 +66,7 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 21 · Held: whiteboard board and graph | 18 | 5 Nov 2026 | 2 M |
 | Wave 22 · Held: whiteboard brainstorming and working together | 11 | 6 Nov 2026 | 2 M |
 | Wave 23 · Held: Copilot Cowork skill | 7 | 6 Nov 2026 | 1 M |
-| Wave 24 · Held: text to graph with AI | 7 | 7 Nov 2026 | 1 M |
+| Wave 24 · Held: text to graph with AI | 7 | 6 Nov 2026 | 1 M |
 | Wave 26 · Held: developer site | 1 | 7 Nov 2026 | 1 S |
 | Wave 27 · Held: graphs in a GitHub repository | 4 | 7 Nov 2026 | 1 S |
 | Wave 28 · Held: Claude presents and decides in Claude Code | 6 | 7 Nov 2026 | 1 M |
@@ -112,7 +112,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 29 Oct 2026 | 18 | 831 |
 | 30 Oct 2026 | 18 | 849 |
 | 31 Oct 2026 | 12 | 861 |
-| 1 Nov 2026 | 23 | 884 |
+| 1 Nov 2026 | 25 | 886 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`ec9f1eb`](https://github.com/rogerbucks/thoughtknot/commit/ec9f1ebf48102bf267fe73d0210951e8d04c0371) on 1 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`5d814a1`](https://github.com/rogerbucks/thoughtknot/commit/5d814a1a9becf36cd8477c0ad10ef935a0d2cfb9) on 1 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
