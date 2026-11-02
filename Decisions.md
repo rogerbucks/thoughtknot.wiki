@@ -4,6 +4,7 @@ Every question the project has answered, newest first.
 
 | | Question | Decision | Date |
 |---|---|---|---|
+| Q-20 | How should names and links read in a 2D drawing at any zoom? | Names stay readable at any zoom, as in 3D: never under 9 pixels, fewer shown where they would overlap, more as you zoom in. Each link stops at its things' outlines, aimed at their middles, never running over a thing. | 2 Nov 2026 |
 | Q-18 | How should a person make a conditional formatting rule without typing a test? | In three plain steps: find (lists the graph fills), show them with (colour, badge and line samples, with a preview) and call it. It counts what it finds as it is built, offers quick starts from the data, and opens saved rules to change them. | 1 Nov 2026 |
 | Q-19 | How should people edit and add things inside every view, not only in the text? | One shared way for every view: a small editor beside the selected thing, F2 to rename in place, Insert and Shift+Enter to add (Tab stays for moving the focus), Delete, a handle to drag links, cells and cards edited in place, a quick line, and Expand with AI as a proposal. Double click starts no edit, so the click rule holds. | 1 Nov 2026 |
 | Q-17 | How should people explore a graph as a mind map from one thing, and where do its controls go? | One shared exploration for every view, opened a branch at a time, in all six shapes, with faint dashed cross-links. Its dials sit on screen in a sidebar, a strip on phones. Saving waits until it has been used. | 31 Oct 2026 |
@@ -21,4 +22,4 @@ Every question the project has answered, newest first.
 | Q-16 | Where are the requirements edited: in a vault, or in this repository? | In this repository: requirements/editor-requirements.md is the one source, changed in a pull request like any file, and no vault holds them. Once graph notes can hold it, the graph moves into one. | 16 Oct 2026 |
 
 ---
-_Made from `requirements/editor-requirements.md` at [`3aac9b1`](https://github.com/rogerbucks/thoughtknot/commit/3aac9b1a8f1860939927f7f0203e190a3cc59322) on 2 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`872534d`](https://github.com/rogerbucks/thoughtknot/commit/872534d651efa90b7265150a8decac90caa0ac2d) on 2 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

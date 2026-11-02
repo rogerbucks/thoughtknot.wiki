@@ -257,7 +257,7 @@ flowchart TB
   core_claude_gate["What Claude may see<br/><i>:Area</i> · 1 files"]
   core_tools["Build and command line<br/><i>:Area</i> · 2 files"]
   core_hosts["Host helpers<br/><i>:Area</i> · 5 files"]
-  core_view_types["View types<br/><i>:Area</i> · 22 files"]
+  core_view_types["View types<br/><i>:Area</i> · 23 files"]
   core_tools -->|2| core_reading
   core_tools -->|1| core_layout
   core_drawing_trust -->|1| core_first_run
@@ -508,8 +508,8 @@ flowchart TB
   core_views -->|2| core_entry
   core_views -->|1| core_paths
   core_views -->|1| core_settings
-  core_view_types -->|19| core_layout
-  core_view_types -->|16| core_plugins
+  core_view_types -->|20| core_layout
+  core_view_types -->|17| core_plugins
   core_view_types -->|2| core_massive
   core_view_types -->|14| core_diagram_types
   core_view_types -->|5| core_words
@@ -525,7 +525,7 @@ flowchart TB
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 32 | 5653 | 40 |
 | Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 29 | 3259 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 23 | 3763 | 40 |
-| View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, treemap. | §7 | 22 | 2747 | 40 |
+| View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, treemap. | §7 | 23 | 2815 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3225 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 17 | 3366 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 17 | 2328 | 40 |
