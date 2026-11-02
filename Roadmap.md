@@ -298,4 +298,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`e18bc8a`](https://github.com/rogerbucks/thoughtknot/commit/e18bc8a4e452302321dfcbb0f6c81185a285e018) on 2 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`3aac9b1`](https://github.com/rogerbucks/thoughtknot/commit/3aac9b1a8f1860939927f7f0203e190a3cc59322) on 2 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
