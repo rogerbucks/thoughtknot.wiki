@@ -68,7 +68,7 @@ gantt
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 54 / 55 | ⏳ Later | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 52 / 75 | ⏳ Later | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 52 / 76 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 20 / 21 | ⏳ Later | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 0 / 9 | ⏳ Later | — |
@@ -204,7 +204,7 @@ gantt
 - **iOS app** (W32): 0 of 3 proved
 - **Security response protocol** (SR1): 5 of 5 proved
 - **Live layout: the loop, the glide and the six layers** (LE2): 6 of 7 proved
-- **Projections: all on** (PJ1): 7 of 11 proved
+- **Projections: all on** (PJ1): 7 of 12 proved
 - **View presets by need: saved, safe and portable** (VP1): 8 of 11 proved
 - **Exploring from one thing: mind maps in every view** (MM1): 7 of 19 proved
 - **Editing in every view** (ED1): 11 of 11 proved
@@ -298,4 +298,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`4eef0b0`](https://github.com/rogerbucks/thoughtknot/commit/4eef0b0f8d6851eab5b59f8f40c687d44a172058) on 2 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`de35193`](https://github.com/rogerbucks/thoughtknot/commit/de351930365ce676ebac37b7fa64f9097884c94d) on 2 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
