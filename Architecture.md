@@ -141,10 +141,10 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 60 | 9665 | 60 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 60 | 9662 | 60 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 18 | 2186 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 16 | 1293 | 40 |
-| The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 12 | 2236 | 40 |
+| The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 12 | 2233 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 11 | 1009 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 10 | 1779 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 6 | 968 | 40 |
@@ -533,7 +533,7 @@ flowchart TB
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2436 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 13 | 2002 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 11 | 1331 | 40 |
-| Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1121 | 40 |
+| Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1118 | 40 |
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 9 | 1181 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 7 | 862 | 40 |
@@ -541,7 +541,7 @@ flowchart TB
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1210 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 7 | 862 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 6 | 989 | 40 |
-| Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 511 | 40 |
+| Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 508 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 5 | 770 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 5 | 1005 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
@@ -560,7 +560,7 @@ flowchart TB
 | Build and command line | The build of the layout worker, and the layout source written from the command line. | §9 | 2 | 61 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written and checked. | §45 | 1 | 209 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 1 | 297 | 40 |
-| Temporal security | What time can undo, and the rules that stop it: erasure through history, clocks, replay and expiry checked at use. | §65 | 1 | 284 | 40 |
+| Temporal security | What time can undo, and the rules that stop it: erasure through history, clocks, replay and expiry checked at use. | §65 | 1 | 280 | 40 |
 | What Claude may see | What the browser editor may show Claude, and never a credential. | §26 | 1 | 174 | 40 |
 
 Areas that import each other, which a split would have to untangle:
