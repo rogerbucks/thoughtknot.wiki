@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 16 of 35 with requirements
 - **Average slip of a finished wave:** -20.3 days
-- **Rate now:** 25.00 a day, over the last seven days
+- **Rate now:** 25.43 a day, over the last seven days
 
 ## Waves
 
@@ -26,7 +26,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 | Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (first plan to 28 Mar 2027) | 52 / 76 | 23 Oct 2026 | — | — | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (first plan to 11 Apr 2027) | 2 / 2 | 19 Oct 2026 | 29 Oct 2026 | — | 34 days early; 164 days early from the first plan |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 | 20 / 21 | 30 Oct 2026 | — | — | — |
-| Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 | 5 / 9 | 3 Nov 2026 | — | — | — |
+| Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 | 7 / 9 | 3 Nov 2026 | — | — | — |
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 | 8 / 8 | 24 Oct 2026 | 3 Nov 2026 | — | 36 days early |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 | 5 / 5 | 3 Nov 2026 | 3 Nov 2026 | — | 37 days early |
 | Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 | 0 / 10 | — | — | — | — |
@@ -59,11 +59,11 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 13 · Slice 9 store, sync and network | 1 | 4 Nov 2026 | 5 M, 3 L |
 | Wave 14 · Slice 9 web, corporate and iOS | 24 | 5 Nov 2026 | 1 S, 3 M, 4 L |
 | Wave 16 · Held: rules and looks | 1 | 5 Nov 2026 | 2 M |
-| Wave 17 · Held: calculated values and the table view | 4 | 5 Nov 2026 | 1 L |
+| Wave 17 · Held: calculated values and the table view | 2 | 5 Nov 2026 | 1 L |
 | Wave 20 · Held: discovery in large graphs | 10 | 5 Nov 2026 | 1 L |
 | Wave 21 · Held: whiteboard board and graph | 18 | 6 Nov 2026 | 2 M |
 | Wave 22 · Held: whiteboard brainstorming and working together | 11 | 6 Nov 2026 | 2 M |
-| Wave 23 · Held: Copilot Cowork skill | 7 | 7 Nov 2026 | 1 M |
+| Wave 23 · Held: Copilot Cowork skill | 7 | 6 Nov 2026 | 1 M |
 | Wave 24 · Held: text to graph with AI | 7 | 7 Nov 2026 | 1 M |
 | Wave 26 · Held: developer site | 1 | 7 Nov 2026 | 1 S |
 | Wave 27 · Held: graphs in a GitHub repository | 4 | 7 Nov 2026 | 1 S |
@@ -112,7 +112,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 31 Oct 2026 | 12 | 861 |
 | 1 Nov 2026 | 38 | 899 |
 | 2 Nov 2026 | 10 | 909 |
-| 3 Nov 2026 | 17 | 926 |
+| 3 Nov 2026 | 20 | 929 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`4f4be29`](https://github.com/rogerbucks/thoughtknot/commit/4f4be29fc1e023165805d57746019405728d0b61) on 3 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`41a2408`](https://github.com/rogerbucks/thoughtknot/commit/41a24083860398fae380ff8589a0fc99ea1fe303) on 3 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

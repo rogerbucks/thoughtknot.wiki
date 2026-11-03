@@ -225,7 +225,7 @@ flowchart TB
   core_layout["Layout<br/><i>:Area</i> · 40 files"]
   core_editing["Editing the text<br/><i>:Area</i> · 16 files"]
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
-  core_style["The style graph<br/><i>:Area</i> · 26 files"]
+  core_style["The style graph<br/><i>:Area</i> · 27 files"]
   core_board["The whiteboard<br/><i>:Area</i> · 1 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 4 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 5 files"]
@@ -474,6 +474,7 @@ flowchart TB
   core_settings -->|1| core_layout
   core_settings -->|2| core_ai
   core_settings -->|4| core_words
+  core_style -->|6| core_diagram_types
   core_sketch -->|6| core_reading
   core_sketch -->|4| core_layout
   core_sketch -->|4| core_plugins
@@ -499,7 +500,6 @@ flowchart TB
   core_settings -->|1| core_editing
   core_style -->|2| core_paths
   core_style -->|2| core_links_images
-  core_style -->|5| core_diagram_types
   core_style -->|1| core_problems
   core_style -->|1| core_properties
   core_temporal -->|1| core_reading
@@ -530,7 +530,7 @@ flowchart TB
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 7443 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 35 | 5887 | 40 |
 | Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 32 | 3375 | 40 |
-| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 26 | 4263 | 40 |
+| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 27 | 4319 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3310 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3250 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 21 | 3639 | 40 |
