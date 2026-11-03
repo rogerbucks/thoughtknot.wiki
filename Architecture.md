@@ -82,6 +82,7 @@ flowchart TB
   display_editor["The text editor<br/><i>:Area</i> · 18 files"]
   display_graph_view["The graph view<br/><i>:Area</i> · 62 files"]
   display_massive["Huge-graph views<br/><i>:Area</i> · 12 files"]
+  display_board["The whiteboard opened<br/><i>:Area</i> · 1 files"]
   display_sketch["Drawing on the graph<br/><i>:Area</i> · 2 files"]
   display_space["The space view<br/><i>:Area</i> · 12 files"]
   display_details["Details and quick info<br/><i>:Area</i> · 11 files"]
@@ -94,6 +95,7 @@ flowchart TB
   display_export["Export form<br/><i>:Area</i> · 2 files"]
   display_images["Images<br/><i>:Area</i> · 2 files"]
   display_proposals["Proposal strip<br/><i>:Area</i> · 2 files"]
+  display_board -->|1| display_graph_view
   display_editor -->|11| display_shell
   display_editor -->|7| display_graph_view
   display_editor -->|2| display_massive
@@ -158,6 +160,7 @@ flowchart TB
 | Export form | The export form and its types. | §16 | 2 | 237 | 40 |
 | Images | Image sources and still frames. | §18 | 2 | 74 | 40 |
 | Proposal strip | Proposals marked on the drawing and the strip that reviews them. | §17 | 2 | 236 | 40 |
+| The whiteboard opened | A board opened in a host: panned and zoomed as a drawing, its items dragged, and every edit by keyboard said aloud. | §45 | 1 | 341 | 40 |
 
 Areas that import each other, which a split would have to untangle:
 
@@ -227,7 +230,7 @@ flowchart TB
   core_editing["Editing the text<br/><i>:Area</i> · 16 files"]
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
   core_style["The style graph<br/><i>:Area</i> · 28 files"]
-  core_board["The whiteboard<br/><i>:Area</i> · 2 files"]
+  core_board["The whiteboard<br/><i>:Area</i> · 4 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 4 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 6 files"]
   core_views["Views and untangling<br/><i>:Area</i> · 22 files"]
@@ -283,13 +286,13 @@ flowchart TB
   core_reading -->|3| core_style
   core_layout -->|9| core_reading
   core_reading -->|10| core_words
-  core_board -->|3| core_words
+  core_board -->|4| core_reading
+  core_board -->|3| core_editing
+  core_board -->|5| core_words
   core_board -->|1| core_layout
   core_board -->|1| core_entry
   core_board -->|1| core_style
-  core_board -->|3| core_reading
   core_board -->|1| core_problems
-  core_board -->|1| core_editing
   core_editing -->|1| core_style
   core_discover -->|4| core_words
   core_massive -->|8| core_words
@@ -536,7 +539,7 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 7546 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 36 | 5943 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 34 | 3466 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 34 | 3495 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 28 | 4503 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3310 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3669 | 40 |
@@ -561,6 +564,7 @@ flowchart TB
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
 | Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder, the graphs and things last opened, the notes' earlier versions. | §10 | 5 | 283 | 40 |
 | Notes on things | The `///` comment lines a thing or link owns, and the note they make. | §24 | 4 | 305 | 40 |
+| The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 4 | 709 | 40 |
 | Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. | §70 | 4 | 864 | 40 |
 | Properties and lists | Every property of a thing or link, shown inline or in the inspector, lists among them. | §14 | 4 | 913 | 40 |
 | Altitude | The altitude and topic index of a note, moving between altitudes, drafts at the bands next to a thing, and a transition that changes depth. | §32 | 4 | 231 | 40 |
@@ -569,7 +573,6 @@ flowchart TB
 | Export to code | Exporting a graph to code: its gap summary, a setting's boundary rules, and secrets held by name only. | §38 | 3 | 398 | 40 |
 | AI systems | An outside AI system querying the knowledge under its permissions, and the scoring of the writes it proposes. | §37 | 3 | 470 | 40 |
 | Process core and views | One process core under every process view, what each view cannot show, and edits from any view written into the core. | §34 | 3 | 377 | 40 |
-| The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn and said. | §45 | 2 | 425 | 40 |
 | Permissions | Who may read or write a thing through a surface the engine serves, and how a change is previewed and confirmed. | §39 | 2 | 503 | 40 |
 | Lenses | The lenses a person can open: the ready-made ones, the saved ones, and how often and how lately each is run. | §33 | 2 | 198 | 40 |
 | Build and command line | The build of the layout worker, and the layout source written from the command line. | §9 | 2 | 61 | 40 |
