@@ -80,7 +80,7 @@ flowchart TB
   display_shell["The display shell<br/><i>:Area</i> · 16 files"]
   display_editor["The text editor<br/><i>:Area</i> · 18 files"]
   display_graph_view["The graph view<br/><i>:Area</i> · 62 files"]
-  display_massive["Huge-graph views<br/><i>:Area</i> · 11 files"]
+  display_massive["Huge-graph views<br/><i>:Area</i> · 12 files"]
   display_sketch["Drawing on the graph<br/><i>:Area</i> · 2 files"]
   display_space["The space view<br/><i>:Area</i> · 12 files"]
   display_details["Details and quick info<br/><i>:Area</i> · 10 files"]
@@ -114,7 +114,7 @@ flowchart TB
   display_graph_view -->|3| display_export
   display_graph_view -->|4| display_rules
   display_graph_view -->|3| display_proposals
-  display_massive -->|4| display_shell
+  display_massive -->|5| display_shell
   display_massive -->|8| display_graph_view
   display_massive -->|1| display_space
   display_massive -->|1| display_details
@@ -144,8 +144,8 @@ flowchart TB
 | The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 62 | 10008 | 62 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 18 | 2186 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 16 | 1293 | 40 |
+| Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 12 | 1075 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 12 | 2278 | 40 |
-| Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 11 | 1009 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 10 | 1779 | 40 |
 | On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 8 | 633 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 6 | 968 | 40 |
@@ -225,7 +225,7 @@ flowchart TB
   core_layout["Layout<br/><i>:Area</i> · 40 files"]
   core_editing["Editing the text<br/><i>:Area</i> · 16 files"]
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
-  core_style["The style graph<br/><i>:Area</i> · 25 files"]
+  core_style["The style graph<br/><i>:Area</i> · 26 files"]
   core_board["The whiteboard<br/><i>:Area</i> · 1 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 4 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 5 files"]
@@ -259,7 +259,7 @@ flowchart TB
   core_claude_gate["What Claude may see<br/><i>:Area</i> · 1 files"]
   core_tools["Build and command line<br/><i>:Area</i> · 2 files"]
   core_hosts["Host helpers<br/><i>:Area</i> · 5 files"]
-  core_view_types["View types<br/><i>:Area</i> · 24 files"]
+  core_view_types["View types<br/><i>:Area</i> · 25 files"]
   core_tools -->|2| core_reading
   core_tools -->|1| core_layout
   core_drawing_trust -->|1| core_first_run
@@ -413,7 +413,7 @@ flowchart TB
   core_layout -->|1| core_views
   core_layout -->|2| core_words
   core_lenses -->|1| core_words
-  core_style -->|6| core_massive
+  core_style -->|7| core_massive
   core_paths -->|9| core_reading
   core_paths -->|2| core_layout
   core_paths -->|3| core_style
@@ -453,6 +453,9 @@ flowchart TB
   core_plugins -->|1| core_claude_gate
   core_plugins -->|3| core_export
   core_plugins -->|2| core_steps
+  core_style -->|13| core_layout
+  core_style -->|2| core_plugins
+  core_style -->|1| core_view_types
   core_process -->|1| core_runs
   core_proposals -->|31| core_reading
   core_proposals -->|5| core_properties
@@ -493,12 +496,10 @@ flowchart TB
   core_massive -->|2| core_mesh
   core_settings -->|4| core_reading
   core_settings -->|1| core_editing
-  core_style -->|10| core_layout
   core_style -->|2| core_paths
   core_style -->|2| core_links_images
   core_style -->|5| core_diagram_types
   core_style -->|1| core_problems
-  core_style -->|1| core_plugins
   core_style -->|1| core_properties
   core_temporal -->|1| core_reading
   core_temporal -->|1| core_export
@@ -512,11 +513,11 @@ flowchart TB
   core_views -->|1| core_paths
   core_views -->|1| core_view_types
   core_views -->|1| core_settings
-  core_view_types -->|22| core_layout
-  core_view_types -->|17| core_plugins
+  core_view_types -->|23| core_layout
+  core_view_types -->|18| core_plugins
   core_view_types -->|2| core_massive
-  core_view_types -->|14| core_diagram_types
-  core_view_types -->|5| core_words
+  core_view_types -->|15| core_diagram_types
+  core_view_types -->|6| core_words
   core_view_types -->|1| core_reading
   core_view_types -->|1| core_editing
   core_view_types -->|2| core_properties
@@ -526,10 +527,10 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 7443 | 40 |
-| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 32 | 5712 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 31 | 3309 | 40 |
-| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 25 | 4091 | 40 |
-| View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, treemap. | §7 | 24 | 3095 | 40 |
+| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 32 | 5720 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 31 | 3316 | 40 |
+| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 26 | 4261 | 40 |
+| View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3299 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3250 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 21 | 3639 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 17 | 2328 | 40 |
