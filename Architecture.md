@@ -241,7 +241,7 @@ flowchart TB
   core_mesh["The graph mesh<br/><i>:Area</i> · 7 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 17 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 6 files"]
-  core_massive["Huge graphs<br/><i>:Area</i> · 36 files"]
+  core_massive["Huge graphs<br/><i>:Area</i> · 38 files"]
   core_words["Words and languages<br/><i>:Area</i> · 11 files"]
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 33 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
@@ -255,7 +255,7 @@ flowchart TB
   core_drawing_trust["Trust in the drawing<br/><i>:Area</i> · 6 files"]
   core_runs["Runs and the debugger<br/><i>:Area</i> · 4 files"]
   core_profiles["Personal profiles<br/><i>:Area</i> · 5 files"]
-  core_lenses["Lenses<br/><i>:Area</i> · 2 files"]
+  core_lenses["Lenses<br/><i>:Area</i> · 3 files"]
   core_claude_gate["What Claude may see<br/><i>:Area</i> · 1 files"]
   core_tools["Build and command line<br/><i>:Area</i> · 2 files"]
   core_hosts["Host helpers<br/><i>:Area</i> · 5 files"]
@@ -352,6 +352,7 @@ flowchart TB
   core_massive -->|2| core_plugins
   core_massive -->|5| core_style
   core_views -->|1| core_diagram_types
+  core_lenses -->|2| core_words
   core_storage -->|2| core_ai
   core_layout -->|3| core_view_types
   core_problems -->|1| core_entry
@@ -415,7 +416,6 @@ flowchart TB
   core_layout -->|16| core_diagram_types
   core_layout -->|1| core_views
   core_layout -->|2| core_words
-  core_lenses -->|1| core_words
   core_paths -->|9| core_reading
   core_paths -->|2| core_layout
   core_paths -->|3| core_style
@@ -528,8 +528,8 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 7443 | 40 |
-| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 36 | 5944 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 33 | 3393 | 40 |
+| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 38 | 5993 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 33 | 3398 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 28 | 4503 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3310 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3250 | 40 |
@@ -560,9 +560,9 @@ flowchart TB
 | First run, shortcuts and theme | The first graph from an example, every keyboard shortcut in one list, and the interface's design tokens. | §44 | 3 | 382 | 40 |
 | Export to code | Exporting a graph to code: its gap summary, a setting's boundary rules, and secrets held by name only. | §38 | 3 | 398 | 40 |
 | Process core and views | One process core under every process view, what each view cannot show, and edits from any view written into the core. | §34 | 3 | 377 | 40 |
+| Lenses | The lenses a person can open: the ready-made ones, the saved ones, and how often and how lately each is run. | §33 | 3 | 304 | 40 |
 | Permissions | Who may read or write a thing through a surface the engine serves, and how a change is previewed and confirmed. | §39 | 2 | 503 | 40 |
 | AI systems | An outside AI system querying the knowledge under its permissions, and the scoring of the writes it proposes. | §37 | 2 | 433 | 40 |
-| Lenses | The lenses a person can open: the ready-made ones, the saved ones, and how often and how lately each is run. | §33 | 2 | 198 | 40 |
 | Build and command line | The build of the layout worker, and the layout source written from the command line. | §9 | 2 | 61 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written and checked. | §45 | 1 | 209 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 1 | 297 | 40 |
