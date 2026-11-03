@@ -71,8 +71,8 @@ gantt
 | Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 52 / 76 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 20 / 21 | ⏳ Later | — |
-| Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 0 / 9 | ⏳ Later | — |
-| Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 5 / 8 | ⏳ Later | — |
+| Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 5 / 9 | ⏳ Later | — |
+| Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 6 / 8 | ⏳ Later | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 0 / 5 | ⏳ Later | — |
 | Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 (estimate) | 0 / 10 | ⏳ Later | — |
 | Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (estimate) | 0 / 18 | ⏳ Later | — |
@@ -218,11 +218,11 @@ gantt
 
 ### Wave 17 · Held: calculated values and the table view
 
-- **Calculated values and the table view** (CV1): 0 of 9 proved
+- **Calculated values and the table view** (CV1): 5 of 9 proved
 
 ### Wave 18 · Held: intents and the pole view
 
-- **Intents and the pole view** (IN1): 5 of 8 proved
+- **Intents and the pole view** (IN1): 6 of 8 proved
 
 ### Wave 19 · Held: AI suggestions for categories and intents
 
@@ -298,4 +298,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`ee26f9d`](https://github.com/rogerbucks/thoughtknot/commit/ee26f9d77885eaf33ee07c3b64403aba10c19902) on 3 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`3ed1a5e`](https://github.com/rogerbucks/thoughtknot/commit/3ed1a5ef8cbf7583fe411e4e394fe5933d546d64) on 3 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

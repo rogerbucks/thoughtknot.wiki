@@ -184,6 +184,7 @@ flowchart TB
   lib_clusters["Clusters<br/><i>:Area</i> · 5 files"]
   lib_altitude["Altitude<br/><i>:Area</i> · 2 files"]
   lib_lenses["Lenses<br/><i>:Area</i> · 1 files"]
+  lib_calculated["Calculated values<br/><i>:Area</i> · 3 files"]
   lib_process["The process core<br/><i>:Area</i> · 2 files"]
 ```
 
@@ -194,7 +195,8 @@ flowchart TB
 | Joins and change sets | Graphs joined by claim with trust and a three-way merge, and change sets checked before they apply. | §51 | 13 | 1998 | 40 |
 | The mesh | Graphs joined into one mesh: certainty, time, text merges, same-as links, types and contexts. | §27 | 6 | 661 | 40 |
 | Clusters | Clusters and their centroids, cycles, groups for a huge graph, and how tightly each cluster holds. | §31 | 5 | 605 | 40 |
-| The library's entry point | The one API every caller requires, the command-line checker and its build. | §51 | 3 | 352 | 40 |
+| The library's entry point | The one API every caller requires, the command-line checker and its build. | §51 | 3 | 356 | 40 |
+| Calculated values | A schema's calculated properties worked out each time: units, gaps counted, loops named, and a basis for a kept copy. | §57 | 3 | 588 | 40 |
 | Views as text | Every view of a graph, and relationships, legends and paths written as Mermaid text. | §7 | 2 | 93 | 40 |
 | Altitude | Altitude as a query parameter, audience profiles, and the altitude and topic index. | §32 | 2 | 293 | 40 |
 | The process core | The eight kinds every process view reads, transitions and guards, and a run's log with its current states. | §34 | 2 | 314 | 40 |
