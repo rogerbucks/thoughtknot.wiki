@@ -20,6 +20,7 @@ flowchart TB
     claude_code["Browser editor, from Claude Code<br/><i>:Part</i>"]
     standalone["Standalone app (Tauri)<br/><i>:Part</i>"]
     vscode["VS Code plugin<br/><i>:Part</i>"]
+    cowork["Copilot Cowork skill<br/><i>:Part</i>"]
     web_part["The web layer<br/><i>:Part</i>"]
   end
   subgraph display["Display layer"]

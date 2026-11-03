@@ -21,6 +21,7 @@ flowchart TB
     claude_code["Browser editor, from Claude Code<br/><i>:Part</i>"]
     standalone["Standalone app (Tauri)<br/><i>:Part</i>"]
     vscode["VS Code plugin<br/><i>:Part</i>"]
+    cowork["Copilot Cowork skill<br/><i>:Part</i>"]
     web_part["The web layer<br/><i>:Part</i>"]
   end
   subgraph display["Display layer"]
@@ -59,7 +60,7 @@ flowchart TB
 | Layer | What it does | Parts |
 |---|---|---|
 | **Plug-ins** | Add exports, theme colours and, later, diagram types, steps, storage and AI providers, through one checked interface. | — |
-| **Apps** | Put the editor where people work, each through a small adapter of its own. | [Obsidian plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/obsidian/GUIDE.md)<br/>[Browser editor, from Claude Code](https://github.com/rogerbucks/thoughtknot/blob/main/packages/claude-code/GUIDE.md)<br/>[Standalone app (Tauri)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/app/GUIDE.md)<br/>[VS Code plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/vscode/GUIDE.md)<br/>[The web layer](https://github.com/rogerbucks/thoughtknot/blob/main/packages/web/GUIDE.md) |
+| **Apps** | Put the editor where people work, each through a small adapter of its own. | [Obsidian plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/obsidian/GUIDE.md)<br/>[Browser editor, from Claude Code](https://github.com/rogerbucks/thoughtknot/blob/main/packages/claude-code/GUIDE.md)<br/>[Standalone app (Tauri)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/app/GUIDE.md)<br/>[VS Code plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/vscode/GUIDE.md)<br/>[Copilot Cowork skill](https://github.com/rogerbucks/thoughtknot/blob/main/packages/cowork/GUIDE.md)<br/>[The web layer](https://github.com/rogerbucks/thoughtknot/blob/main/packages/web/GUIDE.md) |
 | **Display layer** | Draws the card, the details and the forms with the web page alone, the same in every app. | [Display layer](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
 | **Core** | Works out what to draw, the problems and their fixes, and every edit, with no app inside. | [Core](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md)<br/>[Sync between devices](https://github.com/rogerbucks/thoughtknot/blob/main/packages/sync/GUIDE.md)<br/>[The work and personal boundary](https://github.com/rogerbucks/thoughtknot/blob/main/packages/boundary/GUIDE.md)<br/>[Built-in data exports](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
 | **Graph format library** | Reads a graph written in a note and checks it against the rules, in JavaScript and Python. | [Graph format library (JavaScript)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/graph-spec/GUIDE.md)<br/>[Graph format library (Python)](https://github.com/rogerbucks/thoughtknot/blob/main/python/graph_spec/GUIDE.md) |
@@ -243,7 +244,7 @@ flowchart TB
   core_storage["Storage and changes<br/><i>:Area</i> · 6 files"]
   core_massive["Huge graphs<br/><i>:Area</i> · 36 files"]
   core_words["Words and languages<br/><i>:Area</i> · 11 files"]
-  core_word_catalogues["Word catalogues<br/><i>:Area</i> · 33 files"]
+  core_word_catalogues["Word catalogues<br/><i>:Area</i> · 34 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
   core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
   core_connectors["Connectors<br/><i>:Area</i> · 1 files"]
@@ -371,6 +372,7 @@ flowchart TB
   core_entry -->|14| core_export
   core_entry -->|1| core_permissions
   core_entry -->|15| core_views
+  core_entry -->|11| core_editing
   core_mesh -->|1| core_editing
   core_mesh -->|8| core_reading
   core_plugins -->|12| core_layout
@@ -381,7 +383,6 @@ flowchart TB
   core_mesh -->|4| core_runs
   core_entry -->|11| core_ai
   core_entry -->|14| core_reading
-  core_entry -->|10| core_editing
   core_entry -->|6| core_storage
   core_entry -->|5| core_plugins
   core_entry -->|6| core_layout
@@ -532,21 +533,21 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 7443 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 36 | 5944 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 33 | 3412 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 34 | 3451 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 28 | 4503 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3310 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3669 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3250 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 17 | 2328 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 17 | 2364 | 40 |
-| Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2436 | 40 |
+| Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2438 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 13 | 2002 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 13 | 1627 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1118 | 40 |
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 9 | 1181 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 7 | 872 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 7 | 884 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1210 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 7 | 862 | 40 |
