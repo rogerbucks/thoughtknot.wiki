@@ -87,7 +87,7 @@ flowchart TB
   display_untangle["Untangling<br/><i>:Area</i> · 6 files"]
   display_controls["On-screen controls<br/><i>:Area</i> · 8 files"]
   display_rules["Rules on the card<br/><i>:Area</i> · 4 files"]
-  display_table["The table<br/><i>:Area</i> · 6 files"]
+  display_table["The table<br/><i>:Area</i> · 7 files"]
   display_properties["Property forms<br/><i>:Area</i> · 4 files"]
   display_links["Links panel<br/><i>:Area</i> · 2 files"]
   display_export["Export form<br/><i>:Area</i> · 2 files"]
@@ -144,12 +144,12 @@ flowchart TB
 | The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 62 | 10008 | 62 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 18 | 2186 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 16 | 1293 | 40 |
-| Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 12 | 1109 | 40 |
+| Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 12 | 1106 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 12 | 2278 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 11 | 1804 | 40 |
 | On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 8 | 633 | 40 |
+| The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 7 | 830 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 6 | 968 | 40 |
-| The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 6 | 772 | 40 |
 | Rules on the card | The marks and legend of the style graph's rules, the form that tries or saves a rule, and the intent shown over the drawing. | §56 | 4 | 682 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
 | Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 2 | 417 | 40 |
@@ -228,7 +228,7 @@ flowchart TB
   core_style["The style graph<br/><i>:Area</i> · 28 files"]
   core_board["The whiteboard<br/><i>:Area</i> · 1 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 4 files"]
-  core_diagram_types["Diagram types<br/><i>:Area</i> · 5 files"]
+  core_diagram_types["Diagram types<br/><i>:Area</i> · 6 files"]
   core_views["Views and untangling<br/><i>:Area</i> · 21 files"]
   core_paths["Paths and motion<br/><i>:Area</i> · 5 files"]
   core_properties["Properties and lists<br/><i>:Area</i> · 4 files"]
@@ -241,7 +241,7 @@ flowchart TB
   core_mesh["The graph mesh<br/><i>:Area</i> · 7 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 17 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 6 files"]
-  core_massive["Huge graphs<br/><i>:Area</i> · 35 files"]
+  core_massive["Huge graphs<br/><i>:Area</i> · 36 files"]
   core_words["Words and languages<br/><i>:Area</i> · 11 files"]
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 33 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
@@ -286,7 +286,7 @@ flowchart TB
   core_board -->|1| core_words
   core_board -->|1| core_editing
   core_editing -->|1| core_style
-  core_massive -->|6| core_words
+  core_massive -->|8| core_words
   core_storage -->|5| core_reading
   core_storage -->|1| core_export
   core_storage -->|1| core_properties
@@ -308,11 +308,11 @@ flowchart TB
   core_plugins -->|1| core_ai
   core_plugins -->|9| core_words
   core_diagram_types -->|2| core_layout
-  core_diagram_types -->|7| core_reading
+  core_diagram_types -->|8| core_reading
   core_diagram_types -->|2| core_plugins
   core_diagram_types -->|4| core_style
   core_diagram_types -->|1| core_view_types
-  core_diagram_types -->|4| core_words
+  core_diagram_types -->|5| core_words
   core_plugins -->|7| core_storage
   core_steps -->|3| core_export
   core_steps -->|9| core_words
@@ -488,7 +488,7 @@ flowchart TB
   core_sketch -->|1| core_board
   core_steps -->|12| core_reading
   core_steps -->|1| core_layout
-  core_massive -->|2| core_diagram_types
+  core_massive -->|3| core_diagram_types
   core_steps -->|3| core_views
   core_steps -->|2| core_plugins
   core_steps -->|4| core_proposals
@@ -528,8 +528,8 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 7443 | 40 |
-| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 35 | 5887 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 33 | 3390 | 40 |
+| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 36 | 5944 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 33 | 3393 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 28 | 4503 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3310 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3250 | 40 |
@@ -546,9 +546,9 @@ flowchart TB
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1210 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 7 | 862 | 40 |
+| Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 6 | 835 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 6 | 989 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 508 | 40 |
-| Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 5 | 770 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 5 | 1005 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
 | Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder, the graphs and things last opened, the notes' earlier versions. | §10 | 5 | 283 | 40 |
