@@ -28,7 +28,7 @@ gantt
   Wave 16 · Held  rules and looks :2026-12-03, 2026-12-04
   Wave 17 · Held  calculated values and the table view :2026-12-05, 2026-12-07
   Wave 18 · Held  intents and the pole view :done, 2026-12-08, 2026-12-09
-  Wave 19 · Held  AI suggestions for categories and intents :2026-12-10, 2026-12-10
+  Wave 19 · Held  AI suggestions for categories and intents :done, 2026-12-10, 2026-12-10
   Wave 20 · Held  discovery in large graphs :2026-12-11, 2026-12-12
   Wave 21 · Held  whiteboard board and graph :2026-12-13, 2026-12-17
   Wave 22 · Held  whiteboard brainstorming and working together :2026-12-18, 2026-12-19
@@ -73,7 +73,7 @@ gantt
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 20 / 21 | ⏳ Later | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 5 / 9 | ⏳ Later | — |
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
-| Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 0 / 5 | ⏳ Later | — |
+| Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
 | Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 (estimate) | 0 / 10 | ⏳ Later | — |
 | Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (estimate) | 0 / 18 | ⏳ Later | — |
 | Wave 22 · Held: whiteboard brainstorming and working together | 18 Dec 2026 to 19 Dec 2026 (estimate) | 0 / 11 | ⏳ Later | — |
@@ -226,7 +226,7 @@ gantt
 
 ### Wave 19 · Held: AI suggestions for categories and intents
 
-- **AI suggestions for categories and intents** (AS1): 0 of 5 proved
+- **AI suggestions for categories and intents** (AS1): 5 of 5 proved
 
 ### Wave 20 · Held: discovery in large graphs
 
@@ -298,4 +298,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`8025be6`](https://github.com/rogerbucks/thoughtknot/commit/8025be6c860ad3d1851868a74293517e645ccccc) on 3 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`4f4be29`](https://github.com/rogerbucks/thoughtknot/commit/4f4be29fc1e023165805d57746019405728d0b61) on 3 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
