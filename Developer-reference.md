@@ -77,6 +77,7 @@ A graph can name one in its first line, such as `// graph: reader · schema deci
 | Schema | What it is for |
 |---|---|
 | `decision@1` | The standard schema for a decision: a question, the options that answer it, and the reasons for and against each. |
+| `intent@1` | The standard schema for an intent: what a person is trying to reach, and the things that support or contradict it. |
 
 ---
-_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`7ec9912`](https://github.com/rogerbucks/thoughtknot/commit/7ec991252f986c2da36451f75c1d7d260f755704) on 3 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`ee26f9d`](https://github.com/rogerbucks/thoughtknot/commit/ee26f9d77885eaf33ee07c3b64403aba10c19902) on 3 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
