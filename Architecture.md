@@ -227,7 +227,7 @@ flowchart TB
   core_editing["Editing the text<br/><i>:Area</i> · 16 files"]
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
   core_style["The style graph<br/><i>:Area</i> · 28 files"]
-  core_board["The whiteboard<br/><i>:Area</i> · 1 files"]
+  core_board["The whiteboard<br/><i>:Area</i> · 2 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 4 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 6 files"]
   core_views["Views and untangling<br/><i>:Area</i> · 22 files"]
@@ -283,9 +283,12 @@ flowchart TB
   core_reading -->|3| core_style
   core_layout -->|9| core_reading
   core_reading -->|10| core_words
+  core_board -->|3| core_words
+  core_board -->|1| core_layout
+  core_board -->|1| core_entry
+  core_board -->|1| core_style
   core_board -->|3| core_reading
   core_board -->|1| core_problems
-  core_board -->|1| core_words
   core_board -->|1| core_editing
   core_editing -->|1| core_style
   core_discover -->|4| core_words
@@ -533,7 +536,7 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 7546 | 40 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 36 | 5944 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 34 | 3451 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 34 | 3466 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 28 | 4503 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3310 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3669 | 40 |
@@ -566,10 +569,10 @@ flowchart TB
 | Export to code | Exporting a graph to code: its gap summary, a setting's boundary rules, and secrets held by name only. | §38 | 3 | 398 | 40 |
 | AI systems | An outside AI system querying the knowledge under its permissions, and the scoring of the writes it proposes. | §37 | 3 | 470 | 40 |
 | Process core and views | One process core under every process view, what each view cannot show, and edits from any view written into the core. | §34 | 3 | 377 | 40 |
+| The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn and said. | §45 | 2 | 425 | 40 |
 | Permissions | Who may read or write a thing through a surface the engine serves, and how a change is previewed and confirmed. | §39 | 2 | 503 | 40 |
 | Lenses | The lenses a person can open: the ready-made ones, the saved ones, and how often and how lately each is run. | §33 | 2 | 198 | 40 |
 | Build and command line | The build of the layout worker, and the layout source written from the command line. | §9 | 2 | 61 | 40 |
-| The whiteboard | A whiteboard kept as a board graph in the note: read, written and checked. | §45 | 1 | 209 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 1 | 297 | 40 |
 | Temporal security | What time can undo, and the rules that stop it: erasure through history, clocks, replay and expiry checked at use. | §65 | 1 | 280 | 40 |
 | What Claude may see | What the browser editor may show Claude, and never a credential. | §26 | 1 | 174 | 40 |
