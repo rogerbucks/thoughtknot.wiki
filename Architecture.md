@@ -241,7 +241,7 @@ flowchart TB
   core_mesh["The graph mesh<br/><i>:Area</i> · 7 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 17 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 6 files"]
-  core_massive["Huge graphs<br/><i>:Area</i> · 40 files"]
+  core_massive["Huge graphs<br/><i>:Area</i> · 36 files"]
   core_words["Words and languages<br/><i>:Area</i> · 11 files"]
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 33 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
@@ -249,13 +249,14 @@ flowchart TB
   core_connectors["Connectors<br/><i>:Area</i> · 1 files"]
   core_temporal["Temporal security<br/><i>:Area</i> · 1 files"]
   core_export_code["Export to code<br/><i>:Area</i> · 3 files"]
-  core_ai_systems["AI systems<br/><i>:Area</i> · 2 files"]
+  core_ai_systems["AI systems<br/><i>:Area</i> · 3 files"]
   core_altitude["Altitude<br/><i>:Area</i> · 4 files"]
   core_process["Process core and views<br/><i>:Area</i> · 3 files"]
   core_drawing_trust["Trust in the drawing<br/><i>:Area</i> · 6 files"]
   core_runs["Runs and the debugger<br/><i>:Area</i> · 4 files"]
   core_profiles["Personal profiles<br/><i>:Area</i> · 5 files"]
-  core_lenses["Lenses<br/><i>:Area</i> · 3 files"]
+  core_discover["Discovery in large graphs<br/><i>:Area</i> · 8 files"]
+  core_lenses["Lenses<br/><i>:Area</i> · 2 files"]
   core_claude_gate["What Claude may see<br/><i>:Area</i> · 1 files"]
   core_tools["Build and command line<br/><i>:Area</i> · 2 files"]
   core_hosts["Host helpers<br/><i>:Area</i> · 5 files"]
@@ -286,7 +287,8 @@ flowchart TB
   core_board -->|1| core_words
   core_board -->|1| core_editing
   core_editing -->|1| core_style
-  core_massive -->|9| core_words
+  core_discover -->|4| core_words
+  core_massive -->|8| core_words
   core_storage -->|5| core_reading
   core_storage -->|1| core_export
   core_storage -->|1| core_properties
@@ -352,7 +354,6 @@ flowchart TB
   core_massive -->|2| core_plugins
   core_massive -->|5| core_style
   core_views -->|1| core_diagram_types
-  core_lenses -->|2| core_words
   core_storage -->|2| core_ai
   core_layout -->|3| core_view_types
   core_problems -->|1| core_entry
@@ -416,6 +417,7 @@ flowchart TB
   core_layout -->|16| core_diagram_types
   core_layout -->|1| core_views
   core_layout -->|2| core_words
+  core_lenses -->|1| core_words
   core_paths -->|9| core_reading
   core_paths -->|2| core_layout
   core_paths -->|3| core_style
@@ -470,6 +472,7 @@ flowchart TB
   core_export -->|1| core_problems
   core_export -->|1| core_massive
   core_style -->|6| core_editing
+  core_discover -->|1| core_lenses
   core_style -->|8| core_views
   core_words -->|2| core_settings
   core_settings -->|1| core_layout
@@ -528,8 +531,8 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 7443 | 40 |
-| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6073 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 33 | 3400 | 40 |
+| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 36 | 5944 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 33 | 3412 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 28 | 4503 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3310 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3669 | 40 |
@@ -542,6 +545,7 @@ flowchart TB
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1118 | 40 |
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 9 | 1181 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
+| Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
 | The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 7 | 872 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1210 | 40 |
@@ -559,10 +563,10 @@ flowchart TB
 | Runs and the debugger | Test runs of a process, stepped and paused, intent checks kept live, saved scenarios and playback. | §35 | 4 | 744 | 40 |
 | First run, shortcuts and theme | The first graph from an example, every keyboard shortcut in one list, and the interface's design tokens. | §44 | 3 | 382 | 40 |
 | Export to code | Exporting a graph to code: its gap summary, a setting's boundary rules, and secrets held by name only. | §38 | 3 | 398 | 40 |
+| AI systems | An outside AI system querying the knowledge under its permissions, and the scoring of the writes it proposes. | §37 | 3 | 470 | 40 |
 | Process core and views | One process core under every process view, what each view cannot show, and edits from any view written into the core. | §34 | 3 | 377 | 40 |
-| Lenses | The lenses a person can open: the ready-made ones, the saved ones, and how often and how lately each is run. | §33 | 3 | 304 | 40 |
 | Permissions | Who may read or write a thing through a surface the engine serves, and how a change is previewed and confirmed. | §39 | 2 | 503 | 40 |
-| AI systems | An outside AI system querying the knowledge under its permissions, and the scoring of the writes it proposes. | §37 | 2 | 433 | 40 |
+| Lenses | The lenses a person can open: the ready-made ones, the saved ones, and how often and how lately each is run. | §33 | 2 | 198 | 40 |
 | Build and command line | The build of the layout worker, and the layout source written from the command line. | §9 | 2 | 61 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written and checked. | §45 | 1 | 209 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 1 | 297 | 40 |

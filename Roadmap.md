@@ -29,7 +29,7 @@ gantt
   Wave 17 · Held  calculated values and the table view :2026-12-05, 2026-12-07
   Wave 18 · Held  intents and the pole view :done, 2026-12-08, 2026-12-09
   Wave 19 · Held  AI suggestions for categories and intents :done, 2026-12-10, 2026-12-10
-  Wave 20 · Held  discovery in large graphs :2026-12-11, 2026-12-12
+  Wave 20 · Held  discovery in large graphs :done, 2026-12-11, 2026-12-12
   Wave 21 · Held  whiteboard board and graph :2026-12-13, 2026-12-17
   Wave 22 · Held  whiteboard brainstorming and working together :2026-12-18, 2026-12-19
   Wave 23 · Held  Copilot Cowork skill :2026-12-20, 2026-12-21
@@ -74,7 +74,7 @@ gantt
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 8 / 9 | ⏳ Later | — |
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
-| Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 (estimate) | 6 / 10 | ⏳ Later | — |
+| Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (estimate) | 0 / 18 | ⏳ Later | — |
 | Wave 22 · Held: whiteboard brainstorming and working together | 18 Dec 2026 to 19 Dec 2026 (estimate) | 0 / 11 | ⏳ Later | — |
 | Wave 23 · Held: Copilot Cowork skill | 20 Dec 2026 to 21 Dec 2026 (estimate) | 0 / 7 | ⏳ Later | — |
@@ -230,7 +230,7 @@ gantt
 
 ### Wave 20 · Held: discovery in large graphs
 
-- **Discovery in large graphs** (DX1): 6 of 10 proved
+- **Discovery in large graphs** (DX1): 10 of 10 proved
 
 ### Wave 21 · Held: whiteboard board and graph
 
@@ -298,4 +298,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`a747bcb`](https://github.com/rogerbucks/thoughtknot/commit/a747bcbbd38428cb421c76b867eeefa34621169b) on 3 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`1d7beac`](https://github.com/rogerbucks/thoughtknot/commit/1d7beac7ff48487ecb22779fb14eabbe2d255f3d) on 3 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
