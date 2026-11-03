@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 16 of 35 with requirements
 - **Average slip of a finished wave:** -20.3 days
-- **Rate now:** 26.14 a day, over the last seven days
+- **Rate now:** 26.57 a day, over the last seven days
 
 ## Waves
 
@@ -29,7 +29,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 | 8 / 9 | 3 Nov 2026 | — | — | — |
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 | 8 / 8 | 24 Oct 2026 | 3 Nov 2026 | — | 36 days early |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 | 5 / 5 | 3 Nov 2026 | 3 Nov 2026 | — | 37 days early |
-| Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 | 3 / 10 | 3 Nov 2026 | — | — | — |
+| Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 | 6 / 10 | 3 Nov 2026 | — | — | — |
 | Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (first plan to 25 Apr 2027) | 0 / 18 | — | — | — | — |
 | Wave 22 · Held: whiteboard brainstorming and working together | 18 Dec 2026 to 19 Dec 2026 (first plan to 9 May 2027) | 0 / 11 | — | — | — | — |
 | Wave 23 · Held: Copilot Cowork skill | 20 Dec 2026 to 21 Dec 2026 (first plan to 23 May 2027) | 0 / 7 | — | — | — | — |
@@ -60,19 +60,19 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 14 · Slice 9 web, corporate and iOS | 24 | 4 Nov 2026 | 1 S, 3 M, 4 L |
 | Wave 16 · Held: rules and looks | 1 | 5 Nov 2026 | 2 M |
 | Wave 17 · Held: calculated values and the table view | 1 | 5 Nov 2026 | 1 L |
-| Wave 20 · Held: discovery in large graphs | 7 | 5 Nov 2026 | 1 L |
-| Wave 21 · Held: whiteboard board and graph | 18 | 6 Nov 2026 | 2 M |
+| Wave 20 · Held: discovery in large graphs | 4 | 5 Nov 2026 | 1 L |
+| Wave 21 · Held: whiteboard board and graph | 18 | 5 Nov 2026 | 2 M |
 | Wave 22 · Held: whiteboard brainstorming and working together | 11 | 6 Nov 2026 | 2 M |
 | Wave 23 · Held: Copilot Cowork skill | 7 | 6 Nov 2026 | 1 M |
 | Wave 24 · Held: text to graph with AI | 7 | 6 Nov 2026 | 1 M |
-| Wave 26 · Held: developer site | 1 | 7 Nov 2026 | 1 S |
+| Wave 26 · Held: developer site | 1 | 6 Nov 2026 | 1 S |
 | Wave 27 · Held: graphs in a GitHub repository | 4 | 7 Nov 2026 | 1 S |
 | Wave 28 · Held: Claude presents and decides in Claude Code | 6 | 7 Nov 2026 | 1 M |
 | Wave 29 · Held: graphs and decisions in Claude chat | 5 | 7 Nov 2026 | 1 M |
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 10 | 7 Nov 2026 | 2 M |
-| Wave 31 · Held: AI rules in the graph spec that agree | 1 | 8 Nov 2026 | 1 S |
+| Wave 31 · Held: AI rules in the graph spec that agree | 1 | 7 Nov 2026 | 1 S |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 8 | 8 Nov 2026 | 1 S, 1 M |
-| Wave 33 · Held: data tables and cubes | 21 | 9 Nov 2026 | 3 M |
+| Wave 33 · Held: data tables and cubes | 21 | 8 Nov 2026 | 3 M |
 | Wave 35 · Held: storage of your choice | 3 | 9 Nov 2026 | 1 M |
 
 ## Capacity each week
@@ -112,7 +112,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 31 Oct 2026 | 12 | 861 |
 | 1 Nov 2026 | 38 | 899 |
 | 2 Nov 2026 | 10 | 909 |
-| 3 Nov 2026 | 25 | 934 |
+| 3 Nov 2026 | 28 | 937 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`da035c0`](https://github.com/rogerbucks/thoughtknot/commit/da035c059cf55d0c3b6fd06a205100db69c47d41) on 3 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`a747bcb`](https://github.com/rogerbucks/thoughtknot/commit/a747bcbbd38428cb421c76b867eeefa34621169b) on 3 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
