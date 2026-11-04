@@ -86,7 +86,7 @@ flowchart TB
   display_sketch["Drawing on the graph<br/><i>:Area</i> · 2 files"]
   display_space["The space view<br/><i>:Area</i> · 12 files"]
   display_details["Details and quick info<br/><i>:Area</i> · 11 files"]
-  display_levels["Levels of detail<br/><i>:Area</i> · 6 files"]
+  display_levels["Levels of detail<br/><i>:Area</i> · 10 files"]
   display_untangle["Untangling<br/><i>:Area</i> · 6 files"]
   display_controls["On-screen controls<br/><i>:Area</i> · 8 files"]
   display_rules["Rules on the card<br/><i>:Area</i> · 4 files"]
@@ -103,6 +103,8 @@ flowchart TB
   display_export -->|2| display_shell
   display_graph_view -->|40| display_shell
   display_graph_view -->|2| display_images
+  display_levels -->|8| display_graph_view
+  display_levels -->|2| display_shell
   display_controls -->|2| display_shell
   display_details -->|13| display_shell
   display_details -->|1| display_properties
@@ -110,6 +112,7 @@ flowchart TB
   display_details -->|1| display_controls
   display_details -->|2| display_untangle
   display_graph_view -->|1| display_links
+  display_graph_view -->|9| display_levels
   display_graph_view -->|9| display_space
   display_graph_view -->|3| display_table
   display_untangle -->|1| display_controls
@@ -118,9 +121,7 @@ flowchart TB
   display_graph_view -->|3| display_export
   display_graph_view -->|4| display_rules
   display_graph_view -->|3| display_proposals
-  display_levels -->|4| display_graph_view
   display_levels -->|1| display_space
-  display_levels -->|1| display_shell
   display_levels -->|1| display_details
   display_massive -->|5| display_shell
   display_massive -->|8| display_graph_view
@@ -141,7 +142,6 @@ flowchart TB
   display_untangle -->|1| display_graph_view
   display_untangle -->|1| display_levels
   display_graph_view -->|1| display_properties
-  display_graph_view -->|5| display_levels
   display_links -->|1| display_graph_view
   display_links -->|2| display_shell
   display_properties -->|2| display_shell
@@ -151,15 +151,15 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 62 | 10073 | 62 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 62 | 10088 | 62 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 18 | 2186 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 16 | 1293 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 12 | 1106 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 12 | 2313 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 11 | 1804 | 40 |
+| Levels of detail | Big items first, detail on zoom: the clouds that draw each level, their names, the level badge, the cloud card, calm hover and the undo of a move. | §68 | 10 | 991 | 40 |
 | On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 8 | 633 | 40 |
 | The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 7 | 830 | 40 |
-| Levels of detail | Big items first, detail on zoom: the clouds that draw each level, their names and the level badge. | §68 | 6 | 675 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 6 | 976 | 40 |
 | Rules on the card | The marks and legend of the style graph's rules, the form that tries or saves a rule, and the intent shown over the drawing. | §56 | 4 | 682 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
@@ -174,13 +174,13 @@ Areas that import each other, which a split would have to untangle:
 
 - Details and quick info ↔ The graph view
 - The graph view ↔ Links panel
+- The graph view ↔ Levels of detail
 - The graph view ↔ The space view
 - The graph view ↔ The table
 - The graph view ↔ Drawing on the graph
 - The graph view ↔ Rules on the card
 - The graph view ↔ Proposal strip
 - The graph view ↔ Untangling
-- The graph view ↔ Levels of detail
 
 ### Graph format library (JavaScript) (`packages/graph-spec`)
 
@@ -238,7 +238,7 @@ flowchart TB
   core_layout["Layout<br/><i>:Area</i> · 41 files"]
   core_editing["Editing the text<br/><i>:Area</i> · 16 files"]
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
-  core_style["The style graph<br/><i>:Area</i> · 33 files"]
+  core_style["The style graph<br/><i>:Area</i> · 34 files"]
   core_board["The whiteboard<br/><i>:Area</i> · 4 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 4 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 6 files"]
@@ -337,7 +337,7 @@ flowchart TB
   core_problems -->|3| core_editing
   core_style -->|8| core_massive
   core_style -->|10| core_diagram_types
-  core_style -->|22| core_words
+  core_style -->|23| core_words
   core_massive -->|25| core_layout
   core_views -->|19| core_reading
   core_views -->|9| core_layout
@@ -372,6 +372,8 @@ flowchart TB
   core_views -->|1| core_diagram_types
   core_storage -->|2| core_ai
   core_layout -->|3| core_view_types
+  core_style -->|25| core_reading
+  core_style -->|2| core_properties
   core_problems -->|1| core_entry
   core_hosts -->|1| core_ai
   core_hosts -->|2| core_layout
@@ -426,7 +428,6 @@ flowchart TB
   core_properties -->|1| core_problems
   core_properties -->|2| core_words
   core_properties -->|3| core_editing
-  core_style -->|24| core_reading
   core_layout -->|1| core_ai
   core_layout -->|1| core_entry
   core_layout -->|1| core_settings
@@ -521,7 +522,6 @@ flowchart TB
   core_style -->|2| core_paths
   core_style -->|2| core_links_images
   core_style -->|1| core_problems
-  core_style -->|1| core_properties
   core_temporal -->|1| core_reading
   core_temporal -->|1| core_export
   core_temporal -->|1| core_permissions
@@ -549,8 +549,8 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7808 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 37 | 6052 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 34 | 3518 | 40 |
-| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 33 | 5007 | 40 |
+| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 34 | 5060 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 34 | 3536 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3310 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3669 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3271 | 40 |
