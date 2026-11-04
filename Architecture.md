@@ -549,7 +549,7 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7830 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 37 | 6113 | 40 |
-| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5196 | 40 |
+| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5202 | 40 |
 | Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 35 | 3581 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3310 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3676 | 40 |
