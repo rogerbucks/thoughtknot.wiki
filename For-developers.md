@@ -2,7 +2,7 @@
 
 Where to start if you want to build ThoughtKnot, write a plug-in for it, or put it inside another app.
 
-> This page describes **main**, which the nightly build is made from. The latest release is **[0.7.0](https://github.com/rogerbucks/thoughtknot/releases/tag/0.7.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
+> This page describes **main**, which the nightly build is made from. The latest release is **[0.8.0](https://github.com/rogerbucks/thoughtknot/releases/tag/0.8.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
 
 ## The big picture
 

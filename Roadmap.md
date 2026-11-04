@@ -51,6 +51,7 @@ gantt
   0.5.0 :milestone, 2026-10-16, 0d
   0.6.0 :milestone, 2026-10-18, 0d
   0.7.0 :milestone, 2026-10-18, 0d
+  0.8.0 :milestone, 2026-11-04, 0d
 ```
 
 | Wave | Dates | Proved | State | Releases |
@@ -62,7 +63,7 @@ gantt
 | Wave 5 · Automated quality and releases | 21 Oct 2026 to 22 Oct 2026 (estimate) | 28 / 29 | 🔴 Behind | — |
 | Wave 6 · Host, storage and plug-in contracts | 23 Oct 2026 to 27 Oct 2026 (estimate) | 31 / 31 | ✅ Done | — |
 | Wave 7 · Language, theming, the standalone app and massive graphs | 28 Oct 2026 to 30 Oct 2026 (estimate) | 41 / 41 | ✅ Done | — |
-| Wave 8 · Clusters, new views and the VS Code plugin | 31 Oct 2026 to 6 Nov 2026 (estimate) | 15 / 15 | ✅ Done | — |
+| Wave 8 · Clusters, new views and the VS Code plugin | 31 Oct 2026 to 6 Nov 2026 (estimate) | 15 / 15 | ✅ Done | 1 (0.8.0) |
 | Wave 9 · Slice 6 the mesh | 7 Nov 2026 to 13 Nov 2026 (estimate) | 26 / 26 | ✅ Done | — |
 | Wave 10 · Slice 7 clusters, lenses and process | 14 Nov 2026 to 16 Nov 2026 (estimate) | 25 / 25 | ✅ Done | — |
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
@@ -298,4 +299,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`e340d1e`](https://github.com/rogerbucks/thoughtknot/commit/e340d1ed20c979be932c55dd1d51ad3e5a516f65) on 4 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`2b09ce1`](https://github.com/rogerbucks/thoughtknot/commit/2b09ce1269a8cd251af538d915a87870412dde7a) on 4 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
