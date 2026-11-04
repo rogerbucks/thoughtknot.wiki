@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 18 of 35 with requirements
 - **Average slip of a finished wave:** -22.8 days
-- **Rate now:** 20.14 a day, over the last seven days
+- **Rate now:** 22.14 a day, over the last seven days
 
 ## Waves
 
@@ -60,18 +60,18 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 14 · Slice 9 web, corporate and iOS | 24 | 6 Nov 2026 | 1 S, 3 M, 4 L |
 | Wave 16 · Held: rules and looks | 1 | 6 Nov 2026 | 2 M |
 | Wave 17 · Held: calculated values and the table view | 1 | 6 Nov 2026 | 1 L |
-| Wave 21 · Held: whiteboard board and graph | 16 | 7 Nov 2026 | 2 M |
+| Wave 21 · Held: whiteboard board and graph | 16 | 6 Nov 2026 | 2 M |
 | Wave 22 · Held: whiteboard brainstorming and working together | 11 | 7 Nov 2026 | 2 M |
-| Wave 24 · Held: text to graph with AI | 7 | 8 Nov 2026 | 1 M |
-| Wave 26 · Held: developer site | 1 | 8 Nov 2026 | 1 S |
+| Wave 24 · Held: text to graph with AI | 7 | 7 Nov 2026 | 1 M |
+| Wave 26 · Held: developer site | 1 | 7 Nov 2026 | 1 S |
 | Wave 27 · Held: graphs in a GitHub repository | 4 | 8 Nov 2026 | 1 S |
 | Wave 28 · Held: Claude presents and decides in Claude Code | 6 | 8 Nov 2026 | 1 M |
 | Wave 29 · Held: graphs and decisions in Claude chat | 5 | 8 Nov 2026 | 1 M |
-| Wave 30 · Held: the graph spec versioned and written down for other programs | 10 | 9 Nov 2026 | 2 M |
+| Wave 30 · Held: the graph spec versioned and written down for other programs | 10 | 8 Nov 2026 | 2 M |
 | Wave 31 · Held: AI rules in the graph spec that agree | 1 | 9 Nov 2026 | 1 S |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 8 | 9 Nov 2026 | 1 S, 1 M |
 | Wave 33 · Held: data tables and cubes | 21 | 10 Nov 2026 | 3 M |
-| Wave 35 · Held: storage of your choice | 3 | 11 Nov 2026 | 1 M |
+| Wave 35 · Held: storage of your choice | 3 | 10 Nov 2026 | 1 M |
 
 ## Capacity each week
 
@@ -111,6 +111,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 1 Nov 2026 | 38 | 899 |
 | 2 Nov 2026 | 10 | 909 |
 | 3 Nov 2026 | 45 | 954 |
+| 4 Nov 2026 | 14 | 968 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`2b09ce1`](https://github.com/rogerbucks/thoughtknot/commit/2b09ce1269a8cd251af538d915a87870412dde7a) on 4 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`e8c2f42`](https://github.com/rogerbucks/thoughtknot/commit/e8c2f429db3747bf82ca02d8d0207441680edf7a) on 4 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
