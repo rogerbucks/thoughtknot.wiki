@@ -33,7 +33,7 @@ gantt
   Wave 21 · Held  whiteboard board and graph :2026-12-13, 2026-12-17
   Wave 22 · Held  whiteboard brainstorming and working together :2026-12-18, 2026-12-19
   Wave 23 · Held  Copilot Cowork skill :done, 2026-12-20, 2026-12-21
-  Wave 24 · Held  text to graph with AI :2026-12-22, 2026-12-24
+  Wave 24 · Held  text to graph with AI :done, 2026-12-22, 2026-12-24
   Wave 25 · Held  project home page :done, 2026-12-25, 2026-12-26
   Wave 26 · Held  developer site :2026-12-27, 2026-12-28
   Wave 27 · Held  graphs in a GitHub repository :2026-12-29, 2026-12-31
@@ -79,7 +79,7 @@ gantt
 | Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (estimate) | 2 / 18 | ⏳ Later | — |
 | Wave 22 · Held: whiteboard brainstorming and working together | 18 Dec 2026 to 19 Dec 2026 (estimate) | 0 / 11 | ⏳ Later | — |
 | Wave 23 · Held: Copilot Cowork skill | 20 Dec 2026 to 21 Dec 2026 (estimate) | 7 / 7 | ✅ Done | — |
-| Wave 24 · Held: text to graph with AI | 22 Dec 2026 to 24 Dec 2026 (estimate) | 0 / 7 | ⏳ Later | — |
+| Wave 24 · Held: text to graph with AI | 22 Dec 2026 to 24 Dec 2026 (estimate) | 7 / 7 | ✅ Done | — |
 | Wave 25 · Held: project home page | 25 Dec 2026 to 26 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 26 · Held: developer site | 27 Dec 2026 to 28 Dec 2026 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 27 · Held: graphs in a GitHub repository | 29 Dec 2026 to 31 Dec 2026 (estimate) | 0 / 4 | ⏳ Later | — |
@@ -249,7 +249,7 @@ gantt
 
 ### Wave 24 · Held: text to graph with AI
 
-- **Text to graph with AI** (X1): 0 of 7 proved
+- **Text to graph with AI** (X1): 7 of 7 proved
 
 ### Wave 25 · Held: project home page
 
@@ -299,4 +299,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`1b543cc`](https://github.com/rogerbucks/thoughtknot/commit/1b543ccabefe0e56aa8d64404073066853f4e108) on 4 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`c503dcb`](https://github.com/rogerbucks/thoughtknot/commit/c503dcbeb9c92298337009859616eb12e6eb91f7) on 4 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
