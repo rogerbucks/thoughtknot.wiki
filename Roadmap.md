@@ -37,7 +37,7 @@ gantt
   Wave 25 · Held  project home page :done, 2026-12-25, 2026-12-26
   Wave 26 · Held  developer site :2026-12-27, 2026-12-28
   Wave 27 · Held  graphs in a GitHub repository :2026-12-29, 2026-12-31
-  Wave 28 · Held  Claude presents and decides in Claude Code :2027-01-01, 2027-01-02
+  Wave 28 · Held  Claude presents and decides in Claude Code :done, 2027-01-01, 2027-01-02
   Wave 29 · Held  graphs and decisions in Claude chat :2027-01-03, 2027-01-04
   Wave 30 · Held  the graph spec versioned and written down for other programs :2027-01-05, 2027-01-07
   Wave 31 · Held  AI rules in the graph spec that agree :2027-01-08, 2027-01-09
@@ -83,7 +83,7 @@ gantt
 | Wave 25 · Held: project home page | 25 Dec 2026 to 26 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 26 · Held: developer site | 27 Dec 2026 to 28 Dec 2026 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 27 · Held: graphs in a GitHub repository | 29 Dec 2026 to 31 Dec 2026 (estimate) | 0 / 4 | ⏳ Later | — |
-| Wave 28 · Held: Claude presents and decides in Claude Code | 1 Jan 2027 to 2 Jan 2027 (estimate) | 0 / 6 | ⏳ Later | — |
+| Wave 28 · Held: Claude presents and decides in Claude Code | 1 Jan 2027 to 2 Jan 2027 (estimate) | 6 / 6 | ✅ Done | — |
 | Wave 29 · Held: graphs and decisions in Claude chat | 3 Jan 2027 to 4 Jan 2027 (estimate) | 0 / 5 | ⏳ Later | — |
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 0 / 10 | ⏳ Later | — |
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 0 / 1 | ⏳ Later | — |
@@ -265,7 +265,7 @@ gantt
 
 ### Wave 28 · Held: Claude presents and decides in Claude Code
 
-- **Claude presents and decides in Claude Code** (Y1): 0 of 6 proved
+- **Claude presents and decides in Claude Code** (Y1): 6 of 6 proved
 
 ### Wave 29 · Held: graphs and decisions in Claude chat
 
@@ -299,4 +299,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`17c0d5c`](https://github.com/rogerbucks/thoughtknot/commit/17c0d5ca443d87514102e0301df12c1369d2f031) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`cec2dd6`](https://github.com/rogerbucks/thoughtknot/commit/cec2dd6ac0c16c384e4269d65ce24cc4fe619f95) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
