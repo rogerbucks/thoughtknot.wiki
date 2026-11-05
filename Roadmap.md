@@ -85,7 +85,7 @@ gantt
 | Wave 27 · Held: graphs in a GitHub repository | 29 Dec 2026 to 31 Dec 2026 (estimate) | 4 / 4 | ✅ Done | — |
 | Wave 28 · Held: Claude presents and decides in Claude Code | 1 Jan 2027 to 2 Jan 2027 (estimate) | 6 / 6 | ✅ Done | — |
 | Wave 29 · Held: graphs and decisions in Claude chat | 3 Jan 2027 to 4 Jan 2027 (estimate) | 5 / 5 | ✅ Done | — |
-| Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 0 / 10 | ⏳ Later | — |
+| Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 3 / 10 | ⏳ Later | — |
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 1 / 9 | ⏳ Later | — |
 | Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 3 / 21 | ⏳ Later | — |
@@ -273,7 +273,7 @@ gantt
 
 ### Wave 30 · Held: the graph spec versioned and written down for other programs
 
-- **The graph spec versioned and repaired** (GS2): 0 of 5 proved
+- **The graph spec versioned and repaired** (GS2): 3 of 5 proved
 - **The graph format written down for other programs** (GS3): 0 of 5 proved
 
 ### Wave 31 · Held: AI rules in the graph spec that agree
@@ -299,4 +299,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`cc52e8c`](https://github.com/rogerbucks/thoughtknot/commit/cc52e8c43b0cf2459e5afab2ee86cffa6eb5133b) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`b26fc40`](https://github.com/rogerbucks/thoughtknot/commit/b26fc40255330d3dfc063936044230448f8cffc2) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
