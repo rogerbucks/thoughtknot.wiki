@@ -88,7 +88,7 @@ gantt
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 0 / 10 | ⏳ Later | — |
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 1 / 9 | ⏳ Later | — |
-| Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 0 / 21 | ⏳ Later | — |
+| Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 1 / 21 | ⏳ Later | — |
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 1 / 1 | ✅ Done | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 0 / 3 | ⏳ Later | — |
 | Roger’s held changes, after all waves | 23 Jan 2027 to 30 Jan 2027 (estimate) | — | ⏳ Later | — |
@@ -287,7 +287,7 @@ gantt
 
 ### Wave 33 · Held: data tables and cubes
 
-- **Data tables and cubes** (E1): 0 of 5 proved
+- **Data tables and cubes** (E1): 1 of 5 proved
 - **Connectors for text, CSV, Excel and SQLite files** (CN2): 0 of 5 proved
 - **Data formats: files as sources, content and parallel views** (DF1): 0 of 11 proved
 
@@ -299,4 +299,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`b8ee4f8`](https://github.com/rogerbucks/thoughtknot/commit/b8ee4f80e1d9ec55c729705ef427e151baac90c2) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`62140e5`](https://github.com/rogerbucks/thoughtknot/commit/62140e521c9b98699009c28482daf69b1862e050) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

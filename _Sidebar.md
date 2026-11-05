@@ -26,6 +26,7 @@
 - [Connectors design](Connectors-design)
 - [Copilot Cowork skill design](Copilot-Cowork-skill-design)
 - [Data formats design](Data-formats-design)
+- [Data tables design](Data-tables-design)
 - [Design review](Design-review)
 - [Drawings design](Drawings-design)
 - [Graph axioms design](Graph-axioms-design)
