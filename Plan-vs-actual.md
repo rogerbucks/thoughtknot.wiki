@@ -2,9 +2,9 @@
 
 When each wave was planned to finish, and when it did. The real dates make later plans better. A requirement counts as proved on the first day main held every test it names as written. The history on main starts on 9 Oct 2026, so work proved before then counts from that day.
 
-- **Waves finished:** 21 of 35 with requirements
-- **Average slip of a finished wave:** -27.6 days
-- **Rate now:** 26.00 a day, over the last seven days
+- **Waves finished:** 22 of 35 with requirements
+- **Average slip of a finished wave:** -28.9 days
+- **Rate now:** 26.57 a day, over the last seven days
 
 ## Waves
 
@@ -36,7 +36,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 | Wave 24 · Held: text to graph with AI | 22 Dec 2026 to 24 Dec 2026 (first plan to 6 Jun 2027) | 7 / 7 | 4 Nov 2026 | 4 Nov 2026 | 0.8.0 (4 Nov 2026) | 50 days early; 214 days early from the first plan |
 | Wave 25 · Held: project home page | 25 Dec 2026 to 26 Dec 2026 (first plan to 20 Jun 2027) | 2 / 2 | 18 Oct 2026 | 24 Oct 2026 | 0.8.0 (4 Nov 2026) | 63 days early; 239 days early from the first plan |
 | Wave 26 · Held: developer site | 27 Dec 2026 to 28 Dec 2026 (first plan to 4 Jul 2027) | 0 / 1 | — | — | — | — |
-| Wave 27 · Held: graphs in a GitHub repository | 29 Dec 2026 to 31 Dec 2026 (first plan to 18 Jul 2027) | 0 / 4 | — | — | — | — |
+| Wave 27 · Held: graphs in a GitHub repository | 29 Dec 2026 to 31 Dec 2026 (first plan to 18 Jul 2027) | 4 / 4 | 5 Nov 2026 | 5 Nov 2026 | — | 56 days early; 255 days early from the first plan |
 | Wave 28 · Held: Claude presents and decides in Claude Code | 1 Jan 2027 to 2 Jan 2027 (first plan to 1 Aug 2027) | 6 / 6 | 5 Nov 2026 | 5 Nov 2026 | — | 58 days early; 269 days early from the first plan |
 | Wave 29 · Held: graphs and decisions in Claude chat | 3 Jan 2027 to 4 Jan 2027 (first plan to 15 Aug 2027) | 5 / 5 | 5 Nov 2026 | 5 Nov 2026 | — | 60 days early; 283 days early from the first plan |
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (first plan to 29 Aug 2027) | 0 / 10 | — | — | — | — |
@@ -63,7 +63,6 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 21 · Held: whiteboard board and graph | 16 | 7 Nov 2026 | 2 M |
 | Wave 22 · Held: whiteboard brainstorming and working together | 11 | 8 Nov 2026 | 2 M |
 | Wave 26 · Held: developer site | 1 | 8 Nov 2026 | 1 S |
-| Wave 27 · Held: graphs in a GitHub repository | 4 | 8 Nov 2026 | 1 S |
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 10 | 8 Nov 2026 | 2 M |
 | Wave 31 · Held: AI rules in the graph spec that agree | 1 | 8 Nov 2026 | 1 S |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 8 | 8 Nov 2026 | 1 S, 1 M |
@@ -109,7 +108,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 2 Nov 2026 | 10 | 909 |
 | 3 Nov 2026 | 45 | 954 |
 | 4 Nov 2026 | 33 | 987 |
-| 5 Nov 2026 | 26 | 1013 |
+| 5 Nov 2026 | 30 | 1017 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`c37e31b`](https://github.com/rogerbucks/thoughtknot/commit/c37e31b23822932a7e09762a85da03c0eb22858b) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`a5a8e67`](https://github.com/rogerbucks/thoughtknot/commit/a5a8e67e2fe0da5612adb2d6c834fb173d747717) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
