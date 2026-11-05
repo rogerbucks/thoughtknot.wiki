@@ -38,7 +38,7 @@ gantt
   Wave 26 · Held  developer site :2026-12-27, 2026-12-28
   Wave 27 · Held  graphs in a GitHub repository :2026-12-29, 2026-12-31
   Wave 28 · Held  Claude presents and decides in Claude Code :done, 2027-01-01, 2027-01-02
-  Wave 29 · Held  graphs and decisions in Claude chat :2027-01-03, 2027-01-04
+  Wave 29 · Held  graphs and decisions in Claude chat :done, 2027-01-03, 2027-01-04
   Wave 30 · Held  the graph spec versioned and written down for other programs :2027-01-05, 2027-01-07
   Wave 31 · Held  AI rules in the graph spec that agree :2027-01-08, 2027-01-09
   Wave 32 · Held  a graph spec that reads easily  and its smaller gaps :2027-01-10, 2027-01-11
@@ -84,7 +84,7 @@ gantt
 | Wave 26 · Held: developer site | 27 Dec 2026 to 28 Dec 2026 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 27 · Held: graphs in a GitHub repository | 29 Dec 2026 to 31 Dec 2026 (estimate) | 0 / 4 | ⏳ Later | — |
 | Wave 28 · Held: Claude presents and decides in Claude Code | 1 Jan 2027 to 2 Jan 2027 (estimate) | 6 / 6 | ✅ Done | — |
-| Wave 29 · Held: graphs and decisions in Claude chat | 3 Jan 2027 to 4 Jan 2027 (estimate) | 0 / 5 | ⏳ Later | — |
+| Wave 29 · Held: graphs and decisions in Claude chat | 3 Jan 2027 to 4 Jan 2027 (estimate) | 5 / 5 | ✅ Done | — |
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 0 / 10 | ⏳ Later | — |
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 1 / 9 | ⏳ Later | — |
@@ -269,7 +269,7 @@ gantt
 
 ### Wave 29 · Held: graphs and decisions in Claude chat
 
-- **Graphs and decisions in Claude chat** (Y2): 0 of 5 proved
+- **Graphs and decisions in Claude chat** (Y2): 5 of 5 proved
 
 ### Wave 30 · Held: the graph spec versioned and written down for other programs
 
@@ -299,4 +299,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`cec2dd6`](https://github.com/rogerbucks/thoughtknot/commit/cec2dd6ac0c16c384e4269d65ce24cc4fe619f95) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`c37e31b`](https://github.com/rogerbucks/thoughtknot/commit/c37e31b23822932a7e09762a85da03c0eb22858b) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
