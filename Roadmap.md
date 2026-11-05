@@ -71,7 +71,7 @@ gantt
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 54 / 55 | ⏳ Later | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 52 / 76 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
-| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 20 / 21 | ⏳ Later | — |
+| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 21 / 22 | ⏳ Later | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 8 / 9 | ⏳ Later | — |
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
@@ -214,7 +214,7 @@ gantt
 
 ### Wave 16 · Held: rules and looks
 
-- **Rules and looks** (RL1): 10 of 10 proved
+- **Rules and looks** (RL1): 11 of 11 proved
 - **A picture for readers without ThoughtKnot** (RP1): 10 of 11 proved
 
 ### Wave 17 · Held: calculated values and the table view
@@ -299,4 +299,4 @@ gantt
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`7af0989`](https://github.com/rogerbucks/thoughtknot/commit/7af0989b09864085e2d797dc96853eb238f7420b) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`c4a2561`](https://github.com/rogerbucks/thoughtknot/commit/c4a256132094ee6921fee5a383fc6ccfadf1f541) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

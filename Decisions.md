@@ -4,6 +4,7 @@ Every question the project has answered, newest first.
 
 | | Question | Decision | Date |
 |---|---|---|---|
+| Q-23 | Can a person describe a highlight rule in words, using their own AI connection? | Yes. A box in the Highlight things form takes the words and asks the AI the person set up, after showing the exact request. The answer only fills the three steps; the person checks the live count and applies it, and an AI never applies a rule by itself. | 5 Nov 2026 |
 | Q-21 | The 2D and 3D views of a big graph look nothing like the mockups. What should a big graph look like? | A new big-graph view, as the mockups draw it: a big graph is laid out by its levels, each subject in its own room with its areas and topics inside, drawn as soft clouds with frosted name cards, dots far out and ribbon roads with their counts. Small graphs keep their view. 2D first, then 3D, each step checked by screenshots beside the mockup. | 4 Nov 2026 |
 | Q-22 | Panels are overlapping. Is there a way to resolve that for all future UX/UI updates? | Yes. Every card over the drawing claims a slot, and the level badge keeps clear of the corner cards. A test fails any new card that claims no slot, or shares one without saying how it keeps clear. | 4 Nov 2026 |
 | Q-20 | How should names and links read in a 2D drawing at any zoom? | Names scale with their things, never blown up; where they overlap, the things with the most links are named first and a bit larger. Hide labels too small to read is off by default. Each link stops at its things' outlines, aimed at their middles, never running over a thing. Every name is edged in a contrasting colour. In the force and ego views things are rounded cards with the name inside. On the globe things are cards by default, and balls once asked. | 2 Nov 2026 |
@@ -24,4 +25,4 @@ Every question the project has answered, newest first.
 | Q-16 | Where are the requirements edited: in a vault, or in this repository? | In this repository: requirements/editor-requirements.md is the one source, changed in a pull request like any file, and no vault holds them. Once graph notes can hold it, the graph moves into one. | 16 Oct 2026 |
 
 ---
-_Made from `requirements/editor-requirements.md` at [`7af0989`](https://github.com/rogerbucks/thoughtknot/commit/7af0989b09864085e2d797dc96853eb238f7420b) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`c4a2561`](https://github.com/rogerbucks/thoughtknot/commit/c4a256132094ee6921fee5a383fc6ccfadf1f541) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
