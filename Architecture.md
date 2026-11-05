@@ -81,13 +81,13 @@ flowchart TB
   display_shell["The display shell<br/><i>:Area</i> · 16 files"]
   display_editor["The text editor<br/><i>:Area</i> · 18 files"]
   display_graph_view["The graph view<br/><i>:Area</i> · 60 files"]
-  display_editing["Editing in place<br/><i>:Area</i> · 3 files"]
+  display_editing["Editing in place<br/><i>:Area</i> · 4 files"]
   display_massive["Huge-graph views<br/><i>:Area</i> · 12 files"]
   display_board["The whiteboard opened<br/><i>:Area</i> · 1 files"]
   display_sketch["Drawing on the graph<br/><i>:Area</i> · 2 files"]
   display_space["The space view<br/><i>:Area</i> · 12 files"]
   display_details["Details and quick info<br/><i>:Area</i> · 11 files"]
-  display_levels["Levels of detail<br/><i>:Area</i> · 12 files"]
+  display_levels["Levels of detail<br/><i>:Area</i> · 13 files"]
   display_untangle["Untangling<br/><i>:Area</i> · 6 files"]
   display_controls["On-screen controls<br/><i>:Area</i> · 9 files"]
   display_rules["Rules on the card<br/><i>:Area</i> · 5 files"]
@@ -104,7 +104,7 @@ flowchart TB
   display_export -->|2| display_shell
   display_graph_view -->|37| display_shell
   display_graph_view -->|2| display_images
-  display_levels -->|9| display_graph_view
+  display_levels -->|10| display_graph_view
   display_levels -->|2| display_shell
   display_controls -->|2| display_shell
   display_details -->|13| display_shell
@@ -114,14 +114,14 @@ flowchart TB
   display_details -->|2| display_untangle
   display_graph_view -->|1| display_links
   display_graph_view -->|10| display_levels
-  display_editing -->|4| display_shell
+  display_editing -->|5| display_shell
   display_editing -->|1| display_space
-  display_editing -->|6| display_graph_view
+  display_editing -->|9| display_graph_view
   display_editing -->|1| display_table
-  display_editing -->|1| display_levels
+  display_editing -->|2| display_levels
   display_untangle -->|1| display_controls
   display_graph_view -->|12| display_details
-  display_graph_view -->|1| display_editing
+  display_graph_view -->|2| display_editing
   display_graph_view -->|3| display_sketch
   display_graph_view -->|3| display_export
   display_graph_view -->|4| display_rules
@@ -158,19 +158,19 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 60 | 9645 | 62 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 60 | 9653 | 62 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 18 | 2186 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 16 | 1293 | 40 |
+| Levels of detail | Big items first, detail on zoom: the clouds that draw each level, their names, the level badge, the cloud card, calm hover and the undo of a move. | §68 | 13 | 1468 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 12 | 1106 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 12 | 2326 | 40 |
-| Levels of detail | Big items first, detail on zoom: the clouds that draw each level, their names, the level badge, the cloud card, calm hover and the undo of a move. | §68 | 12 | 1404 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 11 | 1804 | 40 |
 | On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 9 | 776 | 40 |
 | The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 7 | 830 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 6 | 976 | 40 |
 | Rules on the card | The marks and legend of the style graph's rules, the form that tries or saves a rule, and the intent shown over the drawing. | §56 | 5 | 728 | 40 |
+| Editing in place | The editor beside a selected thing: its name, adding, linking and deleting where things are drawn, and how each edit is written and undone. | §72 | 4 | 791 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
-| Editing in place | The editor beside a selected thing: its name, adding, linking and deleting where things are drawn, and how each edit is written and undone. | §72 | 3 | 656 | 40 |
 | Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 2 | 417 | 40 |
 | Links panel | The list of links and their marks and types. | §18 | 2 | 199 | 40 |
 | Export form | The export form and its types. | §16 | 2 | 237 | 40 |
@@ -558,7 +558,7 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7830 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 38 | 6308 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 36 | 3625 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 36 | 3627 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5208 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3336 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3676 | 40 |
