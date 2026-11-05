@@ -15,4 +15,4 @@ The figures every release is held to. A release that does worse on any of them f
 Measured on 9 Oct 2026.
 
 ---
-_Made from `quality/baseline.json` at [`b26fc40`](https://github.com/rogerbucks/thoughtknot/commit/b26fc40255330d3dfc063936044230448f8cffc2) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `quality/baseline.json` at [`6fbacff`](https://github.com/rogerbucks/thoughtknot/commit/6fbacff8c1b560a4ed3bfb90afd6df9e662cc382) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
