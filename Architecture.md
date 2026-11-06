@@ -248,7 +248,7 @@ flowchart TB
   core_editing["Editing the text<br/><i>:Area</i> · 16 files"]
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
   core_style["The style graph<br/><i>:Area</i> · 35 files"]
-  core_board["The whiteboard<br/><i>:Area</i> · 4 files"]
+  core_board["The whiteboard<br/><i>:Area</i> · 5 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 4 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 6 files"]
   core_views["Views and untangling<br/><i>:Area</i> · 22 files"]
@@ -305,9 +305,9 @@ flowchart TB
   core_reading -->|4| core_style
   core_layout -->|11| core_reading
   core_reading -->|10| core_words
+  core_board -->|6| core_words
   core_board -->|4| core_reading
   core_board -->|3| core_editing
-  core_board -->|5| core_words
   core_board -->|1| core_layout
   core_board -->|1| core_entry
   core_board -->|1| core_style
@@ -568,7 +568,7 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7835 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6622 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 39 | 3828 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 39 | 3831 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3336 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3684 | 40 |
@@ -592,10 +592,10 @@ flowchart TB
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 6 | 835 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 6 | 1283 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 508 | 40 |
+| The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 5 | 835 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
 | Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder, the graphs and things last opened, the notes' earlier versions. | §10 | 5 | 287 | 40 |
 | Notes on things | The `///` comment lines a thing or link owns, and the note they make. | §24 | 4 | 305 | 40 |
-| The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 4 | 744 | 40 |
 | Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. | §70 | 4 | 864 | 40 |
 | Properties and lists | Every property of a thing or link, shown inline or in the inspector, lists among them. | §14 | 4 | 913 | 40 |
 | Altitude | The altitude and topic index of a note, moving between altitudes, drafts at the bands next to a thing, and a transition that changes depth. | §32 | 4 | 231 | 40 |
