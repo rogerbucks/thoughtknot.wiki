@@ -26,7 +26,7 @@ gantt
   Wave 14 · Slice 9 web  corporate and iOS :2026-11-26, 2026-11-30
   section Held
   Wave 16 · Held  rules and looks :2026-12-03, 2026-12-04
-  Wave 17 · Held  calculated values and the table view :2026-12-05, 2026-12-07
+  Wave 17 · Held  calculated values and the table view :done, 2026-12-05, 2026-12-07
   Wave 18 · Held  intents and the pole view :done, 2026-12-08, 2026-12-09
   Wave 19 · Held  AI suggestions for categories and intents :done, 2026-12-10, 2026-12-10
   Wave 20 · Held  discovery in large graphs :done, 2026-12-11, 2026-12-12
@@ -70,14 +70,14 @@ gantt
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 54 / 55 | ⏳ Later | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 56 / 79 | ⏳ Later | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 58 / 79 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 21 / 22 | ⏳ Later | — |
-| Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 8 / 9 | ⏳ Later | — |
+| Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
 | Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 (estimate) | 10 / 10 | ✅ Done | — |
-| Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (estimate) | 4 / 18 | ⏳ Later | — |
+| Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (estimate) | 5 / 18 | ⏳ Later | — |
 | Wave 22 · Held: whiteboard brainstorming and working together | 18 Dec 2026 to 19 Dec 2026 (estimate) | 0 / 11 | ⏳ Later | — |
 | Wave 23 · Held: Copilot Cowork skill | 20 Dec 2026 to 21 Dec 2026 (estimate) | 7 / 7 | ✅ Done | — |
 | Wave 24 · Held: text to graph with AI | 22 Dec 2026 to 24 Dec 2026 (estimate) | 7 / 7 | ✅ Done | — |
@@ -207,7 +207,7 @@ gantt
 - **iOS app** (W32): 0 of 3 proved
 - **Security response protocol** (SR1): 5 of 5 proved
 - **Live layout: the loop, the glide and the six layers** (LE2): 6 of 7 proved
-- **Projections: all on** (PJ1): 7 of 12 proved
+- **Projections: all on** (PJ1): 9 of 12 proved
 - **View presets by need: saved, safe and portable** (VP1): 8 of 11 proved
 - **Exploring from one thing: mind maps in every view** (MM1): 8 of 19 proved
 - **Editing in every view** (ED1): 14 of 14 proved
@@ -221,7 +221,7 @@ gantt
 
 ### Wave 17 · Held: calculated values and the table view
 
-- **Calculated values and the table view** (CV1): 8 of 9 proved
+- **Calculated values and the table view** (CV1): 9 of 9 proved
 
 ### Wave 18 · Held: intents and the pole view
 
@@ -237,7 +237,7 @@ gantt
 
 ### Wave 21 · Held: whiteboard board and graph
 
-- **Whiteboard: the board** (B1): 4 of 10 proved
+- **Whiteboard: the board** (B1): 5 of 10 proved
 - **Whiteboard: board and graph** (B2): 0 of 8 proved
 
 ### Wave 22 · Held: whiteboard brainstorming and working together
@@ -305,4 +305,4 @@ gantt
 
 - **Rendering rebuilt to a spec** (RR1): 6 of 14 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`f824e2a`](https://github.com/rogerbucks/thoughtknot/commit/f824e2a771d802f9dd85d7d3e1448eda9b08fd91) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`589fab3`](https://github.com/rogerbucks/thoughtknot/commit/589fab3c57901adf6c35bffa22d11b1300564e49) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
