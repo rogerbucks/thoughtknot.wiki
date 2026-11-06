@@ -81,4 +81,4 @@ A graph can name one in its first line, such as `// graph: reader · schema deci
 | `intent@1` | The standard schema for an intent: what a person is trying to reach, and the things that support or contradict it. |
 
 ---
-_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`d02e30e`](https://github.com/rogerbucks/thoughtknot/commit/d02e30e9a89cd9664087bfc3c8890820db2a9f63) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`ed55dbc`](https://github.com/rogerbucks/thoughtknot/commit/ed55dbcc57c192430fca2d97350c008ada41c848) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
