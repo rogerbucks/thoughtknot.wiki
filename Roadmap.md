@@ -43,7 +43,7 @@ gantt
   Wave 31 · Held  AI rules in the graph spec that agree :2027-01-08, 2027-01-09
   Wave 32 · Held  a graph spec that reads easily  and its smaller gaps :2027-01-10, 2027-01-11
   Wave 33 · Held  data tables and cubes :2027-01-12, 2027-01-14
-  Wave 34 · Held  massive graphs read in parts :done, 2027-01-15, 2027-01-18
+  Wave 34 · Held  massive graphs read in parts :2027-01-15, 2027-01-18
   Wave 35 · Held  storage of your choice :2027-01-19, 2027-01-22
   Roger’s held changes  after all waves :2027-01-23, 2027-01-30
   section Releases
@@ -89,7 +89,7 @@ gantt
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 1 / 9 | ⏳ Later | — |
 | Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 3 / 21 | ⏳ Later | — |
-| Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 1 / 1 | ✅ Done | — |
+| Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 1 / 6 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 0 / 3 | ⏳ Later | — |
 | Roger’s held changes, after all waves | 23 Jan 2027 to 30 Jan 2027 (estimate) | — | ⏳ Later | — |
 
@@ -293,10 +293,10 @@ gantt
 
 ### Wave 34 · Held: massive graphs read in parts
 
-- **Massive graphs read in parts** (Z2): 1 of 1 proved
+- **Massive graphs read in parts** (Z2): 1 of 6 proved
 
 ### Wave 35 · Held: storage of your choice
 
 - **Storage of your choice** (ST1): 0 of 3 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`7859dd2`](https://github.com/rogerbucks/thoughtknot/commit/7859dd22c1fa54469c6fa04c6f534788828f46af) on 5 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`5c57a2a`](https://github.com/rogerbucks/thoughtknot/commit/5c57a2a79b0b2b224451f89b5330b824385f1034) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
