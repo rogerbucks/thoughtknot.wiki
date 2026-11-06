@@ -283,6 +283,7 @@ flowchart TB
   core_tools["Build and command line<br/><i>:Area</i> · 2 files"]
   core_hosts["Host helpers<br/><i>:Area</i> · 5 files"]
   core_view_types["View types<br/><i>:Area</i> · 25 files"]
+  core_render["The rendering rebuild<br/><i>:Area</i> · 6 files"]
   core_tools -->|2| core_reading
   core_tools -->|1| core_layout
   core_drawing_trust -->|1| core_first_run
@@ -503,6 +504,8 @@ flowchart TB
   core_export -->|1| core_proposals
   core_export -->|1| core_problems
   core_export -->|1| core_massive
+  core_render -->|2| core_style
+  core_render -->|1| core_diagram_types
   core_style -->|6| core_editing
   core_discover -->|1| core_lenses
   core_style -->|8| core_views
@@ -586,6 +589,7 @@ flowchart TB
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 6 | 835 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 6 | 1283 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 508 | 40 |
+| The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 6 | 739 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
 | Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder, the graphs and things last opened, the notes' earlier versions. | §10 | 5 | 283 | 40 |
 | Notes on things | The `///` comment lines a thing or link owns, and the note they make. | §24 | 4 | 305 | 40 |
