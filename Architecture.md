@@ -259,7 +259,7 @@ flowchart TB
   core_links_images["Links and images<br/><i>:Area</i> · 8 files"]
   core_ai["Sending to an AI<br/><i>:Area</i> · 16 files"]
   core_steps["Steps, sources and import<br/><i>:Area</i> · 7 files"]
-  core_settings["Settings<br/><i>:Area</i> · 10 files"]
+  core_settings["Settings<br/><i>:Area</i> · 11 files"]
   core_mesh["The graph mesh<br/><i>:Area</i> · 9 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 17 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 14 files"]
@@ -402,7 +402,7 @@ flowchart TB
   core_links_images -->|1| core_steps
   core_links_images -->|1| core_entry
   core_entry -->|2| core_lenses
-  core_entry -->|7| core_settings
+  core_entry -->|8| core_settings
   core_entry -->|16| core_style
   core_entry -->|1| core_export_code
   core_entry -->|14| core_export
@@ -498,6 +498,7 @@ flowchart TB
   core_style -->|2| core_plugins
   core_style -->|1| core_view_types
   core_paths -->|1| core_proposals
+  core_settings -->|6| core_words
   core_process -->|1| core_runs
   core_proposals -->|1| core_problems
   core_proposals -->|1| core_export
@@ -515,7 +516,6 @@ flowchart TB
   core_words -->|2| core_settings
   core_settings -->|1| core_layout
   core_settings -->|2| core_ai
-  core_settings -->|5| core_words
   core_sketch -->|6| core_reading
   core_sketch -->|4| core_layout
   core_sketch -->|4| core_plugins
@@ -581,9 +581,9 @@ flowchart TB
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 14 | 2208 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2218 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 12 | 1579 | 40 |
+| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 11 | 1385 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1118 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 10 | 950 | 40 |
-| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 10 | 1241 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 10 | 951 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 9 | 1219 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 8 | 1065 | 40 |
@@ -662,9 +662,9 @@ Areas that import each other, which a split would have to untangle:
 - Links and images ↔ The style graph
 - Plug-ins ↔ The style graph
 - Plug-ins ↔ Steps, sources and import
+- Settings ↔ Words and languages
 - Exports ↔ Proposals
 - The style graph ↔ Views and untangling
-- Settings ↔ Words and languages
 
 ### Sync between devices (`packages/sync`)
 
