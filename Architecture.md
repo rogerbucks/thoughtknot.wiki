@@ -159,8 +159,8 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 60 | 9711 | 62 |
-| The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2228 | 40 |
-| The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 16 | 1293 | 40 |
+| The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2231 | 40 |
+| The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 16 | 1302 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 14 | 2566 | 40 |
 | Levels of detail | Big items first, detail on zoom: the clouds that draw each level, their names, the level badge, the cloud card, calm hover and the undo of a move. | §68 | 13 | 1491 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 12 | 1108 | 40 |
@@ -353,7 +353,7 @@ flowchart TB
   core_style -->|8| core_massive
   core_style -->|10| core_diagram_types
   core_style -->|23| core_words
-  core_massive -->|26| core_layout
+  core_massive -->|27| core_layout
   core_views -->|19| core_reading
   core_views -->|10| core_layout
   core_views -->|15| core_words
@@ -564,23 +564,23 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7827 | 41 |
-| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6615 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 39 | 3805 | 40 |
+| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7835 | 41 |
+| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6622 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 39 | 3807 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3336 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3684 | 40 |
-| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3283 | 40 |
+| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 21 | 3288 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 17 | 2334 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 17 | 2364 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2438 | 40 |
-| Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 16 | 2243 | 40 |
+| Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 16 | 2311 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 14 | 2208 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1118 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 10 | 1814 | 40 |
 | The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 9 | 936 | 40 |
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 9 | 1181 | 40 |
-| The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 9 | 1193 | 40 |
+| The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 9 | 1219 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
@@ -591,7 +591,7 @@ flowchart TB
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 508 | 40 |
 | The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 6 | 739 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
-| Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder, the graphs and things last opened, the notes' earlier versions. | §10 | 5 | 283 | 40 |
+| Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder, the graphs and things last opened, the notes' earlier versions. | §10 | 5 | 287 | 40 |
 | Notes on things | The `///` comment lines a thing or link owns, and the note they make. | §24 | 4 | 305 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 4 | 709 | 40 |
 | Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. | §70 | 4 | 864 | 40 |

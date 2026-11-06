@@ -90,7 +90,7 @@ gantt
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 1 / 9 | ⏳ Later | — |
 | Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 3 / 21 | ⏳ Later | — |
-| Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 3 / 6 | ⏳ Later | — |
+| Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 5 / 6 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 0 / 3 | ⏳ Later | — |
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 5 / 14 | ⏳ Later | — |
 | Roger’s held changes, after all waves | 30 Jan 2027 to 6 Feb 2027 (estimate) | — | ⏳ Later | — |
@@ -295,7 +295,7 @@ gantt
 
 ### Wave 34 · Held: massive graphs read in parts
 
-- **Massive graphs read in parts** (Z2): 3 of 6 proved
+- **Massive graphs read in parts** (Z2): 5 of 6 proved
 
 ### Wave 35 · Held: storage of your choice
 
@@ -305,4 +305,4 @@ gantt
 
 - **Rendering rebuilt to a spec** (RR1): 5 of 14 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`52b629e`](https://github.com/rogerbucks/thoughtknot/commit/52b629eb6349697b25ab003f4175f48a7bdb19dd) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`f57d3fd`](https://github.com/rogerbucks/thoughtknot/commit/f57d3fdc3557687f6df3bf4a40f2a465e6fc1061) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
