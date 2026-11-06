@@ -196,6 +196,7 @@ itself, so it is always complete.
 | **Lay out with ThoughtKnot** | Whether ThoughtKnot lays graphs out itself, the default. Off lays them out with Graphviz, as before. | On, Off |
 | **Lanes by kind** | Whether kinds that link in order each get a lane, or a plane in space; a graph’s View menu can change it. | On, Off |
 | **Draw notes as callouts** | Whether each note written above a thing or link is drawn on the drawing as a callout, joined to its thing by a dashed line. Off unless you turn it on; a note always shows in its thing’s details. | On, Off |
+| **New rendering (preview)** | Draws graphs that have subjects and areas with the new rendering: clouds, roads and names, one level per scroll step. It is a preview and may change. | Off, On |
 | **Mini-map** | A small copy of the whole drawing with the part in view outlined; tap or drag it to move the view. Shown never, only when the drawing is bigger than its view, or always. | Off, When the drawing does not fit, Always |
 | **Keep the details open** | Whether the details panel stays open beside the drawing, or below it where the card is narrow. While nothing is chosen, it shows a summary of the graph. Off unless you turn it on. | On, Off |
 | **Tallest drawing in a note** | How much of the window a drawing in a note may take. A taller one is fitted inside, so the rest of the note stays in reach. | Half the window, Three quarters of the window, No limit |
