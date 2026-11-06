@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 23 of 36 with requirements
 - **Average slip of a finished wave:** -29.4 days
-- **Rate now:** 27.71 a day, over the last seven days
+- **Rate now:** 27.86 a day, over the last seven days
 
 ## Waves
 
@@ -41,7 +41,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 | Wave 29 · Held: graphs and decisions in Claude chat | 3 Jan 2027 to 4 Jan 2027 (first plan to 15 Aug 2027) | 5 / 5 | 5 Nov 2026 | 5 Nov 2026 | — | 60 days early; 283 days early from the first plan |
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (first plan to 29 Aug 2027) | 9 / 10 | 5 Nov 2026 | — | — | — |
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (first plan to 12 Sept 2027) | 0 / 1 | — | — | — | — |
-| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (first plan to 26 Sept 2027) | 4 / 9 | 20 Oct 2026 | — | — | — |
+| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (first plan to 26 Sept 2027) | 5 / 9 | 20 Oct 2026 | — | — | — |
 | Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (first plan to 10 Oct 2027) | 3 / 21 | 5 Nov 2026 | — | — | — |
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (first plan to 8 Jan 2027) | 5 / 6 | 23 Oct 2026 | — | — | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (first plan to 12 Jan 2027) | 3 / 3 | 6 Nov 2026 | 6 Nov 2026 | — | 77 days early; 67 days early from the first plan |
@@ -65,7 +65,7 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 22 · Held: whiteboard brainstorming and working together | 11 | 8 Nov 2026 | 2 M |
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 1 | 8 Nov 2026 | 2 M |
 | Wave 31 · Held: AI rules in the graph spec that agree | 1 | 9 Nov 2026 | 1 S |
-| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 5 | 9 Nov 2026 | 1 S, 1 M |
+| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 4 | 9 Nov 2026 | 1 S, 1 M |
 | Wave 33 · Held: data tables and cubes | 18 | 9 Nov 2026 | 3 M |
 | Wave 34 · Held: massive graphs read in parts | 1 | 9 Nov 2026 | 1 M |
 | Wave 36 · Held: rendering rebuilt to a spec | 8 | 10 Nov 2026 | 1 L |
@@ -110,7 +110,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 3 Nov 2026 | 45 | 954 |
 | 4 Nov 2026 | 33 | 987 |
 | 5 Nov 2026 | 35 | 1022 |
-| 6 Nov 2026 | 21 | 1043 |
+| 6 Nov 2026 | 22 | 1044 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`96f7dc2`](https://github.com/rogerbucks/thoughtknot/commit/96f7dc2330383d75dd63c99b42cedb84916dbcbd) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`8ee9436`](https://github.com/rogerbucks/thoughtknot/commit/8ee94364726e3a9c242ff5b224a23743c0f2039e) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
