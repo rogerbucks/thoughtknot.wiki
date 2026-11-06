@@ -79,7 +79,7 @@ table: a split would have to untangle them first.
 ```mermaid
 flowchart TB
   display_shell["The display shell<br/><i>:Area</i> · 16 files"]
-  display_editor["The text editor<br/><i>:Area</i> · 18 files"]
+  display_editor["The text editor<br/><i>:Area</i> · 19 files"]
   display_graph_view["The graph view<br/><i>:Area</i> · 60 files"]
   display_editing["Editing in place<br/><i>:Area</i> · 4 files"]
   display_massive["Huge-graph views<br/><i>:Area</i> · 12 files"]
@@ -159,7 +159,7 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 60 | 9711 | 62 |
-| The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 18 | 2187 | 40 |
+| The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2228 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 16 | 1293 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 14 | 2566 | 40 |
 | Levels of detail | Big items first, detail on zoom: the clouds that draw each level, their names, the level badge, the cloud card, calm hover and the undo of a move. | §68 | 13 | 1491 | 40 |
@@ -260,7 +260,7 @@ flowchart TB
   core_ai["Sending to an AI<br/><i>:Area</i> · 16 files"]
   core_steps["Steps, sources and import<br/><i>:Area</i> · 7 files"]
   core_settings["Settings<br/><i>:Area</i> · 9 files"]
-  core_mesh["The graph mesh<br/><i>:Area</i> · 8 files"]
+  core_mesh["The graph mesh<br/><i>:Area</i> · 9 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 17 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 10 files"]
   core_massive["Huge graphs<br/><i>:Area</i> · 40 files"]
@@ -366,7 +366,7 @@ flowchart TB
   core_reading -->|2| core_editing
   core_massive -->|1| core_views
   core_massive -->|15| core_reading
-  core_massive -->|4| core_mesh
+  core_massive -->|5| core_mesh
   core_views -->|3| core_massive
   core_views -->|13| core_style
   core_export_code -->|1| core_proposals
@@ -465,7 +465,7 @@ flowchart TB
   core_mesh -->|1| core_storage
   core_mesh -->|1| core_temporal
   core_mesh -->|4| core_massive
-  core_mesh -->|3| core_ai
+  core_mesh -->|4| core_ai
   core_mesh -->|1| core_layout
   core_notes -->|8| core_reading
   core_notes -->|1| core_properties
@@ -562,7 +562,7 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7827 | 41 |
-| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6562 | 40 |
+| Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6615 | 40 |
 | Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 39 | 3805 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3336 | 40 |
@@ -577,8 +577,8 @@ flowchart TB
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 10 | 1814 | 40 |
 | The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 9 | 936 | 40 |
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 9 | 1181 | 40 |
+| The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 9 | 1193 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
-| The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 8 | 1087 | 40 |
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1217 | 40 |
