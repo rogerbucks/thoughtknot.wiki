@@ -305,4 +305,4 @@ gantt
 
 - **Rendering rebuilt to a spec** (RR1): 6 of 14 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`0af4db7`](https://github.com/rogerbucks/thoughtknot/commit/0af4db7102d6c7809843b466bb1d2c40b6d8f4e3) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`c2cb730`](https://github.com/rogerbucks/thoughtknot/commit/c2cb730e0be826bfed4e341a55df3b64eacbc96f) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
