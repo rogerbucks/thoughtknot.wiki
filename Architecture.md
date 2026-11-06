@@ -265,7 +265,7 @@ flowchart TB
   core_storage["Storage and changes<br/><i>:Area</i> · 14 files"]
   core_massive["Huge graphs<br/><i>:Area</i> · 40 files"]
   core_words["Words and languages<br/><i>:Area</i> · 11 files"]
-  core_word_catalogues["Word catalogues<br/><i>:Area</i> · 39 files"]
+  core_word_catalogues["Word catalogues<br/><i>:Area</i> · 40 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
   core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
   core_connectors["Connectors<br/><i>:Area</i> · 7 files"]
@@ -568,7 +568,7 @@ flowchart TB
 | --- | --- | --- | ---: | ---: | ---: |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7835 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6622 | 40 |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 39 | 3831 | 40 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 40 | 3854 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3336 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3684 | 40 |
