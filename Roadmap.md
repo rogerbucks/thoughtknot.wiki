@@ -45,7 +45,8 @@ gantt
   Wave 33 · Held  data tables and cubes :2027-01-12, 2027-01-14
   Wave 34 · Held  massive graphs read in parts :2027-01-15, 2027-01-18
   Wave 35 · Held  storage of your choice :2027-01-19, 2027-01-22
-  Roger’s held changes  after all waves :2027-01-23, 2027-01-30
+  Wave 36 · Held  rendering rebuilt to a spec :2027-01-23, 2027-01-29
+  Roger’s held changes  after all waves :2027-01-30, 2027-02-06
   section Releases
   0.4.3 :milestone, 2026-10-13, 0d
   0.5.0 :milestone, 2026-10-16, 0d
@@ -91,7 +92,8 @@ gantt
 | Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 3 / 21 | ⏳ Later | — |
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 1 / 6 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 0 / 3 | ⏳ Later | — |
-| Roger’s held changes, after all waves | 23 Jan 2027 to 30 Jan 2027 (estimate) | — | ⏳ Later | — |
+| Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 1 / 10 | ⏳ Later | — |
+| Roger’s held changes, after all waves | 30 Jan 2027 to 6 Feb 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
 
@@ -298,5 +300,9 @@ gantt
 ### Wave 35 · Held: storage of your choice
 
 - **Storage of your choice** (ST1): 0 of 3 proved
+
+### Wave 36 · Held: rendering rebuilt to a spec
+
+- **Rendering rebuilt to a spec** (RR1): 1 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`5c57a2a`](https://github.com/rogerbucks/thoughtknot/commit/5c57a2a79b0b2b224451f89b5330b824385f1034) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`1492796`](https://github.com/rogerbucks/thoughtknot/commit/1492796e3556694f2ee39f522b740db68e91b218) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

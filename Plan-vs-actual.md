@@ -2,9 +2,9 @@
 
 When each wave was planned to finish, and when it did. The real dates make later plans better. A requirement counts as proved on the first day main held every test it names as written. The history on main starts on 9 Oct 2026, so work proved before then counts from that day.
 
-- **Waves finished:** 21 of 35 with requirements
+- **Waves finished:** 21 of 36 with requirements
 - **Average slip of a finished wave:** -26.1 days
-- **Rate now:** 24.71 a day, over the last seven days
+- **Rate now:** 24.86 a day, over the last seven days
 
 ## Waves
 
@@ -45,7 +45,8 @@ When each wave was planned to finish, and when it did. The real dates make later
 | Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (first plan to 10 Oct 2027) | 3 / 21 | 5 Nov 2026 | — | — | — |
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (first plan to 8 Jan 2027) | 1 / 6 | 23 Oct 2026 | — | — | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (first plan to 12 Jan 2027) | 0 / 3 | — | — | — | — |
-| Roger’s held changes, after all waves | 23 Jan 2027 to 30 Jan 2027 (first plan to 24 Oct 2027) | — | — | — | — | — |
+| Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 | 1 / 10 | 6 Nov 2026 | — | — | — |
+| Roger’s held changes, after all waves | 30 Jan 2027 to 6 Feb 2027 (first plan to 30 Jan 2027) | — | — | — | — | — |
 
 A release is the first stable one published on or after the wave's last proved day. Slip is the days from the planned end to the last proved day. A wave planned again shows its first planned end too, so the first estimate is judged as well as the latest.
 
@@ -69,6 +70,7 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 33 · Held: data tables and cubes | 18 | 10 Nov 2026 | 3 M |
 | Wave 34 · Held: massive graphs read in parts | 5 | 10 Nov 2026 | 1 M |
 | Wave 35 · Held: storage of your choice | 3 | 10 Nov 2026 | 1 M |
+| Wave 36 · Held: rendering rebuilt to a spec | 9 | 11 Nov 2026 | 1 L |
 
 ## Capacity each week
 
@@ -110,6 +112,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 3 Nov 2026 | 45 | 954 |
 | 4 Nov 2026 | 33 | 987 |
 | 5 Nov 2026 | 35 | 1022 |
+| 6 Nov 2026 | 1 | 1023 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`5c57a2a`](https://github.com/rogerbucks/thoughtknot/commit/5c57a2a79b0b2b224451f89b5330b824385f1034) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`1492796`](https://github.com/rogerbucks/thoughtknot/commit/1492796e3556694f2ee39f522b740db68e91b218) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
