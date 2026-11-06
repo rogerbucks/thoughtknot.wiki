@@ -158,7 +158,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 61 | 9994 | 62 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 61 | 9996 | 62 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2231 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 16 | 1302 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 14 | 2566 | 40 |
@@ -262,7 +262,7 @@ flowchart TB
   core_settings["Settings<br/><i>:Area</i> · 9 files"]
   core_mesh["The graph mesh<br/><i>:Area</i> · 9 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 17 files"]
-  core_storage["Storage and changes<br/><i>:Area</i> · 10 files"]
+  core_storage["Storage and changes<br/><i>:Area</i> · 14 files"]
   core_massive["Huge graphs<br/><i>:Area</i> · 40 files"]
   core_words["Words and languages<br/><i>:Area</i> · 11 files"]
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 39 files"]
@@ -408,6 +408,7 @@ flowchart TB
   core_entry -->|1| core_permissions
   core_entry -->|15| core_views
   core_entry -->|11| core_editing
+  core_entry -->|11| core_storage
   core_mesh -->|1| core_editing
   core_mesh -->|9| core_reading
   core_plugins -->|12| core_layout
@@ -416,7 +417,6 @@ flowchart TB
   core_plugins -->|2| core_view_types
   core_mesh -->|3| core_process
   core_mesh -->|4| core_runs
-  core_entry -->|10| core_storage
   core_entry -->|14| core_ai
   core_entry -->|5| core_paths
   core_entry -->|9| core_proposals
@@ -577,9 +577,9 @@ flowchart TB
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2438 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 16 | 2311 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 14 | 2208 | 40 |
+| Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2218 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1118 | 40 |
-| Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 10 | 1814 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 9 | 936 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 9 | 937 | 40 |
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 9 | 1195 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 9 | 1219 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
@@ -634,8 +634,8 @@ Areas that import each other, which a split would have to untangle:
 - Layout ↔ View types
 - The entry point ↔ Exports
 - The entry point ↔ Views and untangling
-- Plug-ins ↔ View types
 - The entry point ↔ Storage and changes
+- Plug-ins ↔ View types
 - The entry point ↔ Paths and motion
 - The entry point ↔ Reading and drawing a note
 - The entry point ↔ Layout
