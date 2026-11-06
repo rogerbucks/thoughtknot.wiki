@@ -2,9 +2,9 @@
 
 When each wave was planned to finish, and when it did. The real dates make later plans better. A requirement counts as proved on the first day main held every test it names as written. The history on main starts on 9 Oct 2026, so work proved before then counts from that day.
 
-- **Waves finished:** 25 of 36 with requirements
-- **Average slip of a finished wave:** -29.4 days
-- **Rate now:** 30.57 a day, over the last seven days
+- **Waves finished:** 26 of 36 with requirements
+- **Average slip of a finished wave:** -30.0 days
+- **Rate now:** 30.71 a day, over the last seven days
 
 ## Waves
 
@@ -31,7 +31,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 | 5 / 5 | 3 Nov 2026 | 3 Nov 2026 | 0.8.0 (4 Nov 2026) | 37 days early |
 | Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 | 10 / 10 | 3 Nov 2026 | 3 Nov 2026 | 0.8.0 (4 Nov 2026) | 39 days early |
 | Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (first plan to 25 Apr 2027) | 5 / 18 | 3 Nov 2026 | — | — | — |
-| Wave 22 · Held: whiteboard brainstorming and working together | 18 Dec 2026 to 19 Dec 2026 (first plan to 9 May 2027) | 10 / 11 | 6 Nov 2026 | — | — | — |
+| Wave 22 · Held: whiteboard brainstorming and working together | 18 Dec 2026 to 19 Dec 2026 (first plan to 9 May 2027) | 11 / 11 | 6 Nov 2026 | 6 Nov 2026 | — | 43 days early; 184 days early from the first plan |
 | Wave 23 · Held: Copilot Cowork skill | 20 Dec 2026 to 21 Dec 2026 (first plan to 23 May 2027) | 7 / 7 | 3 Nov 2026 | 3 Nov 2026 | 0.8.0 (4 Nov 2026) | 48 days early; 201 days early from the first plan |
 | Wave 24 · Held: text to graph with AI | 22 Dec 2026 to 24 Dec 2026 (first plan to 6 Jun 2027) | 7 / 7 | 4 Nov 2026 | 4 Nov 2026 | 0.8.0 (4 Nov 2026) | 50 days early; 214 days early from the first plan |
 | Wave 25 · Held: project home page | 25 Dec 2026 to 26 Dec 2026 (first plan to 20 Jun 2027) | 2 / 2 | 18 Oct 2026 | 24 Oct 2026 | 0.8.0 (4 Nov 2026) | 63 days early; 239 days early from the first plan |
@@ -60,7 +60,6 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 13 · Slice 9 store, sync and network | 1 | 7 Nov 2026 | 5 M, 3 L |
 | Wave 14 · Slice 9 web, corporate and iOS | 21 | 7 Nov 2026 | 1 S, 3 M, 4 L |
 | Wave 21 · Held: whiteboard board and graph | 13 | 8 Nov 2026 | 2 M |
-| Wave 22 · Held: whiteboard brainstorming and working together | 1 | 8 Nov 2026 | 2 M |
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 1 | 8 Nov 2026 | 2 M |
 | Wave 31 · Held: AI rules in the graph spec that agree | 1 | 8 Nov 2026 | 1 S |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 2 | 8 Nov 2026 | 1 S, 1 M |
@@ -108,7 +107,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 3 Nov 2026 | 45 | 954 |
 | 4 Nov 2026 | 33 | 987 |
 | 5 Nov 2026 | 35 | 1022 |
-| 6 Nov 2026 | 41 | 1063 |
+| 6 Nov 2026 | 42 | 1064 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`8ab2441`](https://github.com/rogerbucks/thoughtknot/commit/8ab2441cae1642008a1031fb0ff4bdf19677ea40) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`900da13`](https://github.com/rogerbucks/thoughtknot/commit/900da1378a302ddb7b12248da5b00aebd3a8e1dd) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

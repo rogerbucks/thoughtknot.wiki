@@ -241,7 +241,7 @@ flowchart TB
 
 ```mermaid
 flowchart TB
-  core_entry["The entry point<br/><i>:Area</i> · 10 files"]
+  core_entry["The entry point<br/><i>:Area</i> · 11 files"]
   core_reading["Reading and drawing a note<br/><i>:Area</i> · 21 files"]
   core_problems["Problems and fixes<br/><i>:Area</i> · 7 files"]
   core_layout["Layout<br/><i>:Area</i> · 41 files"]
@@ -402,6 +402,7 @@ flowchart TB
   core_links_images -->|6| core_words
   core_links_images -->|1| core_steps
   core_links_images -->|1| core_entry
+  core_entry -->|2| core_board
   core_entry -->|2| core_lenses
   core_entry -->|8| core_settings
   core_entry -->|16| core_style
@@ -578,13 +579,13 @@ flowchart TB
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 17 | 2334 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 17 | 2364 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2438 | 40 |
-| The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 16 | 1977 | 40 |
+| The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 16 | 1980 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 16 | 2311 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 14 | 2208 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2218 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 11 | 960 | 40 |
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 11 | 1395 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1118 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 10 | 951 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 9 | 1219 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 8 | 1065 | 40 |
@@ -622,6 +623,7 @@ Areas that import each other, which a split would have to untangle:
 - Reading and drawing a note ↔ The style graph
 - Layout ↔ Reading and drawing a note
 - Reading and drawing a note ↔ Words and languages
+- The whiteboard ↔ The entry point
 - Editing the text ↔ The style graph
 - Problems and fixes ↔ Reading and drawing a note
 - Diagram types ↔ Layout
@@ -671,12 +673,12 @@ Areas that import each other, which a split would have to untangle:
 
 ```mermaid
 flowchart TB
-  sync_stack["Sync: the five layers<br/><i>:Area</i> · 13 files"]
+  sync_stack["Sync: the five layers<br/><i>:Area</i> · 14 files"]
 ```
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Sync: the five layers | Notes as Automerge text, sealed at rest and on the wire, checked by the engine before they replicate, read by a projection, and one interface for every editor. | §40 | 13 | 1168 | 40 |
+| Sync: the five layers | Notes as Automerge text, sealed at rest and on the wire, checked by the engine before they replicate, read by a projection, and one interface for every editor. | §40 | 14 | 1216 | 40 |
 
 ### The web layer (`packages/web`)
 
