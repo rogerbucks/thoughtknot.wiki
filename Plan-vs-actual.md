@@ -113,4 +113,4 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 6 Nov 2026 | 22 | 1044 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`8ee9436`](https://github.com/rogerbucks/thoughtknot/commit/8ee94364726e3a9c242ff5b224a23743c0f2039e) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`47c7a6b`](https://github.com/rogerbucks/thoughtknot/commit/47c7a6b1f057b2e3e215d7d34fe9bc3b3c4339ae) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
