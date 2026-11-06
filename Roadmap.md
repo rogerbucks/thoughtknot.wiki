@@ -88,7 +88,7 @@ gantt
 | Wave 29 · Held: graphs and decisions in Claude chat | 3 Jan 2027 to 4 Jan 2027 (estimate) | 5 / 5 | ✅ Done | — |
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 9 / 10 | ⏳ Later | — |
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 0 / 1 | ⏳ Later | — |
-| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 2 / 9 | ⏳ Later | — |
+| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 3 / 9 | ⏳ Later | — |
 | Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 3 / 21 | ⏳ Later | — |
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 5 / 6 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 0 / 3 | ⏳ Later | — |
@@ -284,7 +284,7 @@ gantt
 
 ### Wave 32 · Held: a graph spec that reads easily, and its smaller gaps
 
-- **A graph spec that reads easily** (GS6): 1 of 4 proved
+- **A graph spec that reads easily** (GS6): 2 of 4 proved
 - **Smaller graph-spec gaps** (GS7): 1 of 5 proved
 
 ### Wave 33 · Held: data tables and cubes
@@ -305,4 +305,4 @@ gantt
 
 - **Rendering rebuilt to a spec** (RR1): 5 of 14 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`841f1fd`](https://github.com/rogerbucks/thoughtknot/commit/841f1fd748d05e4e2697fc4c63cf254916c29a1b) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`e0522e6`](https://github.com/rogerbucks/thoughtknot/commit/e0522e6f34ce765f306678064ec82cd3747c83de) on 6 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
