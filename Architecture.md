@@ -259,7 +259,7 @@ flowchart TB
   core_links_images["Links and images<br/><i>:Area</i> · 8 files"]
   core_ai["Sending to an AI<br/><i>:Area</i> · 16 files"]
   core_steps["Steps, sources and import<br/><i>:Area</i> · 7 files"]
-  core_settings["Settings<br/><i>:Area</i> · 11 files"]
+  core_settings["Settings<br/><i>:Area</i> · 12 files"]
   core_mesh["The graph mesh<br/><i>:Area</i> · 9 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 17 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 14 files"]
@@ -583,8 +583,8 @@ flowchart TB
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 16 | 2311 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 14 | 2208 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2218 | 40 |
+| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 12 | 1473 | 40 |
 | The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 11 | 962 | 40 |
-| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 11 | 1395 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1118 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 9 | 1219 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
