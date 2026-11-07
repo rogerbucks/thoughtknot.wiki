@@ -591,7 +591,7 @@ flowchart TB
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2221 | 40 |
 | The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 12 | 990 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1118 | 40 |
-| The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 10 | 1372 | 40 |
+| The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 10 | 1433 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 9 | 1219 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 8 | 1065 | 40 |
