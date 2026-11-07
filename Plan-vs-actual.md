@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 26 of 36 with requirements
 - **Average slip of a finished wave:** -30.0 days
-- **Rate now:** 29.86 a day, over the last seven days
+- **Rate now:** 30.86 a day, over the last seven days
 
 ## Waves
 
@@ -45,7 +45,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 | Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (first plan to 10 Oct 2027) | 3 / 21 | 5 Nov 2026 | — | — | — |
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (first plan to 8 Jan 2027) | 5 / 6 | 23 Oct 2026 | — | — | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (first plan to 12 Jan 2027) | 3 / 3 | 6 Nov 2026 | 6 Nov 2026 | — | 77 days early; 67 days early from the first plan |
-| Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 | 6 / 27 | 6 Nov 2026 | — | — | — |
+| Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 | 13 / 27 | 6 Nov 2026 | — | — | — |
 | Roger’s held changes, after all waves | 30 Jan 2027 to 6 Feb 2027 (first plan to 30 Jan 2027) | — | — | — | — | — |
 
 A release is the first stable one published on or after the wave's last proved day. Slip is the days from the planned end to the last proved day. A wave planned again shows its first planned end too, so the first estimate is judged as well as the latest.
@@ -64,8 +64,8 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 31 · Held: AI rules in the graph spec that agree | 1 | 9 Nov 2026 | 1 S |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 2 | 9 Nov 2026 | 1 S, 1 M |
 | Wave 33 · Held: data tables and cubes | 18 | 9 Nov 2026 | 3 M |
-| Wave 34 · Held: massive graphs read in parts | 1 | 10 Nov 2026 | 1 M |
-| Wave 36 · Held: rendering rebuilt to a spec | 21 | 10 Nov 2026 | 1 M, 1 L |
+| Wave 34 · Held: massive graphs read in parts | 1 | 9 Nov 2026 | 1 M |
+| Wave 36 · Held: rendering rebuilt to a spec | 14 | 10 Nov 2026 | 1 M, 1 L |
 
 ## Capacity each week
 
@@ -108,7 +108,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 4 Nov 2026 | 33 | 987 |
 | 5 Nov 2026 | 35 | 1022 |
 | 6 Nov 2026 | 45 | 1067 |
-| 7 Nov 2026 | 3 | 1070 |
+| 7 Nov 2026 | 10 | 1077 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`4c7d685`](https://github.com/rogerbucks/thoughtknot/commit/4c7d685c0627074d8adb62dfd4ab8dc165064e24) on 7 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`5543b35`](https://github.com/rogerbucks/thoughtknot/commit/5543b35ddaa65a4fb1396c39b0149035ee605d5d) on 7 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
