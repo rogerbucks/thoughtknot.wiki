@@ -201,6 +201,7 @@ itself, so it is always complete.
 | **Keep the details open** | Whether the details panel stays open beside the drawing, or below it where the card is narrow. While nothing is chosen, it shows a summary of the graph. Off unless you turn it on. | On, Off |
 | **Tallest drawing in a note** | How much of the window a drawing in a note may take. A taller one is fitted inside, so the rest of the note stays in reach. | Half the window, Three quarters of the window, No limit |
 | **Easier reading** | Spreads out the text of the bar and the panels: a taller line, wider letters and wider words. It helps readers who find dense text tiring. Off unless you turn it on. | On, Off |
+| **Your own view presets** | The view presets you saved, each with the name you gave it. Pick, rename or delete them here. | — |
 
 ### Export
 
