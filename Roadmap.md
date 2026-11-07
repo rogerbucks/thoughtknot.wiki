@@ -70,7 +70,7 @@ gantt
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 54 / 55 | ⏳ Later | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 62 / 83 | ⏳ Later | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 63 / 83 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 22 / 22 | ✅ Done | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
@@ -209,7 +209,7 @@ gantt
 - **Live layout: the loop, the glide and the six layers** (LE2): 6 of 7 proved
 - **Projections: all on** (PJ1): 9 of 12 proved
 - **View presets by need: saved, safe and portable** (VP1): 11 of 11 proved
-- **Your own view presets: a list kept in the vault and on every host** (VP2): 1 of 4 proved
+- **Your own view presets: a list kept in the vault and on every host** (VP2): 2 of 4 proved
 - **Exploring from one thing: mind maps in every view** (MM1): 8 of 19 proved
 - **Editing in every view** (ED1): 14 of 14 proved
 
@@ -307,4 +307,4 @@ gantt
 - **Rendering rebuilt to a spec** (RR1): 6 of 14 proved
 - **Metadata from Reading view, private AI review and the layout block** (MR1): 9 of 13 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`38cd917`](https://github.com/rogerbucks/thoughtknot/commit/38cd9175ba07fe04e45a45ba4d4898dc4f34b6a5) on 7 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`dd56c9e`](https://github.com/rogerbucks/thoughtknot/commit/dd56c9e4c5b340a687d4276d111531e3ea538471) on 7 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
