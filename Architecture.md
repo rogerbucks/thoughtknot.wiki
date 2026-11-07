@@ -88,7 +88,7 @@ flowchart TB
   display_space["The space view<br/><i>:Area</i> · 14 files"]
   display_details["Details and quick info<br/><i>:Area</i> · 11 files"]
   display_levels["Levels of detail<br/><i>:Area</i> · 13 files"]
-  display_stage["The new rendering's stage<br/><i>:Area</i> · 3 files"]
+  display_stage["The new rendering's stage<br/><i>:Area</i> · 4 files"]
   display_untangle["Untangling<br/><i>:Area</i> · 6 files"]
   display_controls["On-screen controls<br/><i>:Area</i> · 10 files"]
   display_rules["Rules on the card<br/><i>:Area</i> · 5 files"]
@@ -135,7 +135,7 @@ flowchart TB
   display_massive -->|1| display_space
   display_massive -->|1| display_details
   display_graph_view -->|10| display_controls
-  display_graph_view -->|4| display_stage
+  display_graph_view -->|5| display_stage
   display_details -->|1| display_links
   display_rules -->|3| display_shell
   display_rules -->|4| display_graph_view
@@ -147,6 +147,7 @@ flowchart TB
   display_space -->|2| display_controls
   display_space -->|1| display_shell
   display_stage -->|1| display_levels
+  display_stage -->|1| display_shell
   display_table -->|2| display_graph_view
   display_graph_view -->|2| display_table
   display_untangle -->|1| display_graph_view
@@ -161,7 +162,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 61 | 10148 | 62 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 61 | 10159 | 62 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2231 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 17 | 1343 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 14 | 2571 | 40 |
@@ -174,8 +175,8 @@ flowchart TB
 | Rules on the card | The marks and legend of the style graph's rules, the form that tries or saves a rule, and the intent shown over the drawing. | §56 | 5 | 728 | 40 |
 | Editing in place | The editor beside a selected thing: its name, adding, linking and deleting where things are drawn, and how each edit is written and undone. | §72 | 4 | 812 | 40 |
 | The whiteboard opened | A board opened in a host: panned and zoomed as a drawing, its items dragged, and every edit by keyboard said aloud. | §45 | 4 | 629 | 40 |
+| The new rendering's stage | Helpers of the new rendering's stage: dragging an item to a place, the glide, the camera keys and the mini-map. | §68 | 4 | 339 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
-| The new rendering's stage | Helpers of the new rendering's stage: dragging an item to a place, the glide, the camera keys and the mini-map. | §68 | 3 | 282 | 40 |
 | Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 2 | 417 | 40 |
 | Links panel | The list of links and their marks and types. | §18 | 2 | 199 | 40 |
 | Export form | The export form and its types. | §16 | 2 | 237 | 40 |
