@@ -307,4 +307,4 @@ gantt
 - **Rendering rebuilt to a spec** (RR1): 6 of 14 proved
 - **Metadata from Reading view, private AI review and the layout block** (MR1): 8 of 13 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`3b6fe54`](https://github.com/rogerbucks/thoughtknot/commit/3b6fe543c05fe0957bace64626f05f0061f246c5) on 7 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`db843d1`](https://github.com/rogerbucks/thoughtknot/commit/db843d18105955bfb24128b30cfc5b7f73c5b1f3) on 7 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
