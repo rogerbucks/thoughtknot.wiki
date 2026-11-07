@@ -92,7 +92,7 @@ gantt
 | Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 3 / 21 | ⏳ Later | — |
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 5 / 6 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 3 / 3 | ✅ Done | — |
-| Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 15 / 27 | ⏳ Later | — |
+| Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 17 / 29 | ⏳ Later | — |
 | Roger’s held changes, after all waves | 30 Jan 2027 to 6 Feb 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
@@ -304,7 +304,7 @@ gantt
 
 ### Wave 36 · Held: rendering rebuilt to a spec
 
-- **Rendering rebuilt to a spec** (RR1): 6 of 14 proved
+- **Rendering rebuilt to a spec** (RR1): 8 of 16 proved
 - **Metadata from Reading view, private AI review and the layout block** (MR1): 9 of 13 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`0214797`](https://github.com/rogerbucks/thoughtknot/commit/0214797feeed3fae699140a274b34c93aa55030b) on 7 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`9c11e37`](https://github.com/rogerbucks/thoughtknot/commit/9c11e377c4b38b7854f4cf6bb3ef6d7be781e27c) on 7 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
