@@ -173,6 +173,7 @@ itself, so it is always complete.
 | **AI models** | Each AI model the editor may ask, and its purpose. Each has a ceiling: the highest classification of note it may be sent, or a row of the destination matrix. | — |
 | **Destination matrix note** | The note that holds the vault’s destination matrix, by its path. A model can then take a row of it in place of a ceiling. | — |
 | **Matrix classes** | Classes of the matrix that go by another name than a classification, one per line as matrix name: classification. A class matched by neither is flagged and never sent. | — |
+| **Public reviewers in this vault** | What a cloud model may be sent from this vault. Off until you choose. You see what one of your notes would send first, and you can turn it off at any time. | Off: private reviewers only, Names, kinds and links only, Note text as well |
 
 ### Formatting
 
