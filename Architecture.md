@@ -146,6 +146,7 @@ flowchart TB
   display_space -->|2| display_details
   display_space -->|2| display_controls
   display_space -->|1| display_shell
+  display_stage -->|1| display_levels
   display_table -->|2| display_graph_view
   display_graph_view -->|2| display_table
   display_untangle -->|1| display_graph_view
@@ -160,7 +161,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 61 | 10147 | 62 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 61 | 10148 | 62 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2231 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 17 | 1343 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 14 | 2571 | 40 |
@@ -171,10 +172,10 @@ flowchart TB
 | The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 7 | 830 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 6 | 976 | 40 |
 | Rules on the card | The marks and legend of the style graph's rules, the form that tries or saves a rule, and the intent shown over the drawing. | §56 | 5 | 728 | 40 |
-| Editing in place | The editor beside a selected thing: its name, adding, linking and deleting where things are drawn, and how each edit is written and undone. | §72 | 4 | 811 | 40 |
+| Editing in place | The editor beside a selected thing: its name, adding, linking and deleting where things are drawn, and how each edit is written and undone. | §72 | 4 | 812 | 40 |
 | The whiteboard opened | A board opened in a host: panned and zoomed as a drawing, its items dragged, and every edit by keyboard said aloud. | §45 | 4 | 629 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
-| The new rendering's stage | Helpers of the new rendering's stage: dragging an item to a place, the glide, the camera keys and the mini-map. | §68 | 3 | 223 | 40 |
+| The new rendering's stage | Helpers of the new rendering's stage: dragging an item to a place, the glide, the camera keys and the mini-map. | §68 | 3 | 282 | 40 |
 | Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 2 | 417 | 40 |
 | Links panel | The list of links and their marks and types. | §18 | 2 | 199 | 40 |
 | Export form | The export form and its types. | §16 | 2 | 237 | 40 |
@@ -572,7 +573,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4105 | 42 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4107 | 42 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7835 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6622 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
@@ -596,7 +597,7 @@ flowchart TB
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1217 | 40 |
-| Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. The layout block of places, kept apart from the data, is read with the same reader. | §70 | 6 | 1051 | 40 |
+| Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. The layout block of places, kept apart from the data, is read with the same reader. | §70 | 6 | 1063 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 6 | 835 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 6 | 1283 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 508 | 40 |
