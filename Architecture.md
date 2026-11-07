@@ -80,7 +80,7 @@ table: a split would have to untangle them first.
 flowchart TB
   display_shell["The display shell<br/><i>:Area</i> · 17 files"]
   display_editor["The text editor<br/><i>:Area</i> · 19 files"]
-  display_graph_view["The graph view<br/><i>:Area</i> · 61 files"]
+  display_graph_view["The graph view<br/><i>:Area</i> · 62 files"]
   display_editing["Editing in place<br/><i>:Area</i> · 4 files"]
   display_massive["Huge-graph views<br/><i>:Area</i> · 12 files"]
   display_board["The whiteboard opened<br/><i>:Area</i> · 4 files"]
@@ -113,7 +113,7 @@ flowchart TB
   display_details -->|1| display_controls
   display_details -->|2| display_untangle
   display_graph_view -->|1| display_links
-  display_graph_view -->|10| display_levels
+  display_graph_view -->|11| display_levels
   display_editing -->|5| display_shell
   display_editing -->|2| display_space
   display_editing -->|9| display_graph_view
@@ -158,11 +158,11 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 61 | 10010 | 62 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 62 | 10229 | 62 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2231 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 17 | 1343 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 14 | 2566 | 40 |
-| Levels of detail | Big items first, detail on zoom: the clouds that draw each level, their names, the level badge, the cloud card, calm hover and the undo of a move. | §68 | 13 | 1491 | 40 |
+| Levels of detail | Big items first, detail on zoom: the clouds that draw each level, their names, the level badge, the cloud card, calm hover and the undo of a move. | §68 | 13 | 1515 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 12 | 1108 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 11 | 1804 | 40 |
 | On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 9 | 806 | 40 |
@@ -283,7 +283,7 @@ flowchart TB
   core_tools["Build and command line<br/><i>:Area</i> · 2 files"]
   core_hosts["Host helpers<br/><i>:Area</i> · 5 files"]
   core_view_types["View types<br/><i>:Area</i> · 25 files"]
-  core_render["The rendering rebuild<br/><i>:Area</i> · 7 files"]
+  core_render["The rendering rebuild<br/><i>:Area</i> · 8 files"]
   core_tools -->|2| core_reading
   core_tools -->|1| core_layout
   core_drawing_trust -->|1| core_first_run
@@ -590,9 +590,9 @@ flowchart TB
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 8 | 1065 | 40 |
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
+| The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 8 | 1158 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1217 | 40 |
-| The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 7 | 1026 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 6 | 835 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 6 | 1283 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 508 | 40 |
