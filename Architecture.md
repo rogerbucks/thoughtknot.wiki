@@ -80,7 +80,7 @@ table: a split would have to untangle them first.
 flowchart TB
   display_shell["The display shell<br/><i>:Area</i> · 17 files"]
   display_editor["The text editor<br/><i>:Area</i> · 19 files"]
-  display_graph_view["The graph view<br/><i>:Area</i> · 62 files"]
+  display_graph_view["The graph view<br/><i>:Area</i> · 63 files"]
   display_editing["Editing in place<br/><i>:Area</i> · 4 files"]
   display_massive["Huge-graph views<br/><i>:Area</i> · 12 files"]
   display_board["The whiteboard opened<br/><i>:Area</i> · 4 files"]
@@ -127,7 +127,7 @@ flowchart TB
   display_graph_view -->|3| display_export
   display_graph_view -->|4| display_rules
   display_graph_view -->|3| display_proposals
-  display_graph_view -->|8| display_space
+  display_graph_view -->|10| display_space
   display_levels -->|1| display_space
   display_levels -->|1| display_details
   display_massive -->|5| display_shell
@@ -142,7 +142,7 @@ flowchart TB
   display_graph_view -->|1| display_untangle
   display_sketch -->|3| display_graph_view
   display_sketch -->|1| display_shell
-  display_space -->|17| display_graph_view
+  display_space -->|18| display_graph_view
   display_space -->|2| display_details
   display_space -->|2| display_controls
   display_space -->|1| display_shell
@@ -162,14 +162,14 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 62 | 10222 | 62 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 63 | 10538 | 63 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2231 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 17 | 1376 | 40 |
-| The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 14 | 2572 | 40 |
+| The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 14 | 2577 | 40 |
 | Levels of detail | Big items first, detail on zoom: the clouds that draw each level, their names, the level badge, the cloud card, calm hover and the undo of a move. | §68 | 13 | 1560 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 12 | 1108 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 11 | 1813 | 40 |
-| On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 10 | 969 | 40 |
+| On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 10 | 978 | 40 |
 | The new rendering's stage | Helpers of the new rendering's stage: dragging an item to a place, the glide, the camera keys, the angle it looks from (flat, tilted or the globe) and the mini-map. | §68 | 8 | 713 | 40 |
 | The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 7 | 830 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 6 | 976 | 40 |
@@ -576,7 +576,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4160 | 42 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4163 | 42 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7835 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6622 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
@@ -593,7 +593,7 @@ flowchart TB
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 14 | 2208 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2221 | 40 |
 | The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 12 | 990 | 40 |
-| Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1118 | 40 |
+| Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1116 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 9 | 1219 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 8 | 1065 | 40 |

@@ -86,7 +86,7 @@ Press **Diagram type** (just above the drawing) to choose how it is laid out. It
 circle around one thing, lanes, a timeline, or a table. ThoughtKnot suggests the type that suits your graph best, and explains why a
 type cannot be used when it does not fit.
 
-![The list of diagram types: network, tree, flow, radial, lanes, timeline and table](images/diagram-types.png)
+![The side rail: 2D, 2.5D, 3D and the globe, then the list of link types, each with its picture](images/diagram-types.png)
 
 ## 4. Edit the graph
 
