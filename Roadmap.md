@@ -71,7 +71,7 @@ gantt
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 54 / 55 | ⏳ Later | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 64 / 83 | ⏳ Later | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 70 / 83 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 22 / 22 | ✅ Done | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
@@ -90,7 +90,7 @@ gantt
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 9 / 10 | ⏳ Later | — |
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 7 / 9 | ⏳ Later | — |
-| Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 3 / 21 | ⏳ Later | — |
+| Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 4 / 21 | ⏳ Later | — |
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 5 / 6 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 3 / 3 | ✅ Done | — |
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 18 / 30 | ⏳ Later | — |
@@ -212,7 +212,7 @@ gantt
 - **Projections: all on** (PJ1): 9 of 12 proved
 - **View presets by need: saved, safe and portable** (VP1): 11 of 11 proved
 - **Your own view presets: a list kept in the vault and on every host** (VP2): 3 of 4 proved
-- **Exploring from one thing: mind maps in every view** (MM1): 8 of 19 proved
+- **Exploring from one thing: mind maps in every view** (MM1): 14 of 19 proved
 - **Editing in every view** (ED1): 14 of 14 proved
 
 ## Held
@@ -292,7 +292,7 @@ gantt
 
 ### Wave 33 · Held: data tables and cubes
 
-- **Data tables and cubes** (E1): 1 of 5 proved
+- **Data tables and cubes** (E1): 2 of 5 proved
 - **Connectors for text, CSV, Excel and SQLite files** (CN2): 1 of 5 proved
 - **Data formats: files as sources, content and parallel views** (DF1): 1 of 11 proved
 
@@ -313,4 +313,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 0 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`e2e5cb3`](https://github.com/rogerbucks/thoughtknot/commit/e2e5cb36d8d3edfc2c8767c5a1ce4617532451ba) on 8 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`93fed1f`](https://github.com/rogerbucks/thoughtknot/commit/93fed1f369810e4f66b6c12451478d8192715864) on 8 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
