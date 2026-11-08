@@ -46,7 +46,8 @@ gantt
   Wave 34 · Held  massive graphs read in parts :2027-01-15, 2027-01-18
   Wave 35 · Held  storage of your choice :done, 2027-01-19, 2027-01-22
   Wave 36 · Held  rendering rebuilt to a spec :2027-01-23, 2027-01-29
-  Roger’s held changes  after all waves :2027-01-30, 2027-02-06
+  Wave 37 · Held  ethos rules from the neurodivergence report :2027-01-30, 2027-02-12
+  Roger’s held changes  after all waves :2027-02-13, 2027-02-20
   section Releases
   0.4.3 :milestone, 2026-10-13, 0d
   0.5.0 :milestone, 2026-10-16, 0d
@@ -93,7 +94,8 @@ gantt
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 5 / 6 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 3 / 3 | ✅ Done | — |
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 18 / 30 | ⏳ Later | — |
-| Roger’s held changes, after all waves | 30 Jan 2027 to 6 Feb 2027 (estimate) | — | ⏳ Later | — |
+| Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 (estimate) | 0 / 10 | ⏳ Later | — |
+| Roger’s held changes, after all waves | 13 Feb 2027 to 20 Feb 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
 
@@ -306,5 +308,9 @@ gantt
 
 - **Rendering rebuilt to a spec** (RR1): 9 of 17 proved
 - **Metadata from Reading view, private AI review and the layout block** (MR1): 9 of 13 proved
+
+### Wave 37 · Held: ethos rules from the neurodivergence report
+
+- **Ethos rules from the neurodivergence report** (ET1): 0 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`7c3058b`](https://github.com/rogerbucks/thoughtknot/commit/7c3058b7782aa5ac598fd1588f8c1372586b5237) on 8 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`9e3a2d3`](https://github.com/rogerbucks/thoughtknot/commit/9e3a2d3c5d4d76a5484bcff4524fe5b98ad42df8) on 8 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

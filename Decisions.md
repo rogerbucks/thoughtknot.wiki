@@ -28,4 +28,4 @@ Every question the project has answered, newest first.
 | Q-16 | Where are the requirements edited: in a vault, or in this repository? | In this repository: requirements/editor-requirements.md is the one source, changed in a pull request like any file, and no vault holds them. Once graph notes can hold it, the graph moves into one. | 16 Oct 2026 |
 
 ---
-_Made from `requirements/editor-requirements.md` at [`7c3058b`](https://github.com/rogerbucks/thoughtknot/commit/7c3058b7782aa5ac598fd1588f8c1372586b5237) on 8 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`9e3a2d3`](https://github.com/rogerbucks/thoughtknot/commit/9e3a2d3c5d4d76a5484bcff4524fe5b98ad42df8) on 8 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

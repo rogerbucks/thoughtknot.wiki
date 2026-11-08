@@ -43,7 +43,7 @@ Notes hold private thoughts. Nothing leaves the device unless the person sends i
 |---|---|---|
 | No network request of its own: no analytics, no update checks, no remote images. | ✅ Checked automatically | `offline_and_mobile_apis` |
 | AI is off until the person turns it on, they see what will be sent before it goes, and nothing goes in the background or above a note's classification. | ✅ Checked automatically | `ai_off_until_chosen`, `seen_before_sent`, `never_in_background`, `never_above_ceiling`, `never_credential` |
-| ThoughtKnot never guesses a condition from how a person uses it, writes or draws, and never sends such a signal anywhere. | ⚪ Not checked yet | Nothing checks this yet: a review line in the pull request template is the next step. |
+| ThoughtKnot never guesses a condition from how a person uses it, writes or draws, and never sends such a signal anywhere. | 🟡 Being built (0 of 1 proved) | `no_condition_guess` |
 
 ## 5. The person decides
 
@@ -53,7 +53,7 @@ An AI may suggest, but only the person changes their graph.
 |---|---|---|
 | An AI's answer is a proposal, accepted or rejected by the person one change at a time. | ✅ Checked automatically | `answers_are_proposals`, `person_decides`, `proposal_one_by_one` |
 | Where an AI helped, it says so. | ✅ Checked automatically | `ai_disclosed` |
-| An AI edit is the smallest change that does the job; it rewrites only when asked, so the person's own voice stays. | ⚪ Not checked yet | Proposals come one change at a time (proposal_one_by_one); a cap on how much one proposal may rewrite is the next step. |
+| An AI edit is the smallest change that does the job; it rewrites only when asked, so the person's own voice stays. | 🟡 Being built (0 of 1 proved) | `ai_smallest_edit` |
 
 ## 6. Checked, not promised
 
@@ -89,7 +89,7 @@ A reader who loses their place loses their thought. Whatever the view or the pro
 | Every change of view has a way back: a group folds back where it opened, and a preset can be undone in one step. | ✅ Checked automatically | `cluster_fold_back`, `view_presets_predictable` |
 | Orientation cues stay: the minimap shows the whole drawing and where the view is, and the thing in focus is always marked. | ✅ Checked automatically | `orientation_cues`, `mini_map`, `mini_map_shape`, `space_mini_map` |
 | These rules hold for every user interaction in every view and projection (2D, 2.5D, 3D), tuned to each, never in one view only. | 👤 Checked by a person | Reviewed in each pull request that touches a view or an interaction (CONTRIBUTING.md). |
-| An update never changes a person's saved views, presets or shortcuts without saying so first, so routines built on the app survive. | ⚪ Not checked yet | Nothing checks this yet: a test that loads last release's settings into this one is the next step. |
+| An update never changes a person's saved views, presets or shortcuts without saying so first, so routines built on the app survive. | 🟡 Being built (0 of 1 proved) | `routines_survive_update` |
 
 ## 9. Change the setting, not the person
 
@@ -99,7 +99,7 @@ The same person can do their best or their worst work depending on the setting a
 |---|---|---|
 | Settings are named by what they do for the reader, never by a diagnosis. | ✅ Checked automatically | `view_presets_by_need` |
 | A lighter view is one step away on a hard day, and a person's own setups are kept for each place they work. | ✅ Checked automatically | `controls_zen`, `view_presets_scoped` |
-| Supports mix: a person can take parts of two presets, such as calm motion with focus support, as needs rarely come one at a time. | ⚪ Not checked yet | Presets are picked one at a time today; mixing parts of two is the next step. |
+| Supports mix: a person can take parts of two presets, such as calm motion with focus support, as needs rarely come one at a time. | 🟡 Being built (0 of 1 proved) | `presets_mix` |
 
 ## 10. Guard attention, never harvest it
 
@@ -107,8 +107,8 @@ Attention follows interest, so an endlessly new tool can eat the hour meant for 
 
 | Rule | State | Checked by |
 |---|---|---|
-| No streaks, badges, endless feeds, nags or pings meant to bring a person back. | ⚪ Not checked yet | Nothing checks this yet: a word list in the copy check (ux_copy_auto) is the next step. |
-| A person can set a time box for AI sessions and quiet hours, after which AI waits until the next day. | ⚪ Not checked yet | Nothing checks this yet: it needs a requirement and a setting first. |
+| No streaks, badges, endless feeds, nags or pings meant to bring a person back. | 🟡 Being built (0 of 1 proved) | `no_hooks` |
+| A person can set a time box for AI sessions and quiet hours, after which AI waits until the next day. | 🟡 Being built (0 of 1 proved) | `ai_time_box` |
 
 ## 11. Work lands where it lives
 
@@ -117,7 +117,7 @@ A plan left in a chat is a plan nobody opens again. What the person or an AI wor
 | Rule | State | Checked by |
 |---|---|---|
 | An AI answer worth keeping becomes a change to a note or a graph that the person accepts; nothing useful lives only in a chat panel. | ✅ Checked automatically | `answers_are_proposals` |
-| After a break, the app shows where the person was and what changed since. | ⚪ Not checked yet | The focus trail (view_focus_support) covers part; a "since you left" view is the next step. |
+| After a break, the app shows where the person was and what changed since. | 🟡 Being built (0 of 1 proved) | `since_you_left` |
 
 ## 12. Honest, not agreeable
 
@@ -125,11 +125,11 @@ A tool that always agrees can feed a grand plan, a wrong guess or a worry loop. 
 
 | Rule | State | Checked by |
 |---|---|---|
-| Every AI suggestion says in words how sure it is and what it rests on. | ⚪ Not checked yet | Claims in a graph carry their certainty (certainty_in_words); AI suggestions do not yet. |
-| Asked to judge an idea, AI gives the case against as well as the case for, as links the person can keep or drop. | ⚪ Not checked yet | Supports and contradicts links exist (Wave 18); asking the AI for both sides is the next step. |
-| An AI reading of tone or intent is shown as a guess to check, never as a verdict. | ⚪ Not checked yet | Nothing checks this yet: a fixed label on such answers is the next step. |
+| Every AI suggestion says in words how sure it is and what it rests on. | 🟡 Being built (0 of 1 proved) | `ai_says_how_sure` |
+| Asked to judge an idea, AI gives the case against as well as the case for, as links the person can keep or drop. | 🟡 Being built (0 of 1 proved) | `ai_both_sides` |
+| An AI reading of tone or intent is shown as a guess to check, never as a verdict. | 🟡 Being built (0 of 1 proved) | `ai_guess_label` |
 
 A name in the last column is a requirement in [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`7c3058b`](https://github.com/rogerbucks/thoughtknot/commit/7c3058b7782aa5ac598fd1588f8c1372586b5237) on 8 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`9e3a2d3`](https://github.com/rogerbucks/thoughtknot/commit/9e3a2d3c5d4d76a5484bcff4524fe5b98ad42df8) on 8 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
