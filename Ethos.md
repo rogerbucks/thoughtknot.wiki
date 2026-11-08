@@ -1,6 +1,6 @@
 # Ethos
 
-What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 26 of 30 rules checked automatically.
+What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 29 of 43 rules checked automatically.
 
 ## 1. Everyone can use it
 
@@ -43,6 +43,7 @@ Notes hold private thoughts. Nothing leaves the device unless the person sends i
 |---|---|---|
 | No network request of its own: no analytics, no update checks, no remote images. | ✅ Checked automatically | `offline_and_mobile_apis` |
 | AI is off until the person turns it on, they see what will be sent before it goes, and nothing goes in the background or above a note's classification. | ✅ Checked automatically | `ai_off_until_chosen`, `seen_before_sent`, `never_in_background`, `never_above_ceiling`, `never_credential` |
+| ThoughtKnot never guesses a condition from how a person uses it, writes or draws, and never sends such a signal anywhere. | ⚪ Not checked yet | Nothing checks this yet: a review line in the pull request template is the next step. |
 
 ## 5. The person decides
 
@@ -52,6 +53,7 @@ An AI may suggest, but only the person changes their graph.
 |---|---|---|
 | An AI's answer is a proposal, accepted or rejected by the person one change at a time. | ✅ Checked automatically | `answers_are_proposals`, `person_decides`, `proposal_one_by_one` |
 | Where an AI helped, it says so. | ✅ Checked automatically | `ai_disclosed` |
+| An AI edit is the smallest change that does the job; it rewrites only when asked, so the person's own voice stays. | ⚪ Not checked yet | Proposals come one change at a time (proposal_one_by_one); a cap on how much one proposal may rewrite is the next step. |
 
 ## 6. Checked, not promised
 
@@ -87,8 +89,47 @@ A reader who loses their place loses their thought. Whatever the view or the pro
 | Every change of view has a way back: a group folds back where it opened, and a preset can be undone in one step. | ✅ Checked automatically | `cluster_fold_back`, `view_presets_predictable` |
 | Orientation cues stay: the minimap shows the whole drawing and where the view is, and the thing in focus is always marked. | ✅ Checked automatically | `orientation_cues`, `mini_map`, `mini_map_shape`, `space_mini_map` |
 | These rules hold for every user interaction in every view and projection (2D, 2.5D, 3D), tuned to each, never in one view only. | 👤 Checked by a person | Reviewed in each pull request that touches a view or an interaction (CONTRIBUTING.md). |
+| An update never changes a person's saved views, presets or shortcuts without saying so first, so routines built on the app survive. | ⚪ Not checked yet | Nothing checks this yet: a test that loads last release's settings into this one is the next step. |
+
+## 9. Change the setting, not the person
+
+The same person can do their best or their worst work depending on the setting around them. So ThoughtKnot bends to the person, and never asks who they are or why.
+
+| Rule | State | Checked by |
+|---|---|---|
+| Settings are named by what they do for the reader, never by a diagnosis. | ✅ Checked automatically | `view_presets_by_need` |
+| A lighter view is one step away on a hard day, and a person's own setups are kept for each place they work. | ✅ Checked automatically | `controls_zen`, `view_presets_scoped` |
+| Supports mix: a person can take parts of two presets, such as calm motion with focus support, as needs rarely come one at a time. | ⚪ Not checked yet | Presets are picked one at a time today; mixing parts of two is the next step. |
+
+## 10. Guard attention, never harvest it
+
+Attention follows interest, so an endlessly new tool can eat the hour meant for the task. ThoughtKnot helps with the task, then gets out of the way.
+
+| Rule | State | Checked by |
+|---|---|---|
+| No streaks, badges, endless feeds, nags or pings meant to bring a person back. | ⚪ Not checked yet | Nothing checks this yet: a word list in the copy check (ux_copy_auto) is the next step. |
+| A person can set a time box for AI sessions and quiet hours, after which AI waits until the next day. | ⚪ Not checked yet | Nothing checks this yet: it needs a requirement and a setting first. |
+
+## 11. Work lands where it lives
+
+A plan left in a chat is a plan nobody opens again. What the person or an AI works out lands in a note or a graph, where it is found again.
+
+| Rule | State | Checked by |
+|---|---|---|
+| An AI answer worth keeping becomes a change to a note or a graph that the person accepts; nothing useful lives only in a chat panel. | ✅ Checked automatically | `answers_are_proposals` |
+| After a break, the app shows where the person was and what changed since. | ⚪ Not checked yet | The focus trail (view_focus_support) covers part; a "since you left" view is the next step. |
+
+## 12. Honest, not agreeable
+
+A tool that always agrees can feed a grand plan, a wrong guess or a worry loop. AI in ThoughtKnot says how sure it is and gives the other side.
+
+| Rule | State | Checked by |
+|---|---|---|
+| Every AI suggestion says in words how sure it is and what it rests on. | ⚪ Not checked yet | Claims in a graph carry their certainty (certainty_in_words); AI suggestions do not yet. |
+| Asked to judge an idea, AI gives the case against as well as the case for, as links the person can keep or drop. | ⚪ Not checked yet | Supports and contradicts links exist (Wave 18); asking the AI for both sides is the next step. |
+| An AI reading of tone or intent is shown as a guess to check, never as a verdict. | ⚪ Not checked yet | Nothing checks this yet: a fixed label on such answers is the next step. |
 
 A name in the last column is a requirement in [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`df4ef16`](https://github.com/rogerbucks/thoughtknot/commit/df4ef16c9c418b795cd76cf6f29ea6005c4988a4) on 8 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`2aab6c3`](https://github.com/rogerbucks/thoughtknot/commit/2aab6c3855b8671c9f02f99584e36a594976e957) on 8 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
