@@ -4,6 +4,7 @@ Every question the project has answered, newest first.
 
 | | Question | Decision | Date |
 |---|---|---|---|
+| Q-26 | Zoomed in, the big requirements note is crazy busy, and hover lights the wrong level. What should change? | Lines and box edges keep their screen weight when zoomed in. The pointer finds only what the level being read shows. A crossed thing is ringed faintly, and its links show once the pointer rests. Ego is drawn by the new rendering, and a long block shows a Drawing the graph frame at once. | 8 Nov 2026 |
 | Q-25 | May Reading view add metadata, which AI may read a note, and where does the layout live? | Reading view may write metadata only: properties, the AI block and the layout block, each with one undo, never the graph text. A private reviewer, a model the user runs, gets the note text and is the default; a public cloud reviewer gets names and links only unless the vault allows note text. Where things sit is kept in a layout block after the graph, pointing back by name. | 7 Nov 2026 |
 | Q-24 | The rendering is still awful. How should the display be split up and built to a spec? | Rebuild it in eight layers with one job each: store, scene, layout, detail, marks, painters, one camera and controls in fixed places. Data flows one way and the look is decided once, in the marks. It is built behind a switch, the big-graph view first, and Graphviz gives positions only. A scoreboard of screenshots beside the mockups checks each phase (wiki/Rendering-spec.md). | 6 Nov 2026 |
 | Q-23 | Can a person describe a highlight rule in words, using their own AI connection? | Yes. A box in the Highlight things form takes the words and asks the AI the person set up, after showing the exact request. The answer only fills the three steps; the person checks the live count and applies it, and an AI never applies a rule by itself. | 5 Nov 2026 |
@@ -27,4 +28,4 @@ Every question the project has answered, newest first.
 | Q-16 | Where are the requirements edited: in a vault, or in this repository? | In this repository: requirements/editor-requirements.md is the one source, changed in a pull request like any file, and no vault holds them. Once graph notes can hold it, the graph moves into one. | 16 Oct 2026 |
 
 ---
-_Made from `requirements/editor-requirements.md` at [`2d8676d`](https://github.com/rogerbucks/thoughtknot/commit/2d8676d03ad5f6adcd31117f9c0cb64cc2f26cc9) on 8 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`1c9016a`](https://github.com/rogerbucks/thoughtknot/commit/1c9016a910d5343989676ec902dd40b881ff31cf) on 8 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
