@@ -680,12 +680,12 @@ Areas that import each other, which a split would have to untangle:
 
 ```mermaid
 flowchart TB
-  sync_stack["Sync: the five layers<br/><i>:Area</i> · 20 files"]
+  sync_stack["Sync: the five layers<br/><i>:Area</i> · 21 files"]
 ```
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Sync: the five layers | Notes as Automerge text, sealed at rest and on the wire, checked by the engine before they replicate, read by a projection, and one interface for every editor. | §40 | 20 | 2056 | 40 |
+| Sync: the five layers | Notes as Automerge text, sealed at rest and on the wire, checked by the engine before they replicate, read by a projection, and one interface for every editor. | §40 | 21 | 2152 | 40 |
 
 ### The web layer (`packages/web`)
 
