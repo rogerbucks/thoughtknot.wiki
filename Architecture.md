@@ -275,7 +275,7 @@ flowchart TB
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 42 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
   core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
-  core_connectors["Connectors<br/><i>:Area</i> · 12 files"]
+  core_connectors["Connectors<br/><i>:Area</i> · 13 files"]
   core_temporal["Temporal security<br/><i>:Area</i> · 1 files"]
   core_export_code["Export to code<br/><i>:Area</i> · 3 files"]
   core_ai_systems["AI systems<br/><i>:Area</i> · 3 files"]
@@ -336,11 +336,11 @@ flowchart TB
   core_claude_gate -->|1| core_settings
   core_problems -->|19| core_reading
   core_problems -->|7| core_words
-  core_connectors -->|3| core_ai
-  core_connectors -->|6| core_reading
+  core_connectors -->|5| core_ai
+  core_connectors -->|8| core_reading
   core_connectors -->|4| core_export
-  core_connectors -->|2| core_steps
-  core_connectors -->|7| core_words
+  core_connectors -->|3| core_steps
+  core_connectors -->|8| core_words
   core_plugins -->|1| core_ai
   core_plugins -->|9| core_words
   core_diagram_types -->|2| core_layout
@@ -556,6 +556,7 @@ flowchart TB
   core_temporal -->|1| core_reading
   core_temporal -->|1| core_export
   core_temporal -->|1| core_permissions
+  core_connectors -->|2| core_proposals
   core_first_run -->|1| core_entry
   core_mesh -->|4| core_proposals
   core_mesh -->|1| core_entry
@@ -578,7 +579,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4189 | 42 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4196 | 42 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7835 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6622 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
@@ -594,14 +595,14 @@ flowchart TB
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 15 | 1716 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 14 | 2208 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2221 | 40 |
+| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 13 | 1386 | 40 |
 | The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 12 | 994 | 40 |
-| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 12 | 1303 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1116 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 9 | 1219 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
-| Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1217 | 40 |
+| Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 7 | 1219 | 40 |
 | Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. The layout block of places, kept apart from the data, is read with the same reader. | §70 | 6 | 1063 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 6 | 835 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 6 | 1283 | 40 |
