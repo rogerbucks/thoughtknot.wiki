@@ -47,6 +47,7 @@ way a host runs one it did not ship: in a worker, held to each point's contract.
 | `ai` | An AI service’s request shape. It only shapes the body and reads the reply; the core keeps the gate and the person’s yes, and the host the key. |
 | `diagrams` | A diagram type, named under its id, that a style graph chooses. It gives back boxes, lines and text as data, and the core draws them. |
 | `layouts` | A layout, named under its id, offered in the View menu. It gives back a spot for each thing as data, and the core draws it in every view. |
+| `syncstore` | A place the sealed records of a shared vault are kept, such as a synced folder or a bucket. It sees only sealed bytes, and passes the record store contract. |
 
 Diagram types, graph steps and sources, storage, AI providers and commands join these one at a time, each with its own
 contract checks.
