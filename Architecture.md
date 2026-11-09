@@ -271,6 +271,7 @@ flowchart TB
   core_mesh["The graph mesh<br/><i>:Area</i> · 9 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 17 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 14 files"]
+  core_measure["Our own measuring<br/><i>:Area</i> · 5 files"]
   core_massive["Huge graphs<br/><i>:Area</i> · 40 files"]
   core_words["Words and languages<br/><i>:Area</i> · 11 files"]
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 42 files"]
@@ -468,6 +469,7 @@ flowchart TB
   core_layout -->|1| core_views
   core_layout -->|2| core_words
   core_layout -->|3| core_style
+  core_measure -->|4| core_layout
   core_style -->|14| core_layout
   core_lenses -->|1| core_words
   core_paths -->|12| core_reading
@@ -520,6 +522,7 @@ flowchart TB
   core_export -->|1| core_proposals
   core_export -->|1| core_problems
   core_export -->|1| core_massive
+  core_reading -->|1| core_measure
   core_render -->|9| core_layout
   core_render -->|4| core_reading
   core_render -->|5| core_view_types
@@ -581,11 +584,11 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4223 | 42 |
-| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7835 | 41 |
+| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7834 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6622 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3346 | 40 |
-| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 23 | 3487 | 40 |
+| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 23 | 3486 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3684 | 40 |
 | The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 22 | 3442 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 18 | 2166 | 40 |
@@ -608,6 +611,7 @@ flowchart TB
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 6 | 835 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 6 | 1283 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 508 | 40 |
+| Our own measuring | Reads the DOT the core writes and sizes every box, label and table itself, with no Graphviz. | §53 | 5 | 1060 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
 | Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder, the graphs and things last opened, the notes' earlier versions. | §10 | 5 | 287 | 40 |
 | Notes on things | The `///` comment lines a thing or link owns, and the note they make. | §24 | 4 | 305 | 40 |
