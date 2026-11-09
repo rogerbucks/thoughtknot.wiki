@@ -269,7 +269,7 @@ flowchart TB
   core_steps["Steps, sources and import<br/><i>:Area</i> · 8 files"]
   core_settings["Settings<br/><i>:Area</i> · 15 files"]
   core_mesh["The graph mesh<br/><i>:Area</i> · 9 files"]
-  core_plugins["Plug-ins<br/><i>:Area</i> · 19 files"]
+  core_plugins["Plug-ins<br/><i>:Area</i> · 20 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 14 files"]
   core_measure["Our own measuring<br/><i>:Area</i> · 5 files"]
   core_massive["Huge graphs<br/><i>:Area</i> · 40 files"]
@@ -351,7 +351,7 @@ flowchart TB
   core_diagram_types -->|4| core_style
   core_diagram_types -->|1| core_view_types
   core_diagram_types -->|5| core_words
-  core_plugins -->|9| core_storage
+  core_plugins -->|10| core_storage
   core_connectors -->|1| core_massive
   core_connectors -->|2| core_layout
   core_steps -->|3| core_export
@@ -583,7 +583,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4233 | 42 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4235 | 42 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7834 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6622 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
@@ -591,7 +591,7 @@ flowchart TB
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 23 | 3486 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3684 | 40 |
 | The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 22 | 3442 | 40 |
-| Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 19 | 2506 | 40 |
+| Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 20 | 2665 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 18 | 2166 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 17 | 2334 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 17 | 2502 | 40 |

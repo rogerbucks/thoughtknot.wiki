@@ -48,6 +48,7 @@ way a host runs one it did not ship: in a worker, held to each point's contract.
 | `diagrams` | A diagram type, named under its id, that a style graph chooses. It gives back boxes, lines and text as data, and the core draws them. |
 | `layouts` | A layout, named under its id, offered in the View menu. It gives back a spot for each thing as data, and the core draws it in every view. |
 | `syncstore` | A place the sealed records of a shared vault are kept, such as a synced folder or a bucket. It sees only sealed bytes, and passes the record store contract. |
+| `transport` | A way between devices, such as a relay or a local socket. It carries sealed messages whole and in order, and passes the transport contract. |
 
 Diagram types, graph steps and sources, storage, AI providers and commands join these one at a time, each with its own
 contract checks.
