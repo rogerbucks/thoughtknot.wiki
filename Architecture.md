@@ -249,7 +249,7 @@ flowchart TB
 ```mermaid
 flowchart TB
   core_entry["The entry point<br/><i>:Area</i> · 12 files"]
-  core_reading["Reading and drawing a note<br/><i>:Area</i> · 22 files"]
+  core_reading["Reading and drawing a note<br/><i>:Area</i> · 23 files"]
   core_problems["Problems and fixes<br/><i>:Area</i> · 7 files"]
   core_layout["Layout<br/><i>:Area</i> · 41 files"]
   core_editing["Editing the text<br/><i>:Area</i> · 16 files"]
@@ -275,7 +275,7 @@ flowchart TB
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 42 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
   core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
-  core_connectors["Connectors<br/><i>:Area</i> · 9 files"]
+  core_connectors["Connectors<br/><i>:Area</i> · 10 files"]
   core_temporal["Temporal security<br/><i>:Area</i> · 1 files"]
   core_export_code["Export to code<br/><i>:Area</i> · 3 files"]
   core_ai_systems["AI systems<br/><i>:Area</i> · 3 files"]
@@ -311,7 +311,7 @@ flowchart TB
   core_altitude -->|1| core_ai
   core_reading -->|4| core_style
   core_layout -->|11| core_reading
-  core_reading -->|11| core_words
+  core_reading -->|12| core_words
   core_board -->|1| core_permissions
   core_board -->|16| core_words
   core_board -->|4| core_reading
@@ -337,10 +337,10 @@ flowchart TB
   core_problems -->|19| core_reading
   core_problems -->|7| core_words
   core_connectors -->|2| core_ai
-  core_connectors -->|5| core_reading
+  core_connectors -->|6| core_reading
   core_connectors -->|4| core_export
   core_connectors -->|2| core_steps
-  core_connectors -->|6| core_words
+  core_connectors -->|5| core_words
   core_plugins -->|1| core_ai
   core_plugins -->|9| core_words
   core_diagram_types -->|2| core_layout
@@ -371,7 +371,7 @@ flowchart TB
   core_words -->|2| core_reading
   core_reading -->|1| core_notes
   core_reading -->|3| core_paths
-  core_reading -->|13| core_layout
+  core_reading -->|14| core_layout
   core_reading -->|3| core_problems
   core_reading -->|2| core_editing
   core_massive -->|1| core_views
@@ -432,7 +432,7 @@ flowchart TB
   core_mesh -->|4| core_runs
   core_entry -->|5| core_paths
   core_entry -->|9| core_proposals
-  core_entry -->|5| core_connectors
+  core_entry -->|6| core_connectors
   core_entry -->|5| core_plugins
   core_entry -->|6| core_layout
   core_entry -->|5| core_problems
@@ -583,7 +583,7 @@ flowchart TB
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6622 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3346 | 40 |
-| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 22 | 3391 | 40 |
+| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 23 | 3487 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3684 | 40 |
 | The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 22 | 3436 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 18 | 2166 | 40 |
@@ -594,10 +594,10 @@ flowchart TB
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 15 | 1716 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 14 | 2208 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2221 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 12 | 990 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 12 | 991 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1116 | 40 |
+| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 10 | 1187 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 9 | 1219 | 40 |
-| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 9 | 1183 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
