@@ -311,7 +311,7 @@ flowchart TB
   core_ai_systems -->|2| core_proposals
   core_ai -->|2| core_plugins
   core_altitude -->|1| core_ai
-  core_reading -->|4| core_style
+  core_reading -->|3| core_style
   core_layout -->|11| core_reading
   core_reading -->|12| core_words
   core_board -->|1| core_permissions
@@ -373,7 +373,7 @@ flowchart TB
   core_words -->|2| core_reading
   core_reading -->|1| core_notes
   core_reading -->|3| core_paths
-  core_reading -->|14| core_layout
+  core_reading -->|13| core_layout
   core_reading -->|3| core_problems
   core_reading -->|2| core_editing
   core_massive -->|1| core_views
