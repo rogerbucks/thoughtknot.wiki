@@ -88,9 +88,9 @@ flowchart TB
   display_board["The whiteboard opened<br/><i>:Area</i> · 4 files"]
   display_sketch["Drawing on the graph<br/><i>:Area</i> · 2 files"]
   display_space["The space view<br/><i>:Area</i> · 14 files"]
-  display_details["Details and quick info<br/><i>:Area</i> · 11 files"]
+  display_details["Details and quick info<br/><i>:Area</i> · 12 files"]
   display_levels["Levels of detail<br/><i>:Area</i> · 13 files"]
-  display_stage["The new rendering's stage<br/><i>:Area</i> · 8 files"]
+  display_stage["The new rendering's stage<br/><i>:Area</i> · 9 files"]
   display_untangle["Untangling<br/><i>:Area</i> · 6 files"]
   display_controls["On-screen controls<br/><i>:Area</i> · 10 files"]
   display_rules["Rules on the card<br/><i>:Area</i> · 5 files"]
@@ -115,6 +115,7 @@ flowchart TB
   display_details -->|15| display_graph_view
   display_details -->|1| display_controls
   display_details -->|2| display_untangle
+  display_details -->|1| display_stage
   display_graph_view -->|1| display_links
   display_graph_view -->|11| display_levels
   display_editing -->|5| display_shell
@@ -136,7 +137,7 @@ flowchart TB
   display_massive -->|8| display_graph_view
   display_massive -->|1| display_space
   display_massive -->|1| display_details
-  display_graph_view -->|12| display_stage
+  display_graph_view -->|13| display_stage
   display_graph_view -->|10| display_controls
   display_details -->|1| display_links
   display_rules -->|3| display_shell
@@ -164,15 +165,15 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 63 | 10618 | 63 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 63 | 10625 | 63 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2231 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 17 | 1376 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 14 | 2577 | 40 |
 | Levels of detail | Big items first, detail on zoom: the clouds that draw each level, their names, the level badge, the cloud card, calm hover and the undo of a move. | §68 | 13 | 1560 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 12 | 1108 | 40 |
-| Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 11 | 1823 | 40 |
+| Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 12 | 1838 | 40 |
 | On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 10 | 978 | 40 |
-| The new rendering's stage | Helpers of the new rendering's stage: dragging an item to a place, the glide, the camera keys, the angle it looks from (flat, tilted or the globe) and the mini-map. | §68 | 8 | 713 | 40 |
+| The new rendering's stage | Helpers of the new rendering's stage: dragging an item to a place, the glide, the camera keys, the angle it looks from (flat, tilted or the globe) and the mini-map. | §68 | 9 | 861 | 40 |
 | The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 7 | 830 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 6 | 976 | 40 |
 | Rules on the card | The marks and legend of the style graph's rules, the form that tries or saves a rule, and the intent shown over the drawing. | §56 | 5 | 728 | 40 |
@@ -523,7 +524,7 @@ flowchart TB
   core_render -->|4| core_reading
   core_render -->|5| core_view_types
   core_render -->|5| core_diagram_types
-  core_render -->|1| core_words
+  core_render -->|2| core_words
   core_render -->|2| core_style
   core_style -->|6| core_editing
   core_discover -->|1| core_lenses
@@ -579,14 +580,14 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4198 | 42 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4202 | 42 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7835 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6622 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3346 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 23 | 3487 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3684 | 40 |
-| The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 22 | 3436 | 40 |
+| The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 22 | 3442 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 18 | 2166 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 17 | 2334 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 17 | 2502 | 40 |
