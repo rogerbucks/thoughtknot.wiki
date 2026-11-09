@@ -39,7 +39,7 @@ gantt
   Wave 27 · Held  graphs in a GitHub repository :done, 2026-12-29, 2026-12-31
   Wave 28 · Held  Claude presents and decides in Claude Code :done, 2027-01-01, 2027-01-02
   Wave 29 · Held  graphs and decisions in Claude chat :done, 2027-01-03, 2027-01-04
-  Wave 30 · Held  the graph spec versioned and written down for other programs :2027-01-05, 2027-01-07
+  Wave 30 · Held  the graph spec versioned and written down for other programs :done, 2027-01-05, 2027-01-07
   Wave 31 · Held  AI rules in the graph spec that agree :2027-01-08, 2027-01-09
   Wave 32 · Held  a graph spec that reads easily  and its smaller gaps :2027-01-10, 2027-01-11
   Wave 33 · Held  data tables and cubes :2027-01-12, 2027-01-14
@@ -87,7 +87,7 @@ gantt
 | Wave 27 · Held: graphs in a GitHub repository | 29 Dec 2026 to 31 Dec 2026 (estimate) | 4 / 4 | ✅ Done | — |
 | Wave 28 · Held: Claude presents and decides in Claude Code | 1 Jan 2027 to 2 Jan 2027 (estimate) | 6 / 6 | ✅ Done | — |
 | Wave 29 · Held: graphs and decisions in Claude chat | 3 Jan 2027 to 4 Jan 2027 (estimate) | 5 / 5 | ✅ Done | — |
-| Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 9 / 10 | ⏳ Later | — |
+| Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 7 / 9 | ⏳ Later | — |
 | Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 4 / 21 | ⏳ Later | — |
@@ -278,7 +278,7 @@ gantt
 
 ### Wave 30 · Held: the graph spec versioned and written down for other programs
 
-- **The graph spec versioned and repaired** (GS2): 4 of 5 proved
+- **The graph spec versioned and repaired** (GS2): 5 of 5 proved
 - **The graph format written down for other programs** (GS3): 5 of 5 proved
 
 ### Wave 31 · Held: AI rules in the graph spec that agree
@@ -313,4 +313,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 0 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`732ec7e`](https://github.com/rogerbucks/thoughtknot/commit/732ec7e36910feed5d0c36f2f204d425eb3def47) on 9 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`5749098`](https://github.com/rogerbucks/thoughtknot/commit/5749098dd079bf8fabd196d61bb33de1a1484e7b) on 9 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
