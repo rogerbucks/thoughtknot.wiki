@@ -95,7 +95,7 @@ flowchart TB
   display_controls["On-screen controls<br/><i>:Area</i> · 10 files"]
   display_rules["Rules on the card<br/><i>:Area</i> · 5 files"]
   display_table["The table<br/><i>:Area</i> · 7 files"]
-  display_properties["Property forms<br/><i>:Area</i> · 4 files"]
+  display_properties["Property forms<br/><i>:Area</i> · 5 files"]
   display_links["Links panel<br/><i>:Area</i> · 2 files"]
   display_export["Export form<br/><i>:Area</i> · 2 files"]
   display_images["Images<br/><i>:Area</i> · 2 files"]
@@ -111,7 +111,7 @@ flowchart TB
   display_levels -->|2| display_shell
   display_controls -->|2| display_shell
   display_details -->|13| display_shell
-  display_details -->|1| display_properties
+  display_details -->|2| display_properties
   display_details -->|15| display_graph_view
   display_details -->|1| display_controls
   display_details -->|2| display_untangle
@@ -154,7 +154,7 @@ flowchart TB
   display_graph_view -->|2| display_table
   display_untangle -->|1| display_graph_view
   display_untangle -->|1| display_levels
-  display_graph_view -->|1| display_properties
+  display_graph_view -->|2| display_properties
   display_links -->|1| display_graph_view
   display_links -->|2| display_shell
   display_properties -->|2| display_shell
@@ -164,21 +164,21 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 63 | 10615 | 63 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 63 | 10618 | 63 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2231 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 17 | 1376 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 14 | 2577 | 40 |
 | Levels of detail | Big items first, detail on zoom: the clouds that draw each level, their names, the level badge, the cloud card, calm hover and the undo of a move. | §68 | 13 | 1560 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 12 | 1108 | 40 |
-| Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 11 | 1813 | 40 |
+| Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 11 | 1823 | 40 |
 | On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 10 | 978 | 40 |
 | The new rendering's stage | Helpers of the new rendering's stage: dragging an item to a place, the glide, the camera keys, the angle it looks from (flat, tilted or the globe) and the mini-map. | §68 | 8 | 713 | 40 |
 | The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 7 | 830 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 6 | 976 | 40 |
 | Rules on the card | The marks and legend of the style graph's rules, the form that tries or saves a rule, and the intent shown over the drawing. | §56 | 5 | 728 | 40 |
+| Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 5 | 701 | 40 |
 | Editing in place | The editor beside a selected thing: its name, adding, linking and deleting where things are drawn, and how each edit is written and undone. | §72 | 4 | 813 | 40 |
 | The whiteboard opened | A board opened in a host: panned and zoomed as a drawing, its items dragged, and every edit by keyboard said aloud. | §45 | 4 | 631 | 40 |
-| Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 4 | 623 | 40 |
 | Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 2 | 417 | 40 |
 | Links panel | The list of links and their marks and types. | §18 | 2 | 199 | 40 |
 | Export form | The export form and its types. | §16 | 2 | 237 | 40 |
@@ -275,7 +275,7 @@ flowchart TB
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 42 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
   core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
-  core_connectors["Connectors<br/><i>:Area</i> · 10 files"]
+  core_connectors["Connectors<br/><i>:Area</i> · 12 files"]
   core_temporal["Temporal security<br/><i>:Area</i> · 1 files"]
   core_export_code["Export to code<br/><i>:Area</i> · 3 files"]
   core_ai_systems["AI systems<br/><i>:Area</i> · 3 files"]
@@ -336,11 +336,11 @@ flowchart TB
   core_claude_gate -->|1| core_settings
   core_problems -->|19| core_reading
   core_problems -->|7| core_words
-  core_connectors -->|2| core_ai
+  core_connectors -->|3| core_ai
   core_connectors -->|6| core_reading
   core_connectors -->|4| core_export
   core_connectors -->|2| core_steps
-  core_connectors -->|5| core_words
+  core_connectors -->|7| core_words
   core_plugins -->|1| core_ai
   core_plugins -->|9| core_words
   core_diagram_types -->|2| core_layout
@@ -432,7 +432,7 @@ flowchart TB
   core_mesh -->|4| core_runs
   core_entry -->|5| core_paths
   core_entry -->|9| core_proposals
-  core_entry -->|6| core_connectors
+  core_entry -->|8| core_connectors
   core_entry -->|5| core_plugins
   core_entry -->|6| core_layout
   core_entry -->|5| core_problems
@@ -578,7 +578,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4175 | 42 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4189 | 42 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7835 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6622 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
@@ -594,9 +594,9 @@ flowchart TB
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 15 | 1716 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 14 | 2208 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2221 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 12 | 991 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 12 | 994 | 40 |
+| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 12 | 1303 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1116 | 40 |
-| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 10 | 1187 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 9 | 1219 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
