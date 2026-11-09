@@ -65,6 +65,8 @@ flowchart TB
 | **Core** | Works out what to draw, the problems and their fixes, and every edit, with no app inside. | [Core](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md)<br/>[Sync between devices](https://github.com/rogerbucks/thoughtknot/blob/main/packages/sync/GUIDE.md)<br/>[The work and personal boundary](https://github.com/rogerbucks/thoughtknot/blob/main/packages/boundary/GUIDE.md)<br/>[Built-in data exports](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
 | **Graph format library** | Reads a graph written in a note and checks it against the rules, in JavaScript and Python. | [Graph format library (JavaScript)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/graph-spec/GUIDE.md)<br/>[Graph format library (Python)](https://github.com/rogerbucks/thoughtknot/blob/main/python/graph_spec/GUIDE.md) |
 
+How notes and boards are shared between devices is drawn in [How sharing works](How-sharing-works).
+
 ## How the code is structured
 
 Each part is cut into areas. An area is a set of files with one job and the spec section it serves. The graph note
