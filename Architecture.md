@@ -165,7 +165,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 63 | 10625 | 63 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 63 | 10628 | 63 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2231 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 17 | 1376 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 14 | 2577 | 40 |
@@ -292,7 +292,7 @@ flowchart TB
   core_tools["Build and command line<br/><i>:Area</i> · 2 files"]
   core_hosts["Host helpers<br/><i>:Area</i> · 5 files"]
   core_view_types["View types<br/><i>:Area</i> · 25 files"]
-  core_render["The rendering rebuild<br/><i>:Area</i> · 22 files"]
+  core_render["The rendering rebuild<br/><i>:Area</i> · 23 files"]
   core_tools -->|2| core_reading
   core_tools -->|1| core_layout
   core_drawing_trust -->|1| core_first_run
@@ -373,7 +373,7 @@ flowchart TB
   core_words -->|2| core_reading
   core_reading -->|1| core_notes
   core_reading -->|3| core_paths
-  core_reading -->|13| core_layout
+  core_reading -->|14| core_layout
   core_reading -->|3| core_problems
   core_reading -->|2| core_editing
   core_massive -->|1| core_views
@@ -523,10 +523,11 @@ flowchart TB
   core_export -->|1| core_problems
   core_export -->|1| core_massive
   core_reading -->|1| core_measure
+  core_reading -->|1| core_render
   core_render -->|9| core_layout
-  core_render -->|4| core_reading
+  core_render -->|5| core_reading
   core_render -->|5| core_view_types
-  core_render -->|5| core_diagram_types
+  core_render -->|6| core_diagram_types
   core_render -->|2| core_words
   core_render -->|2| core_style
   core_style -->|6| core_editing
@@ -584,13 +585,13 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4237 | 42 |
-| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7834 | 41 |
+| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7876 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6622 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3346 | 40 |
-| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 23 | 3486 | 40 |
+| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 23 | 3491 | 40 |
+| The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 23 | 3481 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3684 | 40 |
-| The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 22 | 3442 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 20 | 2665 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 18 | 2166 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 17 | 2334 | 40 |
@@ -682,6 +683,7 @@ Areas that import each other, which a split would have to untangle:
 - Plug-ins ↔ Steps, sources and import
 - Settings ↔ Words and languages
 - Exports ↔ Proposals
+- Reading and drawing a note ↔ The rendering rebuild
 - The style graph ↔ Views and untangling
 
 ### Sync between devices (`packages/sync`)
