@@ -271,7 +271,7 @@ flowchart TB
   core_mesh["The graph mesh<br/><i>:Area</i> · 11 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 22 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 14 files"]
-  core_measure["Our own measuring<br/><i>:Area</i> · 5 files"]
+  core_measure["Our own measuring<br/><i>:Area</i> · 7 files"]
   core_routing["Our own link routing<br/><i>:Area</i> · 1 files"]
   core_massive["Huge graphs<br/><i>:Area</i> · 40 files"]
   core_words["Words and languages<br/><i>:Area</i> · 11 files"]
@@ -313,7 +313,7 @@ flowchart TB
   core_ai -->|2| core_plugins
   core_altitude -->|1| core_ai
   core_reading -->|3| core_style
-  core_layout -->|11| core_reading
+  core_layout -->|10| core_reading
   core_reading -->|12| core_words
   core_board -->|1| core_permissions
   core_board -->|16| core_words
@@ -378,6 +378,7 @@ flowchart TB
   core_reading -->|14| core_layout
   core_reading -->|3| core_problems
   core_reading -->|2| core_editing
+  core_measure -->|8| core_layout
   core_massive -->|1| core_views
   core_massive -->|15| core_reading
   core_massive -->|6| core_mesh
@@ -439,13 +440,14 @@ flowchart TB
   core_entry -->|8| core_connectors
   core_entry -->|8| core_steps
   core_entry -->|5| core_plugins
-  core_entry -->|6| core_layout
+  core_entry -->|5| core_layout
   core_entry -->|5| core_problems
   core_entry -->|6| core_words
   core_entry -->|2| core_first_run
   core_entry -->|3| core_properties
   core_entry -->|5| core_links_images
   core_entry -->|2| core_diagram_types
+  core_entry -->|1| core_measure
   core_entry -->|3| core_massive
   core_entry -->|1| core_notes
   core_entry -->|1| core_claude_gate
@@ -471,7 +473,6 @@ flowchart TB
   core_layout -->|1| core_views
   core_layout -->|2| core_words
   core_layout -->|3| core_style
-  core_measure -->|4| core_layout
   core_style -->|14| core_layout
   core_lenses -->|1| core_words
   core_paths -->|12| core_reading
@@ -525,7 +526,7 @@ flowchart TB
   core_export -->|1| core_proposals
   core_export -->|1| core_problems
   core_export -->|1| core_massive
-  core_reading -->|1| core_measure
+  core_reading -->|2| core_measure
   core_reading -->|1| core_render
   core_render -->|9| core_layout
   core_render -->|5| core_reading
@@ -588,11 +589,11 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4239 | 42 |
-| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7949 | 41 |
+| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7951 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6675 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3346 | 40 |
-| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 23 | 3491 | 40 |
+| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 23 | 3465 | 40 |
 | The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 23 | 3481 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 22 | 3684 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 22 | 2835 | 40 |
@@ -611,11 +612,11 @@ flowchart TB
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 8 | 1613 | 40 |
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
+| Our own measuring | Reads the DOT the core writes and sizes every box, label and table itself, with no Graphviz. | §53 | 7 | 1118 | 40 |
 | Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. The layout block of places, kept apart from the data, is read with the same reader. | §70 | 6 | 1063 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 6 | 835 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 6 | 1283 | 40 |
-| Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 508 | 40 |
-| Our own measuring | Reads the DOT the core writes and sizes every box, label and table itself, with no Graphviz. | §53 | 5 | 1060 | 40 |
+| Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 509 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
 | Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder, the graphs and things last opened, the notes' earlier versions. | §10 | 5 | 287 | 40 |
 | Notes on things | The `///` comment lines a thing or link owns, and the note they make. | §24 | 4 | 305 | 40 |
