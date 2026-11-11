@@ -91,7 +91,7 @@ gantt
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 7 / 9 | ⏳ Later | — |
 | Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 4 / 21 | ⏳ Later | — |
-| Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 5 / 6 | ⏳ Later | — |
+| Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 6 / 8 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 3 / 3 | ✅ Done | — |
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 18 / 30 | ⏳ Later | — |
 | Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 (estimate) | 0 / 10 | ⏳ Later | — |
@@ -298,7 +298,7 @@ gantt
 
 ### Wave 34 · Held: massive graphs read in parts
 
-- **Massive graphs read in parts** (Z2): 5 of 6 proved
+- **Massive graphs read in parts** (Z2): 6 of 8 proved
 
 ### Wave 35 · Held: storage of your choice
 
@@ -313,4 +313,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 0 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`ee6dd3f`](https://github.com/rogerbucks/thoughtknot/commit/ee6dd3fdf3f1129bedc18c5cf1d83343a9fdd251) on 11 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`97bb40d`](https://github.com/rogerbucks/thoughtknot/commit/97bb40d39398316ed8f832403ca66b41381cdab6) on 11 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
