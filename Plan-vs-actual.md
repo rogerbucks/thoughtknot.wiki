@@ -80,39 +80,39 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 
 | Day | Proved that day | Proved in all |
 |---|---|---|
-| 9 Oct 2026 | 149 | 149 |
-| 10 Oct 2026 | 25 | 174 |
-| 11 Oct 2026 | 17 | 191 |
-| 12 Oct 2026 | 3 | 194 |
-| 13 Oct 2026 | 86 | 280 |
-| 14 Oct 2026 | 51 | 331 |
-| 15 Oct 2026 | 18 | 349 |
-| 16 Oct 2026 | 28 | 377 |
-| 17 Oct 2026 | 12 | 389 |
-| 18 Oct 2026 | 31 | 420 |
-| 19 Oct 2026 | 30 | 450 |
-| 20 Oct 2026 | 28 | 478 |
-| 21 Oct 2026 | 16 | 494 |
-| 22 Oct 2026 | 50 | 544 |
-| 23 Oct 2026 | 43 | 587 |
-| 24 Oct 2026 | 115 | 702 |
-| 25 Oct 2026 | 41 | 743 |
-| 26 Oct 2026 | 4 | 747 |
-| 27 Oct 2026 | 4 | 751 |
-| 28 Oct 2026 | 62 | 813 |
-| 29 Oct 2026 | 18 | 831 |
-| 30 Oct 2026 | 18 | 849 |
-| 31 Oct 2026 | 12 | 861 |
-| 1 Nov 2026 | 38 | 899 |
-| 2 Nov 2026 | 10 | 909 |
-| 3 Nov 2026 | 45 | 954 |
-| 4 Nov 2026 | 33 | 987 |
-| 5 Nov 2026 | 35 | 1022 |
-| 6 Nov 2026 | 45 | 1067 |
-| 7 Nov 2026 | 19 | 1086 |
-| 8 Nov 2026 | 20 | 1106 |
-| 9 Nov 2026 | 2 | 1108 |
-| 11 Nov 2026 | 2 | 1110 |
+| 9 Oct 2026 | 148 | 148 |
+| 10 Oct 2026 | 25 | 173 |
+| 11 Oct 2026 | 17 | 190 |
+| 12 Oct 2026 | 3 | 193 |
+| 13 Oct 2026 | 86 | 279 |
+| 14 Oct 2026 | 51 | 330 |
+| 15 Oct 2026 | 18 | 348 |
+| 16 Oct 2026 | 28 | 376 |
+| 17 Oct 2026 | 12 | 388 |
+| 18 Oct 2026 | 31 | 419 |
+| 19 Oct 2026 | 30 | 449 |
+| 20 Oct 2026 | 28 | 477 |
+| 21 Oct 2026 | 16 | 493 |
+| 22 Oct 2026 | 50 | 543 |
+| 23 Oct 2026 | 43 | 586 |
+| 24 Oct 2026 | 115 | 701 |
+| 25 Oct 2026 | 41 | 742 |
+| 26 Oct 2026 | 4 | 746 |
+| 27 Oct 2026 | 4 | 750 |
+| 28 Oct 2026 | 62 | 812 |
+| 29 Oct 2026 | 18 | 830 |
+| 30 Oct 2026 | 18 | 848 |
+| 31 Oct 2026 | 12 | 860 |
+| 1 Nov 2026 | 38 | 898 |
+| 2 Nov 2026 | 10 | 908 |
+| 3 Nov 2026 | 45 | 953 |
+| 4 Nov 2026 | 33 | 986 |
+| 5 Nov 2026 | 35 | 1021 |
+| 6 Nov 2026 | 45 | 1066 |
+| 7 Nov 2026 | 19 | 1085 |
+| 8 Nov 2026 | 20 | 1105 |
+| 9 Nov 2026 | 2 | 1107 |
+| 11 Nov 2026 | 2 | 1109 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`4af4b53`](https://github.com/rogerbucks/thoughtknot/commit/4af4b5312cc2f584f9e4014bd26203999a16cee3) on 11 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`1d48ef2`](https://github.com/rogerbucks/thoughtknot/commit/1d48ef285667543c93a97e35b21e5a8fa020754f) on 11 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

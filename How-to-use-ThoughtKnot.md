@@ -194,7 +194,6 @@ itself, so it is always complete.
 | **Fold busy things** | Whether a thing with many links draws them folded into one stub marked with their count; a graph’s View menu can change it. | On, Off |
 | **Fold groups** | Whether each group draws as one box showing how many things it holds; a graph’s View menu can change it. | On, Off |
 | **Bundle links between groups** | Whether links running between the same two groups share one trunk; a graph’s View menu can change it. | On, Off |
-| **Lay out with ThoughtKnot** | Whether ThoughtKnot lays graphs out itself, the default. Off lays them out with Graphviz, as before. | On, Off |
 | **Lanes by kind** | Whether kinds that link in order each get a lane, or a plane in space; a graph’s View menu can change it. | On, Off |
 | **Draw notes as callouts** | Whether each note written above a thing or link is drawn on the drawing as a callout, joined to its thing by a dashed line. Off unless you turn it on; a note always shows in its thing’s details. | On, Off |
 | **New rendering** | Draws graphs that have subjects and areas with the new rendering: clouds, roads and names, one level per scroll step. On unless you turn it off; off draws them as before. | Off, On |
