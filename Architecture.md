@@ -272,6 +272,7 @@ flowchart TB
   core_plugins["Plug-ins<br/><i>:Area</i> · 22 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 14 files"]
   core_measure["Our own measuring<br/><i>:Area</i> · 5 files"]
+  core_routing["Our own link routing<br/><i>:Area</i> · 1 files"]
   core_massive["Huge graphs<br/><i>:Area</i> · 40 files"]
   core_words["Words and languages<br/><i>:Area</i> · 11 files"]
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 42 files"]
@@ -370,6 +371,7 @@ flowchart TB
   core_views -->|15| core_words
   core_views -->|3| core_properties
   core_layout -->|13| core_plugins
+  core_layout -->|1| core_routing
   core_words -->|2| core_reading
   core_reading -->|1| core_notes
   core_reading -->|3| core_paths
@@ -586,7 +588,7 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4239 | 42 |
-| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7876 | 41 |
+| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 41 | 7949 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6622 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3346 | 40 |
@@ -627,6 +629,7 @@ flowchart TB
 | Permissions | Who may read or write a thing through a surface the engine serves, and how a change is previewed and confirmed. | §39 | 2 | 503 | 40 |
 | Lenses | The lenses a person can open: the ready-made ones, the saved ones, and how often and how lately each is run. | §33 | 2 | 198 | 40 |
 | Build and command line | The build of the layout worker, and the layout source written from the command line. | §9 | 2 | 61 | 40 |
+| Our own link routing | Draws the links a person chose right-angled, across and down round the boxes in their way, with no Graphviz. | §25 | 1 | 376 | 40 |
 | Temporal security | What time can undo, and the rules that stop it: erasure through history, clocks, replay and expiry checked at use. | §65 | 1 | 280 | 40 |
 | What Claude may see | What the browser editor may show Claude, and never a credential. | §26 | 1 | 174 | 40 |
 
