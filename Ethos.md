@@ -1,6 +1,6 @@
 # Ethos
 
-What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 31 of 43 rules checked automatically.
+What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 32 of 43 rules checked automatically.
 
 ## 1. Everyone can use it
 
@@ -126,10 +126,10 @@ A tool that always agrees can feed a grand plan, a wrong guess or a worry loop. 
 | Rule | State | Checked by |
 |---|---|---|
 | Every AI suggestion says in words how sure it is and what it rests on. | ✅ Checked automatically | `ai_says_how_sure` |
-| Asked to judge an idea, AI gives the case against as well as the case for, as links the person can keep or drop. | 🟡 Being built (0 of 1 proved) | `ai_both_sides` |
+| Asked to judge an idea, AI gives the case against as well as the case for, as links the person can keep or drop. | ✅ Checked automatically | `ai_both_sides` |
 | An AI reading of tone or intent is shown as a guess to check, never as a verdict. | 🟡 Being built (0 of 1 proved) | `ai_guess_label` |
 
 A name in the last column is a requirement in [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`dc01ba9`](https://github.com/rogerbucks/thoughtknot/commit/dc01ba92632706bb9e0e1b79291a7cd3af5fd77e) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`4fbe653`](https://github.com/rogerbucks/thoughtknot/commit/4fbe65384f408a9037f06c7d4b27ad450d4846a3) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
