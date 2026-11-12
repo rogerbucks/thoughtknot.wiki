@@ -1,6 +1,6 @@
 # Ethos
 
-What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 37 of 43 rules checked automatically.
+What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 38 of 43 rules checked automatically.
 
 ## 1. Everyone can use it
 
@@ -99,7 +99,7 @@ The same person can do their best or their worst work depending on the setting a
 |---|---|---|
 | Settings are named by what they do for the reader, never by a diagnosis. | ✅ Checked automatically | `view_presets_by_need` |
 | A lighter view is one step away on a hard day, and a person's own setups are kept for each place they work. | ✅ Checked automatically | `controls_zen`, `view_presets_scoped` |
-| Supports mix: a person can take parts of two presets, such as calm motion with focus support, as needs rarely come one at a time. | 🟡 Being built (0 of 1 proved) | `presets_mix` |
+| Supports mix: a person can take parts of two presets, such as calm motion with focus support, as needs rarely come one at a time. | ✅ Checked automatically | `presets_mix` |
 
 ## 10. Guard attention, never harvest it
 
@@ -132,4 +132,4 @@ A tool that always agrees can feed a grand plan, a wrong guess or a worry loop. 
 A name in the last column is a requirement in [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`b477e9a`](https://github.com/rogerbucks/thoughtknot/commit/b477e9a7a1362ec3ec292685f6ab44f1073ac77c) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`45953ea`](https://github.com/rogerbucks/thoughtknot/commit/45953eab6c0d39daaf33da3c35454270490b9d64) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
