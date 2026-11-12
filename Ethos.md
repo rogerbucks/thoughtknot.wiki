@@ -1,6 +1,6 @@
 # Ethos
 
-What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 36 of 43 rules checked automatically.
+What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 37 of 43 rules checked automatically.
 
 ## 1. Everyone can use it
 
@@ -43,7 +43,7 @@ Notes hold private thoughts. Nothing leaves the device unless the person sends i
 |---|---|---|
 | No network request of its own: no analytics, no update checks, no remote images. | ✅ Checked automatically | `offline_and_mobile_apis` |
 | AI is off until the person turns it on, they see what will be sent before it goes, and nothing goes in the background or above a note's classification. | ✅ Checked automatically | `ai_off_until_chosen`, `seen_before_sent`, `never_in_background`, `never_above_ceiling`, `never_credential` |
-| ThoughtKnot never guesses a condition from how a person uses it, writes or draws, and never sends such a signal anywhere. | 🟡 Being built (0 of 1 proved) | `no_condition_guess` |
+| ThoughtKnot never guesses a condition from how a person uses it, writes or draws, and never sends such a signal anywhere. | ✅ Checked automatically | `no_condition_guess` |
 
 ## 5. The person decides
 
@@ -132,4 +132,4 @@ A tool that always agrees can feed a grand plan, a wrong guess or a worry loop. 
 A name in the last column is a requirement in [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`13b2b1f`](https://github.com/rogerbucks/thoughtknot/commit/13b2b1f09d46d603d0139792abcb4c64a46b2605) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`b477e9a`](https://github.com/rogerbucks/thoughtknot/commit/b477e9a7a1362ec3ec292685f6ab44f1073ac77c) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
