@@ -265,7 +265,7 @@ flowchart TB
   core_export["Exports<br/><i>:Area</i> · 17 files"]
   core_proposals["Proposals<br/><i>:Area</i> · 14 files"]
   core_links_images["Links and images<br/><i>:Area</i> · 8 files"]
-  core_ai["Sending to an AI<br/><i>:Area</i> · 17 files"]
+  core_ai["Sending to an AI<br/><i>:Area</i> · 18 files"]
   core_steps["Steps, sources and import<br/><i>:Area</i> · 8 files"]
   core_settings["Settings<br/><i>:Area</i> · 15 files"]
   core_mesh["The graph mesh<br/><i>:Area</i> · 11 files"]
@@ -301,10 +301,10 @@ flowchart TB
   core_editing -->|4| core_properties
   core_editing -->|3| core_problems
   core_editing -->|8| core_words
-  core_ai -->|13| core_reading
-  core_ai -->|15| core_proposals
+  core_ai -->|15| core_reading
+  core_ai -->|16| core_proposals
   core_ai -->|2| core_editing
-  core_ai -->|15| core_words
+  core_ai -->|16| core_words
   core_ai -->|7| core_settings
   core_ai_systems -->|1| core_permissions
   core_ai -->|10| core_style
@@ -588,7 +588,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4248 | 42 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4254 | 42 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6675 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
@@ -599,8 +599,8 @@ flowchart TB
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 22 | 2835 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 19 | 2268 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 18 | 2166 | 40 |
+| Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 18 | 2564 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 17 | 2334 | 40 |
-| Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 17 | 2502 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2438 | 40 |
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 15 | 1730 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 14 | 2208 | 40 |

@@ -1,6 +1,6 @@
 # Ethos
 
-What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 29 of 43 rules checked automatically.
+What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 30 of 43 rules checked automatically.
 
 ## 1. Everyone can use it
 
@@ -53,7 +53,7 @@ An AI may suggest, but only the person changes their graph.
 |---|---|---|
 | An AI's answer is a proposal, accepted or rejected by the person one change at a time. | ✅ Checked automatically | `answers_are_proposals`, `person_decides`, `proposal_one_by_one` |
 | Where an AI helped, it says so. | ✅ Checked automatically | `ai_disclosed` |
-| An AI edit is the smallest change that does the job; it rewrites only when asked, so the person's own voice stays. | 🟡 Being built (0 of 1 proved) | `ai_smallest_edit` |
+| An AI edit is the smallest change that does the job; it rewrites only when asked, so the person's own voice stays. | ✅ Checked automatically | `ai_smallest_edit` |
 
 ## 6. Checked, not promised
 
@@ -132,4 +132,4 @@ A tool that always agrees can feed a grand plan, a wrong guess or a worry loop. 
 A name in the last column is a requirement in [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`25829c8`](https://github.com/rogerbucks/thoughtknot/commit/25829c817a17e4f82c1b3cedad3a1f2afc76df47) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`6f098d0`](https://github.com/rogerbucks/thoughtknot/commit/6f098d0c84fa049de436c06fb6a154673967c90a) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
