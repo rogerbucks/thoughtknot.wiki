@@ -90,7 +90,7 @@ gantt
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 7 / 9 | ⏳ Later | — |
-| Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 6 / 21 | ⏳ Later | — |
+| Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 7 / 21 | ⏳ Later | — |
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 7 / 8 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 3 / 3 | ✅ Done | — |
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 20 / 30 | ⏳ Later | — |
@@ -292,7 +292,7 @@ gantt
 
 ### Wave 33 · Held: data tables and cubes
 
-- **Data tables and cubes** (E1): 2 of 5 proved
+- **Data tables and cubes** (E1): 3 of 5 proved
 - **Connectors for text, CSV, Excel and SQLite files** (CN2): 1 of 5 proved
 - **Data formats: files as sources, content and parallel views** (DF1): 3 of 11 proved
 
@@ -313,4 +313,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 9 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`45953ea`](https://github.com/rogerbucks/thoughtknot/commit/45953eab6c0d39daaf33da3c35454270490b9d64) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`f0cb74c`](https://github.com/rogerbucks/thoughtknot/commit/f0cb74c32e555a1ddeb8330e3d743c6fc822e3e4) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
