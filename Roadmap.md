@@ -94,7 +94,7 @@ gantt
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 7 / 8 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 3 / 3 | ✅ Done | — |
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 20 / 30 | ⏳ Later | — |
-| Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 (estimate) | 3 / 10 | ⏳ Later | — |
+| Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 (estimate) | 4 / 10 | ⏳ Later | — |
 | Roger’s held changes, after all waves | 13 Feb 2027 to 20 Feb 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
@@ -311,6 +311,6 @@ gantt
 
 ### Wave 37 · Held: ethos rules from the neurodivergence report
 
-- **Ethos rules from the neurodivergence report** (ET1): 3 of 10 proved
+- **Ethos rules from the neurodivergence report** (ET1): 4 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`4fbe653`](https://github.com/rogerbucks/thoughtknot/commit/4fbe65384f408a9037f06c7d4b27ad450d4846a3) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`88006a1`](https://github.com/rogerbucks/thoughtknot/commit/88006a1a33b30f5acde2d0b9068e58aea18ce824) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

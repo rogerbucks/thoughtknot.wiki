@@ -1,6 +1,6 @@
 # Ethos
 
-What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 32 of 43 rules checked automatically.
+What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 33 of 43 rules checked automatically.
 
 ## 1. Everyone can use it
 
@@ -89,7 +89,7 @@ A reader who loses their place loses their thought. Whatever the view or the pro
 | Every change of view has a way back: a group folds back where it opened, and a preset can be undone in one step. | ✅ Checked automatically | `cluster_fold_back`, `view_presets_predictable` |
 | Orientation cues stay: the minimap shows the whole drawing and where the view is, and the thing in focus is always marked. | ✅ Checked automatically | `orientation_cues`, `mini_map`, `mini_map_shape`, `space_mini_map` |
 | These rules hold for every user interaction in every view and projection (2D, 2.5D, 3D), tuned to each, never in one view only. | 👤 Checked by a person | Reviewed in each pull request that touches a view or an interaction (CONTRIBUTING.md). |
-| An update never changes a person's saved views, presets or shortcuts without saying so first, so routines built on the app survive. | 🟡 Being built (0 of 1 proved) | `routines_survive_update` |
+| An update never changes a person's saved views, presets or shortcuts without saying so first, so routines built on the app survive. | ✅ Checked automatically | `routines_survive_update` |
 
 ## 9. Change the setting, not the person
 
@@ -132,4 +132,4 @@ A tool that always agrees can feed a grand plan, a wrong guess or a worry loop. 
 A name in the last column is a requirement in [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`4fbe653`](https://github.com/rogerbucks/thoughtknot/commit/4fbe65384f408a9037f06c7d4b27ad450d4846a3) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`88006a1`](https://github.com/rogerbucks/thoughtknot/commit/88006a1a33b30f5acde2d0b9068e58aea18ce824) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

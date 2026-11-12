@@ -267,7 +267,7 @@ flowchart TB
   core_links_images["Links and images<br/><i>:Area</i> · 8 files"]
   core_ai["Sending to an AI<br/><i>:Area</i> · 20 files"]
   core_steps["Steps, sources and import<br/><i>:Area</i> · 8 files"]
-  core_settings["Settings<br/><i>:Area</i> · 15 files"]
+  core_settings["Settings<br/><i>:Area</i> · 16 files"]
   core_mesh["The graph mesh<br/><i>:Area</i> · 11 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 22 files"]
   core_storage["Storage and changes<br/><i>:Area</i> · 14 files"]
@@ -419,7 +419,7 @@ flowchart TB
   core_links_images -->|1| core_entry
   core_entry -->|4| core_board
   core_entry -->|2| core_lenses
-  core_entry -->|10| core_settings
+  core_entry -->|11| core_settings
   core_entry -->|16| core_style
   core_entry -->|1| core_export_code
   core_entry -->|15| core_export
@@ -521,7 +521,7 @@ flowchart TB
   core_style -->|2| core_plugins
   core_style -->|1| core_view_types
   core_paths -->|1| core_proposals
-  core_settings -->|6| core_words
+  core_settings -->|9| core_words
   core_process -->|1| core_runs
   core_proposals -->|1| core_problems
   core_proposals -->|1| core_export
@@ -590,7 +590,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4314 | 42 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4320 | 42 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6675 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5251 | 40 |
@@ -604,10 +604,10 @@ flowchart TB
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 19 | 2681 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 18 | 2166 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2438 | 40 |
+| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 16 | 1780 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 15 | 2306 | 40 |
-| Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 15 | 1730 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2221 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 12 | 1017 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 12 | 1018 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 11 | 1483 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1116 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
