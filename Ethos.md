@@ -1,6 +1,6 @@
 # Ethos
 
-What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 35 of 43 rules checked automatically.
+What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 36 of 43 rules checked automatically.
 
 ## 1. Everyone can use it
 
@@ -107,7 +107,7 @@ Attention follows interest, so an endlessly new tool can eat the hour meant for 
 
 | Rule | State | Checked by |
 |---|---|---|
-| No streaks, badges, endless feeds, nags or pings meant to bring a person back. | 🟡 Being built (0 of 1 proved) | `no_hooks` |
+| No streaks, badges, endless feeds, nags or pings meant to bring a person back. | ✅ Checked automatically | `no_hooks` |
 | A person can set a time box for AI sessions and quiet hours, after which AI waits until the next day. | ✅ Checked automatically | `ai_time_box` |
 
 ## 11. Work lands where it lives
@@ -132,4 +132,4 @@ A tool that always agrees can feed a grand plan, a wrong guess or a worry loop. 
 A name in the last column is a requirement in [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`5b3728e`](https://github.com/rogerbucks/thoughtknot/commit/5b3728eaba74f7442328de7ac47737f4e7869bcc) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`13b2b1f`](https://github.com/rogerbucks/thoughtknot/commit/13b2b1f09d46d603d0139792abcb4c64a46b2605) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
