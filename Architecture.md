@@ -227,7 +227,7 @@ flowchart TB
 | Clusters | Clusters and their centroids, cycles, groups for a huge graph, and how tightly each cluster holds. | §31 | 5 | 605 | 40 |
 | The library's entry point | The one API every caller requires, the command-line checker and its build. | §51 | 3 | 356 | 40 |
 | Calculated values | A schema's calculated properties worked out each time: units, gaps counted, loops named, and a basis for a kept copy. | §57 | 3 | 588 | 40 |
-| Views as text | Every view of a graph, and relationships, legends and paths written as Mermaid text. | §7 | 2 | 93 | 40 |
+| Views as text | Every view of a graph, and relationships, legends and paths written as Mermaid text. | §7 | 2 | 134 | 40 |
 | Altitude | Altitude as a query parameter, audience profiles, and the altitude and topic index. | §32 | 2 | 293 | 40 |
 | The process core | The eight kinds every process view reads, transitions and guards, and a run's log with its current states. | §34 | 2 | 314 | 40 |
 | The layout source | The Graphviz layout source the core hands to its worker, the same byte for byte as the Python one. | §9 | 1 | 345 | 40 |
@@ -589,7 +589,7 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4234 | 42 |
-| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8022 | 41 |
+| Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6675 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5230 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3346 | 40 |
