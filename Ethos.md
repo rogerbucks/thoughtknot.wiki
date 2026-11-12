@@ -1,6 +1,6 @@
 # Ethos
 
-What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 38 of 43 rules checked automatically.
+What ThoughtKnot stands for, and the rules that follow from it. Each rule says how it is checked, so anyone can see whether it holds. 39 of 43 rules checked automatically.
 
 ## 1. Everyone can use it
 
@@ -117,7 +117,7 @@ A plan left in a chat is a plan nobody opens again. What the person or an AI wor
 | Rule | State | Checked by |
 |---|---|---|
 | An AI answer worth keeping becomes a change to a note or a graph that the person accepts; nothing useful lives only in a chat panel. | ✅ Checked automatically | `answers_are_proposals` |
-| After a break, the app shows where the person was and what changed since. | 🟡 Being built (0 of 1 proved) | `since_you_left` |
+| After a break, the app shows where the person was and what changed since. | ✅ Checked automatically | `since_you_left` |
 
 ## 12. Honest, not agreeable
 
@@ -132,4 +132,4 @@ A tool that always agrees can feed a grand plan, a wrong guess or a worry loop. 
 A name in the last column is a requirement in [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`f0cb74c`](https://github.com/rogerbucks/thoughtknot/commit/f0cb74c32e555a1ddeb8330e3d743c6fc822e3e4) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`3c1276f`](https://github.com/rogerbucks/thoughtknot/commit/3c1276fdc1eabeafd0cb36d4473c7946493d8f10) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

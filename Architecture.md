@@ -291,7 +291,7 @@ flowchart TB
   core_lenses["Lenses<br/><i>:Area</i> · 2 files"]
   core_claude_gate["What Claude may see<br/><i>:Area</i> · 1 files"]
   core_tools["Build and command line<br/><i>:Area</i> · 2 files"]
-  core_hosts["Host helpers<br/><i>:Area</i> · 5 files"]
+  core_hosts["Host helpers<br/><i>:Area</i> · 6 files"]
   core_view_types["View types<br/><i>:Area</i> · 25 files"]
   core_render["The rendering rebuild<br/><i>:Area</i> · 23 files"]
   core_tools -->|2| core_reading
@@ -412,7 +412,7 @@ flowchart TB
   core_problems -->|1| core_entry
   core_hosts -->|1| core_ai
   core_hosts -->|2| core_layout
-  core_hosts -->|1| core_words
+  core_hosts -->|2| core_words
   core_hosts -->|1| core_settings
   core_connectors -->|1| core_problems
   core_links_images -->|6| core_words
@@ -440,6 +440,7 @@ flowchart TB
   core_plugins -->|2| core_view_types
   core_mesh -->|3| core_process
   core_mesh -->|4| core_runs
+  core_profiles -->|1| core_hosts
   core_entry -->|5| core_paths
   core_entry -->|11| core_connectors
   core_entry -->|8| core_steps
@@ -591,7 +592,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4380 | 42 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4396 | 42 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6675 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5263 | 40 |
@@ -620,8 +621,8 @@ flowchart TB
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 6 | 838 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 6 | 1283 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 509 | 40 |
-| Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 349 | 40 |
-| Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder, the graphs and things last opened, the notes' earlier versions. | §10 | 5 | 287 | 40 |
+| Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder, the graphs and things last opened, the notes' earlier versions. | §10 | 6 | 359 | 40 |
+| Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 359 | 40 |
 | Notes on things | The `///` comment lines a thing or link owns, and the note they make. | §24 | 4 | 305 | 40 |
 | Properties and lists | Every property of a thing or link, shown inline or in the inspector, lists among them. | §14 | 4 | 913 | 40 |
 | Altitude | The altitude and topic index of a note, moving between altitudes, drafts at the bands next to a thing, and a transition that changes depth. | §32 | 4 | 231 | 40 |

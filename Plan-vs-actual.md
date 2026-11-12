@@ -2,9 +2,9 @@
 
 When each wave was planned to finish, and when it did. The real dates make later plans better. A requirement counts as proved on the first day main held every test it names as written. The history on main starts on 9 Oct 2026, so work proved before then counts from that day.
 
-- **Waves finished:** 27 of 37 with requirements
-- **Average slip of a finished wave:** -31.0 days
-- **Rate now:** 14.86 a day, over the last seven days
+- **Waves finished:** 28 of 37 with requirements
+- **Average slip of a finished wave:** -33.2 days
+- **Rate now:** 15.00 a day, over the last seven days
 
 ## Waves
 
@@ -46,7 +46,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (first plan to 8 Jan 2027) | 7 / 8 | 23 Oct 2026 | — | — | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (first plan to 12 Jan 2027) | 3 / 3 | 6 Nov 2026 | 6 Nov 2026 | — | 77 days early; 67 days early from the first plan |
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 | 20 / 30 | 6 Nov 2026 | — | — | — |
-| Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 | 9 / 10 | 12 Nov 2026 | — | — | — |
+| Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 | 10 / 10 | 12 Nov 2026 | 12 Nov 2026 | — | 92 days early |
 | Roger’s held changes, after all waves | 13 Feb 2027 to 20 Feb 2027 (first plan to 6 Feb 2027) | — | — | — | — | — |
 
 A release is the first stable one published on or after the wave's last proved day. Slip is the days from the planned end to the last proved day. A wave planned again shows its first planned end too, so the first estimate is judged as well as the latest.
@@ -59,14 +59,13 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 |---|---|---|---|
 | Wave 5 · Automated quality and releases | 1 | 13 Nov 2026 | 3 S, 2 M |
 | Wave 13 · Slice 9 store, sync and network | 1 | 13 Nov 2026 | 5 M, 3 L |
-| Wave 14 · Slice 9 web, corporate and iOS | 13 | 14 Nov 2026 | 1 S, 4 M, 4 L |
+| Wave 14 · Slice 9 web, corporate and iOS | 13 | 13 Nov 2026 | 1 S, 4 M, 4 L |
 | Wave 21 · Held: whiteboard board and graph | 13 | 14 Nov 2026 | 2 M |
 | Wave 31 · Held: AI rules in the graph spec that agree | 1 | 14 Nov 2026 | 1 S |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 2 | 15 Nov 2026 | 1 S, 1 M |
-| Wave 33 · Held: data tables and cubes | 14 | 16 Nov 2026 | 3 M |
+| Wave 33 · Held: data tables and cubes | 14 | 15 Nov 2026 | 3 M |
 | Wave 34 · Held: massive graphs read in parts | 1 | 16 Nov 2026 | 1 M |
 | Wave 36 · Held: rendering rebuilt to a spec | 10 | 16 Nov 2026 | 1 M, 1 L |
-| Wave 37 · Held: ethos rules from the neurodivergence report | 1 | 16 Nov 2026 | 1 L |
 
 ## Capacity each week
 
@@ -113,7 +112,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 8 Nov 2026 | 20 | 1105 |
 | 9 Nov 2026 | 2 | 1107 |
 | 11 Nov 2026 | 4 | 1111 |
-| 12 Nov 2026 | 14 | 1125 |
+| 12 Nov 2026 | 15 | 1126 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`f0cb74c`](https://github.com/rogerbucks/thoughtknot/commit/f0cb74c32e555a1ddeb8330e3d743c6fc822e3e4) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`3c1276f`](https://github.com/rogerbucks/thoughtknot/commit/3c1276fdc1eabeafd0cb36d4473c7946493d8f10) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

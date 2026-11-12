@@ -46,7 +46,7 @@ gantt
   Wave 34 · Held  massive graphs read in parts :2027-01-15, 2027-01-18
   Wave 35 · Held  storage of your choice :done, 2027-01-19, 2027-01-22
   Wave 36 · Held  rendering rebuilt to a spec :2027-01-23, 2027-01-29
-  Wave 37 · Held  ethos rules from the neurodivergence report :2027-01-30, 2027-02-12
+  Wave 37 · Held  ethos rules from the neurodivergence report :done, 2027-01-30, 2027-02-12
   Roger’s held changes  after all waves :2027-02-13, 2027-02-20
   section Releases
   0.4.3 :milestone, 2026-10-13, 0d
@@ -94,7 +94,7 @@ gantt
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 7 / 8 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 3 / 3 | ✅ Done | — |
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 20 / 30 | ⏳ Later | — |
-| Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 (estimate) | 9 / 10 | ⏳ Later | — |
+| Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 (estimate) | 10 / 10 | ✅ Done | — |
 | Roger’s held changes, after all waves | 13 Feb 2027 to 20 Feb 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
@@ -311,6 +311,6 @@ gantt
 
 ### Wave 37 · Held: ethos rules from the neurodivergence report
 
-- **Ethos rules from the neurodivergence report** (ET1): 9 of 10 proved
+- **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`f0cb74c`](https://github.com/rogerbucks/thoughtknot/commit/f0cb74c32e555a1ddeb8330e3d743c6fc822e3e4) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`3c1276f`](https://github.com/rogerbucks/thoughtknot/commit/3c1276fdc1eabeafd0cb36d4473c7946493d8f10) on 12 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
