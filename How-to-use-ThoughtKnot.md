@@ -174,6 +174,8 @@ itself, so it is always complete.
 | **Destination matrix note** | The note that holds the vault’s destination matrix, by its path. A model can then take a row of it in place of a ceiling. | — |
 | **Matrix classes** | Classes of the matrix that go by another name than a classification, one per line as matrix name: classification. A class matched by neither is flagged and never sent. | — |
 | **Public reviewers in this vault** | What a cloud model may be sent from this vault. Off until you choose. You see what one of your notes would send first, and you can turn it off at any time. | Off: private reviewers only, Names, kinds and links only, Note text as well |
+| **Time box for AI** | How long AI may work each day, from the first time you send. After it, AI waits until tomorrow. Off until you set it. | Off: no limit, 15 minutes a day, 30 minutes a day, An hour a day, Two hours a day |
+| **Quiet hours for AI** | Hours when AI never works, in this device’s time. Off until you set them. | Off: none, 9 pm to 7 am, 10 pm to 7 am, 11 pm to 6 am, 8 pm to 8 am |
 
 ### Formatting
 
