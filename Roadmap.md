@@ -89,7 +89,7 @@ gantt
 | Wave 29 · Held: graphs and decisions in Claude chat | 3 Jan 2027 to 4 Jan 2027 (estimate) | 5 / 5 | ✅ Done | — |
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 0 / 1 | ⏳ Later | — |
-| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 7 / 9 | ⏳ Later | — |
+| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 8 / 9 | ⏳ Later | — |
 | Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 7 / 21 | ⏳ Later | — |
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 7 / 8 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 3 / 3 | ✅ Done | — |
@@ -287,7 +287,7 @@ gantt
 
 ### Wave 32 · Held: a graph spec that reads easily, and its smaller gaps
 
-- **A graph spec that reads easily** (GS6): 2 of 4 proved
+- **A graph spec that reads easily** (GS6): 3 of 4 proved
 - **Smaller graph-spec gaps** (GS7): 5 of 5 proved
 
 ### Wave 33 · Held: data tables and cubes
@@ -313,4 +313,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`8a244fd`](https://github.com/rogerbucks/thoughtknot/commit/8a244fdb196f4447102f37de9bdc5a738e0c3767) on 13 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`50f404f`](https://github.com/rogerbucks/thoughtknot/commit/50f404f3e6b3228dfb8e9fc26952cd6565cc485d) on 13 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
