@@ -295,7 +295,7 @@ flowchart TB
   core_tools["Build and command line<br/><i>:Area</i> · 2 files"]
   core_hosts["Host helpers<br/><i>:Area</i> · 6 files"]
   core_view_types["View types<br/><i>:Area</i> · 25 files"]
-  core_render["The rendering rebuild<br/><i>:Area</i> · 23 files"]
+  core_render["The rendering rebuild<br/><i>:Area</i> · 24 files"]
   core_tools -->|2| core_reading
   core_tools -->|1| core_layout
   core_drawing_trust -->|1| core_first_run
@@ -536,6 +536,7 @@ flowchart TB
   core_reading -->|1| core_render
   core_render -->|9| core_layout
   core_render -->|5| core_reading
+  core_render -->|1| core_routing
   core_render -->|5| core_view_types
   core_render -->|6| core_diagram_types
   core_render -->|2| core_words
@@ -600,8 +601,8 @@ flowchart TB
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5263 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3346 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 24 | 3694 | 40 |
+| The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 24 | 3852 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 23 | 3771 | 40 |
-| The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 23 | 3644 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 22 | 2835 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 21 | 2798 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 21 | 2577 | 40 |
