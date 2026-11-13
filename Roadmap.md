@@ -73,7 +73,7 @@ gantt
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 54 / 55 | ⏳ Later | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 70 / 83 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
-| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 22 / 22 | ✅ Done | — |
+| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
@@ -219,7 +219,7 @@ gantt
 
 ### Wave 16 · Held: rules and looks
 
-- **Rules and looks** (RL1): 11 of 11 proved
+- **Rules and looks** (RL1): 12 of 12 proved
 - **A picture for readers without ThoughtKnot** (RP1): 11 of 11 proved
 
 ### Wave 17 · Held: calculated values and the table view
@@ -313,4 +313,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`50f404f`](https://github.com/rogerbucks/thoughtknot/commit/50f404f3e6b3228dfb8e9fc26952cd6565cc485d) on 13 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`6fb26de`](https://github.com/rogerbucks/thoughtknot/commit/6fb26de497a5a8fc0d5a1172062e409764396d1c) on 13 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
