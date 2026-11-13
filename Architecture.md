@@ -168,7 +168,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 63 | 10634 | 63 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 63 | 10635 | 63 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2234 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 17 | 1377 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 14 | 2577 | 40 |
@@ -177,7 +177,7 @@ flowchart TB
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 12 | 1106 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 12 | 1838 | 40 |
 | On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 10 | 979 | 40 |
-| Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 7 | 1162 | 40 |
+| Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 7 | 1216 | 40 |
 | The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 7 | 830 | 40 |
 | Rules on the card | The marks and legend of the style graph's rules, the form that tries or saves a rule, and the intent shown over the drawing. | §56 | 5 | 728 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 5 | 701 | 40 |
@@ -262,7 +262,7 @@ flowchart TB
   core_board["The whiteboard<br/><i>:Area</i> · 18 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 6 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 6 files"]
-  core_views["Views and untangling<br/><i>:Area</i> · 23 files"]
+  core_views["Views and untangling<br/><i>:Area</i> · 24 files"]
   core_paths["Paths and motion<br/><i>:Area</i> · 6 files"]
   core_properties["Properties and lists<br/><i>:Area</i> · 4 files"]
   core_export["Exports<br/><i>:Area</i> · 19 files"]
@@ -278,7 +278,7 @@ flowchart TB
   core_routing["Our own link routing<br/><i>:Area</i> · 1 files"]
   core_massive["Huge graphs<br/><i>:Area</i> · 40 files"]
   core_words["Words and languages<br/><i>:Area</i> · 11 files"]
-  core_word_catalogues["Word catalogues<br/><i>:Area</i> · 42 files"]
+  core_word_catalogues["Word catalogues<br/><i>:Area</i> · 43 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
   core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
   core_connectors["Connectors<br/><i>:Area</i> · 21 files"]
@@ -375,9 +375,9 @@ flowchart TB
   core_style -->|10| core_diagram_types
   core_style -->|23| core_words
   core_massive -->|27| core_layout
-  core_views -->|20| core_reading
+  core_views -->|22| core_reading
   core_views -->|10| core_layout
-  core_views -->|16| core_words
+  core_views -->|17| core_words
   core_views -->|3| core_properties
   core_layout -->|13| core_plugins
   core_layout -->|1| core_routing
@@ -390,7 +390,7 @@ flowchart TB
   core_massive -->|15| core_reading
   core_massive -->|6| core_mesh
   core_views -->|3| core_massive
-  core_views -->|16| core_style
+  core_views -->|21| core_style
   core_export_code -->|1| core_proposals
   core_export -->|1| core_notes
   core_export -->|3| core_layout
@@ -404,6 +404,7 @@ flowchart TB
   core_export -->|5| core_views
   core_export -->|4| core_sketch
   core_massive -->|2| core_plugins
+  core_views -->|4| core_editing
   core_massive -->|8| core_style
   core_views -->|1| core_diagram_types
   core_storage -->|1| core_editing
@@ -428,7 +429,7 @@ flowchart TB
   core_entry -->|1| core_export_code
   core_entry -->|15| core_export
   core_entry -->|1| core_permissions
-  core_entry -->|15| core_views
+  core_entry -->|16| core_views
   core_entry -->|11| core_editing
   core_entry -->|11| core_storage
   core_mesh -->|1| core_editing
@@ -544,7 +545,7 @@ flowchart TB
   core_render -->|2| core_style
   core_style -->|6| core_editing
   core_discover -->|1| core_lenses
-  core_style -->|8| core_views
+  core_style -->|11| core_views
   core_words -->|2| core_settings
   core_settings -->|1| core_layout
   core_settings -->|2| core_ai
@@ -591,19 +592,18 @@ flowchart TB
   core_view_types -->|1| core_reading
   core_view_types -->|1| core_editing
   core_view_types -->|2| core_properties
-  core_views -->|2| core_editing
 ```
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 42 | 4421 | 42 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 43 | 4448 | 43 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6717 | 40 |
-| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5263 | 40 |
+| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5268 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3346 | 40 |
 | The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 25 | 4018 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 24 | 3694 | 40 |
-| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 23 | 3761 | 40 |
+| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 24 | 3880 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 22 | 2835 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 21 | 2798 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 21 | 2577 | 40 |
