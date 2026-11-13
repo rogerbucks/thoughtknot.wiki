@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 28 of 37 with requirements
 - **Average slip of a finished wave:** -33.0 days
-- **Rate now:** 9.00 a day, over the last seven days
+- **Rate now:** 9.14 a day, over the last seven days
 
 ## Waves
 
@@ -73,7 +73,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 
 | Week ending | Max plan used | Proved that week | Note |
 |---|---|---|---|
-| 18 Oct 2026 | — | 229 | First week on record: usage was not written down. |
+| 18 Oct 2026 | — | 228 | First week on record: usage was not written down. |
 
 ## Proved each day
 
@@ -85,35 +85,35 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 12 Oct 2026 | 3 | 193 |
 | 13 Oct 2026 | 86 | 279 |
 | 14 Oct 2026 | 51 | 330 |
-| 15 Oct 2026 | 18 | 348 |
-| 16 Oct 2026 | 28 | 376 |
-| 17 Oct 2026 | 12 | 388 |
-| 18 Oct 2026 | 31 | 419 |
-| 19 Oct 2026 | 30 | 449 |
-| 20 Oct 2026 | 28 | 477 |
-| 21 Oct 2026 | 16 | 493 |
-| 22 Oct 2026 | 50 | 543 |
-| 23 Oct 2026 | 43 | 586 |
-| 24 Oct 2026 | 115 | 701 |
-| 25 Oct 2026 | 41 | 742 |
-| 26 Oct 2026 | 4 | 746 |
-| 27 Oct 2026 | 4 | 750 |
-| 28 Oct 2026 | 62 | 812 |
-| 29 Oct 2026 | 18 | 830 |
-| 30 Oct 2026 | 18 | 848 |
-| 31 Oct 2026 | 12 | 860 |
-| 1 Nov 2026 | 38 | 898 |
-| 2 Nov 2026 | 10 | 908 |
-| 3 Nov 2026 | 45 | 953 |
-| 4 Nov 2026 | 33 | 986 |
-| 5 Nov 2026 | 35 | 1021 |
-| 6 Nov 2026 | 45 | 1066 |
-| 7 Nov 2026 | 19 | 1085 |
-| 8 Nov 2026 | 20 | 1105 |
-| 9 Nov 2026 | 2 | 1107 |
-| 11 Nov 2026 | 4 | 1111 |
-| 12 Nov 2026 | 15 | 1126 |
-| 13 Nov 2026 | 3 | 1129 |
+| 15 Oct 2026 | 17 | 347 |
+| 16 Oct 2026 | 28 | 375 |
+| 17 Oct 2026 | 12 | 387 |
+| 18 Oct 2026 | 31 | 418 |
+| 19 Oct 2026 | 30 | 448 |
+| 20 Oct 2026 | 28 | 476 |
+| 21 Oct 2026 | 16 | 492 |
+| 22 Oct 2026 | 50 | 542 |
+| 23 Oct 2026 | 43 | 585 |
+| 24 Oct 2026 | 115 | 700 |
+| 25 Oct 2026 | 41 | 741 |
+| 26 Oct 2026 | 4 | 745 |
+| 27 Oct 2026 | 4 | 749 |
+| 28 Oct 2026 | 62 | 811 |
+| 29 Oct 2026 | 18 | 829 |
+| 30 Oct 2026 | 18 | 847 |
+| 31 Oct 2026 | 12 | 859 |
+| 1 Nov 2026 | 38 | 897 |
+| 2 Nov 2026 | 10 | 907 |
+| 3 Nov 2026 | 45 | 952 |
+| 4 Nov 2026 | 33 | 985 |
+| 5 Nov 2026 | 35 | 1020 |
+| 6 Nov 2026 | 45 | 1065 |
+| 7 Nov 2026 | 19 | 1084 |
+| 8 Nov 2026 | 20 | 1104 |
+| 9 Nov 2026 | 2 | 1106 |
+| 11 Nov 2026 | 4 | 1110 |
+| 12 Nov 2026 | 15 | 1125 |
+| 13 Nov 2026 | 4 | 1129 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`106e3b6`](https://github.com/rogerbucks/thoughtknot/commit/106e3b66481acd51fdebbb42b66604528ee0c047) on 13 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`be4e27d`](https://github.com/rogerbucks/thoughtknot/commit/be4e27d9a664818238e14182d21b2443e46d8508) on 13 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
