@@ -90,7 +90,7 @@ gantt
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 1 / 1 | ✅ Done | — |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 9 / 9 | ✅ Done | — |
-| Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 9 / 21 | ⏳ Later | — |
+| Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 11 / 21 | ⏳ Later | — |
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 7 / 8 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 3 / 3 | ✅ Done | — |
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 20 / 30 | ⏳ Later | — |
@@ -294,7 +294,7 @@ gantt
 
 - **Data tables and cubes** (E1): 3 of 5 proved
 - **Connectors for text, CSV, Excel and SQLite files** (CN2): 1 of 5 proved
-- **Data formats: files as sources, content and parallel views** (DF1): 5 of 11 proved
+- **Data formats: files as sources, content and parallel views** (DF1): 7 of 11 proved
 
 ### Wave 34 · Held: massive graphs read in parts
 
@@ -313,4 +313,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`e492be3`](https://github.com/rogerbucks/thoughtknot/commit/e492be33a5dd006c72538679e22ac0246d34123a) on 14 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`808f880`](https://github.com/rogerbucks/thoughtknot/commit/808f88046e609f15940a723d4822497877de65a6) on 14 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
