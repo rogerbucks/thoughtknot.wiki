@@ -40,8 +40,8 @@ gantt
   Wave 28 · Held  Claude presents and decides in Claude Code :done, 2027-01-01, 2027-01-02
   Wave 29 · Held  graphs and decisions in Claude chat :done, 2027-01-03, 2027-01-04
   Wave 30 · Held  the graph spec versioned and written down for other programs :done, 2027-01-05, 2027-01-07
-  Wave 31 · Held  AI rules in the graph spec that agree :2027-01-08, 2027-01-09
-  Wave 32 · Held  a graph spec that reads easily  and its smaller gaps :2027-01-10, 2027-01-11
+  Wave 31 · Held  AI rules in the graph spec that agree :done, 2027-01-08, 2027-01-09
+  Wave 32 · Held  a graph spec that reads easily  and its smaller gaps :done, 2027-01-10, 2027-01-11
   Wave 33 · Held  data tables and cubes :2027-01-12, 2027-01-14
   Wave 34 · Held  massive graphs read in parts :2027-01-15, 2027-01-18
   Wave 35 · Held  storage of your choice :done, 2027-01-19, 2027-01-22
@@ -88,8 +88,8 @@ gantt
 | Wave 28 · Held: Claude presents and decides in Claude Code | 1 Jan 2027 to 2 Jan 2027 (estimate) | 6 / 6 | ✅ Done | — |
 | Wave 29 · Held: graphs and decisions in Claude chat | 3 Jan 2027 to 4 Jan 2027 (estimate) | 5 / 5 | ✅ Done | — |
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 10 / 10 | ✅ Done | — |
-| Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 0 / 1 | ⏳ Later | — |
-| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 8 / 9 | ⏳ Later | — |
+| Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 1 / 1 | ✅ Done | — |
+| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 9 / 9 | ✅ Done | — |
 | Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 7 / 21 | ⏳ Later | — |
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 7 / 8 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 3 / 3 | ✅ Done | — |
@@ -283,11 +283,11 @@ gantt
 
 ### Wave 31 · Held: AI rules in the graph spec that agree
 
-- **AI rules in the graph spec that agree** (GS5): 0 of 1 proved
+- **AI rules in the graph spec that agree** (GS5): 1 of 1 proved
 
 ### Wave 32 · Held: a graph spec that reads easily, and its smaller gaps
 
-- **A graph spec that reads easily** (GS6): 3 of 4 proved
+- **A graph spec that reads easily** (GS6): 4 of 4 proved
 - **Smaller graph-spec gaps** (GS7): 5 of 5 proved
 
 ### Wave 33 · Held: data tables and cubes
@@ -313,4 +313,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`83d0268`](https://github.com/rogerbucks/thoughtknot/commit/83d026827853948f58fa555adb3cd7797f917fe9) on 14 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`be91136`](https://github.com/rogerbucks/thoughtknot/commit/be91136253249fdd06ac8c7404c5dfa6bdf2380d) on 14 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
