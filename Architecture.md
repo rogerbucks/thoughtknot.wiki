@@ -281,7 +281,7 @@ flowchart TB
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 43 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
   core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
-  core_connectors["Connectors<br/><i>:Area</i> · 21 files"]
+  core_connectors["Connectors<br/><i>:Area</i> · 22 files"]
   core_temporal["Temporal security<br/><i>:Area</i> · 1 files"]
   core_export_code["Export to code<br/><i>:Area</i> · 3 files"]
   core_ai_systems["AI systems<br/><i>:Area</i> · 3 files"]
@@ -349,11 +349,11 @@ flowchart TB
   core_problems -->|7| core_words
   core_export -->|10| core_words
   core_export -->|3| core_ai
-  core_connectors -->|7| core_ai
+  core_connectors -->|8| core_ai
   core_connectors -->|8| core_reading
   core_connectors -->|4| core_export
-  core_connectors -->|8| core_steps
-  core_connectors -->|13| core_words
+  core_connectors -->|9| core_steps
+  core_connectors -->|14| core_words
   core_plugins -->|1| core_ai
   core_plugins -->|10| core_words
   core_diagram_types -->|2| core_layout
@@ -364,7 +364,7 @@ flowchart TB
   core_diagram_types -->|5| core_words
   core_plugins -->|11| core_storage
   core_connectors -->|1| core_massive
-  core_connectors -->|2| core_layout
+  core_connectors -->|4| core_layout
   core_connectors -->|1| core_claude_gate
   core_steps -->|3| core_export
   core_steps -->|10| core_words
@@ -605,8 +605,8 @@ flowchart TB
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 24 | 3694 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 24 | 3880 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 22 | 2835 | 40 |
+| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 22 | 2756 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 21 | 2798 | 40 |
-| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 21 | 2626 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 19 | 2681 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 18 | 2166 | 40 |
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 18 | 2002 | 40 |
