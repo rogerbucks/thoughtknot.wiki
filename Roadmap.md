@@ -54,6 +54,7 @@ gantt
   0.6.0 :milestone, 2026-10-18, 0d
   0.7.0 :milestone, 2026-10-18, 0d
   0.8.0 :milestone, 2026-11-04, 0d
+  0.9.0 :milestone, 2026-11-14, 0d
 ```
 
 | Wave | Dates | Proved | State | Releases |
@@ -67,7 +68,7 @@ gantt
 | Wave 7 · Language, theming, the standalone app and massive graphs | 28 Oct 2026 to 30 Oct 2026 (estimate) | 41 / 41 | ✅ Done | — |
 | Wave 8 · Clusters, new views and the VS Code plugin | 31 Oct 2026 to 6 Nov 2026 (estimate) | 15 / 15 | ✅ Done | 1 (0.8.0) |
 | Wave 9 · Slice 6 the mesh | 7 Nov 2026 to 13 Nov 2026 (estimate) | 26 / 26 | ✅ Done | — |
-| Wave 10 · Slice 7 clusters, lenses and process | 14 Nov 2026 to 16 Nov 2026 (estimate) | 25 / 25 | ✅ Done | — |
+| Wave 10 · Slice 7 clusters, lenses and process | 14 Nov 2026 to 16 Nov 2026 (estimate) | 25 / 25 | ✅ Done | 1 (0.9.0) |
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 54 / 55 | ⏳ Later | — |
@@ -78,7 +79,7 @@ gantt
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
 | Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 (estimate) | 10 / 10 | ✅ Done | — |
-| Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (estimate) | 10 / 18 | ⏳ Later | — |
+| Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (estimate) | 11 / 18 | ⏳ Later | — |
 | Wave 22 · Held: whiteboard brainstorming and working together | 18 Dec 2026 to 19 Dec 2026 (estimate) | 11 / 11 | ✅ Done | — |
 | Wave 23 · Held: Copilot Cowork skill | 20 Dec 2026 to 21 Dec 2026 (estimate) | 7 / 7 | ✅ Done | — |
 | Wave 24 · Held: text to graph with AI | 22 Dec 2026 to 24 Dec 2026 (estimate) | 7 / 7 | ✅ Done | — |
@@ -241,7 +242,7 @@ gantt
 ### Wave 21 · Held: whiteboard board and graph
 
 - **Whiteboard: the board** (B1): 5 of 10 proved
-- **Whiteboard: board and graph** (B2): 5 of 8 proved
+- **Whiteboard: board and graph** (B2): 6 of 8 proved
 
 ### Wave 22 · Held: whiteboard brainstorming and working together
 
@@ -313,4 +314,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`d59cec3`](https://github.com/rogerbucks/thoughtknot/commit/d59cec3a0ffd1dbf43d9ec3efbffb4701de55a11) on 14 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`83d0268`](https://github.com/rogerbucks/thoughtknot/commit/83d026827853948f58fa555adb3cd7797f917fe9) on 14 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
