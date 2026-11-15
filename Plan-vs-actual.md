@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 30 of 37 with requirements
 - **Average slip of a finished wave:** -34.6 days
-- **Rate now:** 6.57 a day, over the last seven days
+- **Rate now:** 7.29 a day, over the last seven days
 
 ## Waves
 
@@ -60,10 +60,10 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 5 · Automated quality and releases | 1 | 16 Nov 2026 | 3 S, 2 M |
 | Wave 13 · Slice 9 store, sync and network | 1 | 16 Nov 2026 | 5 M, 3 L |
 | Wave 14 · Slice 9 web, corporate and iOS | 13 | 18 Nov 2026 | 1 S, 4 M, 4 L |
-| Wave 21 · Held: whiteboard board and graph | 5 | 19 Nov 2026 | 2 M |
+| Wave 21 · Held: whiteboard board and graph | 5 | 18 Nov 2026 | 2 M |
 | Wave 33 · Held: data tables and cubes | 10 | 20 Nov 2026 | 3 M |
 | Wave 34 · Held: massive graphs read in parts | 1 | 20 Nov 2026 | 1 M |
-| Wave 36 · Held: rendering rebuilt to a spec | 10 | 22 Nov 2026 | 1 M, 1 L |
+| Wave 36 · Held: rendering rebuilt to a spec | 10 | 21 Nov 2026 | 1 M, 1 L |
 
 ## Capacity each week
 
@@ -113,7 +113,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 12 Nov 2026 | 15 | 1125 |
 | 13 Nov 2026 | 4 | 1129 |
 | 14 Nov 2026 | 14 | 1143 |
-| 15 Nov 2026 | 7 | 1150 |
+| 15 Nov 2026 | 12 | 1155 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`0019fb6`](https://github.com/rogerbucks/thoughtknot/commit/0019fb6d17623d5d1a8dcacf5f8747c110919d05) on 15 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`1a4fae9`](https://github.com/rogerbucks/thoughtknot/commit/1a4fae9de4ea7c6f56992fc377191f6dc81ac5e4) on 15 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
