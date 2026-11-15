@@ -281,7 +281,7 @@ flowchart TB
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 43 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
   core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
-  core_connectors["Connectors<br/><i>:Area</i> · 24 files"]
+  core_connectors["Connectors<br/><i>:Area</i> · 26 files"]
   core_temporal["Temporal security<br/><i>:Area</i> · 1 files"]
   core_export_code["Export to code<br/><i>:Area</i> · 3 files"]
   core_ai_systems["AI systems<br/><i>:Area</i> · 3 files"]
@@ -357,7 +357,7 @@ flowchart TB
   core_connectors -->|8| core_reading
   core_connectors -->|4| core_export
   core_connectors -->|10| core_steps
-  core_connectors -->|15| core_words
+  core_connectors -->|16| core_words
   core_plugins -->|1| core_ai
   core_plugins -->|10| core_words
   core_diagram_types -->|2| core_layout
@@ -600,15 +600,15 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 43 | 4492 | 43 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 43 | 4500 | 43 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6717 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5268 | 40 |
+| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 26 | 3480 | 40 |
 | The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 26 | 4160 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3346 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 24 | 3694 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 24 | 3880 | 40 |
-| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 24 | 2971 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 23 | 2798 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 22 | 2835 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 21 | 2800 | 40 |

@@ -19,4 +19,4 @@ Questions still waiting for an answer, by the slice that needs them first.
 - **Q-10** Which ready-made or custom tooling gives access across devices?
 
 ---
-_Made from `requirements/editor-requirements.md` at [`a36484e`](https://github.com/rogerbucks/thoughtknot/commit/a36484e7b0bb4bf0338033d41979d5bc2c2cf7d1) on 15 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`123ae70`](https://github.com/rogerbucks/thoughtknot/commit/123ae7079792d2b701d8f648016ee757dabbc278) on 15 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
