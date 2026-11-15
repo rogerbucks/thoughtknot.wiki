@@ -90,7 +90,7 @@ flowchart TB
   display_space["The space view<br/><i>:Area</i> · 15 files"]
   display_details["Details and quick info<br/><i>:Area</i> · 12 files"]
   display_levels["Levels of detail<br/><i>:Area</i> · 13 files"]
-  display_stage["The new rendering's stage<br/><i>:Area</i> · 16 files"]
+  display_stage["The new rendering's stage<br/><i>:Area</i> · 17 files"]
   display_untangle["Untangling<br/><i>:Area</i> · 7 files"]
   display_controls["On-screen controls<br/><i>:Area</i> · 10 files"]
   display_rules["Rules on the card<br/><i>:Area</i> · 5 files"]
@@ -173,13 +173,13 @@ flowchart TB
 | The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 63 | 10640 | 63 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2239 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 17 | 1377 | 40 |
-| The new rendering's stage | Helpers of the new rendering's stage: dragging an item to a place, the glide, the camera keys, the angle it looks from (flat, tilted or the globe) and the mini-map. | §68 | 16 | 2075 | 40 |
+| The new rendering's stage | Helpers of the new rendering's stage: dragging an item to a place, the glide, the camera keys, the angle it looks from (flat, tilted or the globe) and the mini-map. | §68 | 17 | 2253 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 15 | 2755 | 40 |
 | Levels of detail | Big items first, detail on zoom: the clouds that draw each level, their names, the level badge, the cloud card, calm hover and the undo of a move. | §68 | 13 | 1586 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 12 | 1106 | 40 |
 | The whiteboard opened | A board opened in a host: panned and zoomed as a drawing, its items dragged, and every edit by keyboard said aloud. | §45 | 12 | 1406 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 12 | 1838 | 40 |
-| On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 10 | 981 | 40 |
+| On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 10 | 982 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 7 | 1216 | 40 |
 | The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 7 | 830 | 40 |
 | Rules on the card | The marks and legend of the style graph's rules, the form that tries or saves a rule, and the intent shown over the drawing. | §56 | 5 | 728 | 40 |
@@ -603,7 +603,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 45 | 4586 | 45 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 45 | 4595 | 45 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6717 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5268 | 40 |
@@ -620,7 +620,7 @@ flowchart TB
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2446 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 15 | 2311 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2221 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 12 | 1034 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 12 | 1044 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 11 | 1483 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1116 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
@@ -628,7 +628,7 @@ flowchart TB
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Our own measuring | Reads the DOT the core writes and sizes every box, label and table itself, with no Graphviz. | §53 | 7 | 1123 | 40 |
-| Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. The layout block of places, kept apart from the data, is read with the same reader. | §70 | 6 | 1155 | 40 |
+| Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. The layout block of places, kept apart from the data, is read with the same reader. | §70 | 6 | 1257 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 6 | 838 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 6 | 1283 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 509 | 40 |
