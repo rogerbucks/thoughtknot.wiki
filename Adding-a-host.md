@@ -4,7 +4,7 @@ A host is an app the editor is shown in: Obsidian, the browser editor from Claud
 and VS Code. The editor draws everything itself with the web page. A host gives only the few things that it alone
 decides, through one interface, `DisplayHost`.
 
-> This page describes **main**, which the nightly build is made from. The latest release is **[0.8.0](https://github.com/rogerbucks/thoughtknot/releases/tag/0.8.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
+> This page describes **main**, which the nightly build is made from. The latest release is **[0.9.0](https://github.com/rogerbucks/thoughtknot/releases/tag/0.9.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
 
 ## How it fits
 

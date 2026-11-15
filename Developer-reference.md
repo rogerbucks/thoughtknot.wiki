@@ -1,6 +1,6 @@
 # Developer reference
 
-> This page describes **main**, which the nightly build is made from. The latest release is **[0.8.0](https://github.com/rogerbucks/thoughtknot/releases/tag/0.8.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
+> This page describes **main**, which the nightly build is made from. The latest release is **[0.9.0](https://github.com/rogerbucks/thoughtknot/releases/tag/0.9.0)**: ✅ is in it, 🌙 is only in the nightly build, 🟡 is being built and ⏳ is planned.
 
 The numbers and lists a plug-in, a host or a tool that reads graph notes is built against.
 
@@ -81,4 +81,4 @@ A graph can name one in its first line, such as `// graph: reader · schema deci
 | `intent@1` | The standard schema for an intent: what a person is trying to reach, and the things that support or contradict it. |
 
 ---
-_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`d59cec3`](https://github.com/rogerbucks/thoughtknot/commit/d59cec3a0ffd1dbf43d9ec3efbffb4701de55a11) on 14 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`a36484e`](https://github.com/rogerbucks/thoughtknot/commit/a36484e7b0bb4bf0338033d41979d5bc2c2cf7d1) on 15 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
