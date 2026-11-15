@@ -132,4 +132,4 @@ A tool that always agrees can feed a grand plan, a wrong guess or a worry loop. 
 A name in the last column is a requirement in [`requirements/editor-requirements.md`](https://github.com/rogerbucks/thoughtknot/blob/main/requirements/editor-requirements.md), proved by the tests it names.
 
 ---
-_Made from `requirements/ethos.gql` at [`08c0214`](https://github.com/rogerbucks/thoughtknot/commit/08c02145de389acff4743baa04dccda5c9bf1aa5) on 15 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/ethos.gql` at [`0019fb6`](https://github.com/rogerbucks/thoughtknot/commit/0019fb6d17623d5d1a8dcacf5f8747c110919d05) on 15 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
