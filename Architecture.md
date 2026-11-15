@@ -281,7 +281,7 @@ flowchart TB
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 43 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
   core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
-  core_connectors["Connectors<br/><i>:Area</i> · 26 files"]
+  core_connectors["Connectors<br/><i>:Area</i> · 28 files"]
   core_temporal["Temporal security<br/><i>:Area</i> · 1 files"]
   core_export_code["Export to code<br/><i>:Area</i> · 3 files"]
   core_ai_systems["AI systems<br/><i>:Area</i> · 3 files"]
@@ -356,8 +356,8 @@ flowchart TB
   core_connectors -->|9| core_ai
   core_connectors -->|8| core_reading
   core_connectors -->|4| core_export
-  core_connectors -->|10| core_steps
-  core_connectors -->|16| core_words
+  core_connectors -->|11| core_steps
+  core_connectors -->|17| core_words
   core_plugins -->|1| core_ai
   core_plugins -->|10| core_words
   core_diagram_types -->|2| core_layout
@@ -450,7 +450,7 @@ flowchart TB
   core_mesh -->|4| core_runs
   core_profiles -->|1| core_hosts
   core_entry -->|5| core_paths
-  core_entry -->|11| core_connectors
+  core_entry -->|12| core_connectors
   core_entry -->|8| core_steps
   core_entry -->|5| core_plugins
   core_entry -->|5| core_layout
@@ -600,11 +600,11 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 43 | 4500 | 43 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 43 | 4504 | 43 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6717 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5268 | 40 |
-| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 26 | 3480 | 40 |
+| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 28 | 3568 | 40 |
 | The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 26 | 4160 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 25 | 3346 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 24 | 3694 | 40 |
@@ -617,11 +617,11 @@ flowchart TB
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2446 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 15 | 2311 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2221 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 12 | 1029 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 12 | 1030 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 11 | 1483 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1116 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 8 | 1419 | 40 |
-| Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 8 | 1628 | 40 |
+| Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 8 | 1630 | 40 |
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Our own measuring | Reads the DOT the core writes and sizes every box, label and table itself, with no Graphviz. | §53 | 7 | 1123 | 40 |
