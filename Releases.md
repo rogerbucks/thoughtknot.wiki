@@ -13,4 +13,4 @@ Each release carries the plugin, both libraries and a `SHA256SUMS` file to check
 | [0.4.3](https://github.com/rogerbucks/thoughtknot/releases/tag/0.4.3) | 0.4.3 | 13 Oct 2026 |
 
 ---
-_Made from GitHub releases at [`a8a2d74`](https://github.com/rogerbucks/thoughtknot/commit/a8a2d74bed3a137885b6facc0d9942ca10de8798) on 15 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from GitHub releases at [`23711ae`](https://github.com/rogerbucks/thoughtknot/commit/23711aebc2da576ef1fff16d916b2be86468db36) on 15 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
