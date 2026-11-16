@@ -284,7 +284,7 @@ flowchart TB
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 45 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
   core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
-  core_connectors["Connectors<br/><i>:Area</i> · 28 files"]
+  core_connectors["Connectors<br/><i>:Area</i> · 29 files"]
   core_temporal["Temporal security<br/><i>:Area</i> · 1 files"]
   core_export_code["Export to code<br/><i>:Area</i> · 3 files"]
   core_ai_systems["AI systems<br/><i>:Area</i> · 3 files"]
@@ -357,10 +357,10 @@ flowchart TB
   core_problems -->|7| core_words
   core_export -->|10| core_words
   core_export -->|3| core_ai
-  core_connectors -->|9| core_ai
+  core_connectors -->|10| core_ai
+  core_connectors -->|14| core_steps
   core_connectors -->|8| core_reading
   core_connectors -->|4| core_export
-  core_connectors -->|13| core_steps
   core_connectors -->|18| core_words
   core_plugins -->|1| core_ai
   core_plugins -->|10| core_words
@@ -456,7 +456,7 @@ flowchart TB
   core_mesh -->|4| core_runs
   core_profiles -->|1| core_hosts
   core_entry -->|5| core_paths
-  core_entry -->|12| core_connectors
+  core_entry -->|13| core_connectors
   core_entry -->|8| core_steps
   core_entry -->|5| core_plugins
   core_entry -->|5| core_layout
@@ -606,28 +606,28 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 45 | 4782 | 45 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 45 | 4783 | 45 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6717 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 39 | 4867 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5268 | 40 |
-| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 28 | 3729 | 40 |
+| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 29 | 3806 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 28 | 3650 | 40 |
 | The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 27 | 4260 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 24 | 3700 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 24 | 3880 | 40 |
-| Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 22 | 3027 | 40 |
+| Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 22 | 3038 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 22 | 2835 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 19 | 2681 | 40 |
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 18 | 2023 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2446 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 15 | 2311 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2221 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 13 | 1071 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 13 | 1073 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 12 | 1873 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 11 | 1483 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1116 | 40 |
-| Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 8 | 1642 | 40 |
+| Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 8 | 1645 | 40 |
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
 | Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. The layout block of places, kept apart from the data, is read with the same reader. | §70 | 7 | 1403 | 40 |
