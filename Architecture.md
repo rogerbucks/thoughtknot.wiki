@@ -263,7 +263,7 @@ flowchart TB
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
   core_style["The style graph<br/><i>:Area</i> · 35 files"]
   core_board["The whiteboard<br/><i>:Area</i> · 36 files"]
-  core_board_exchange["Whiteboard exchange<br/><i>:Area</i> · 7 files"]
+  core_board_exchange["Whiteboard exchange<br/><i>:Area</i> · 12 files"]
   core_board_view["The whiteboard on screen<br/><i>:Area</i> · 1 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 7 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 6 files"]
@@ -283,7 +283,7 @@ flowchart TB
   core_routing["Our own link routing<br/><i>:Area</i> · 1 files"]
   core_massive["Huge graphs<br/><i>:Area</i> · 40 files"]
   core_words["Words and languages<br/><i>:Area</i> · 11 files"]
-  core_word_catalogues["Word catalogues<br/><i>:Area</i> · 45 files"]
+  core_word_catalogues["Word catalogues<br/><i>:Area</i> · 46 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
   core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
   core_connectors["Connectors<br/><i>:Area</i> · 32 files"]
@@ -338,9 +338,9 @@ flowchart TB
   core_board -->|1| core_board_view
   core_board -->|5| core_layout
   core_board -->|1| core_diagram_types
-  core_board_exchange -->|8| core_board
+  core_board_exchange -->|9| core_board
   core_board_exchange -->|1| core_style
-  core_board_exchange -->|3| core_words
+  core_board_exchange -->|5| core_words
   core_board -->|1| core_steps
   core_board -->|7| core_editing
   core_board_exchange -->|2| core_reading
@@ -357,7 +357,7 @@ flowchart TB
   core_storage -->|4| core_proposals
   core_storage -->|1| core_style
   core_storage -->|8| core_words
-  core_words -->|27| core_word_catalogues
+  core_words -->|28| core_word_catalogues
   core_claude_gate -->|3| core_ai
   core_claude_gate -->|2| core_words
   core_claude_gate -->|1| core_settings
@@ -442,7 +442,7 @@ flowchart TB
   core_entry -->|6| core_board
   core_entry -->|3| core_view_types
   core_entry -->|6| core_sketch
-  core_entry -->|4| core_board_exchange
+  core_entry -->|6| core_board_exchange
   core_entry -->|6| core_links_images
   core_entry -->|17| core_ai
   core_entry -->|13| core_settings
@@ -546,6 +546,7 @@ flowchart TB
   core_plugins -->|2| core_board
   core_style -->|2| core_plugins
   core_style -->|1| core_view_types
+  core_board_exchange -->|5| core_connectors
   core_paths -->|1| core_proposals
   core_settings -->|11| core_words
   core_process -->|1| core_runs
@@ -618,12 +619,12 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 45 | 4851 | 45 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 46 | 4884 | 46 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6717 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 36 | 4394 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5268 | 40 |
-| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 32 | 4267 | 40 |
+| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 32 | 4277 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 28 | 3650 | 40 |
 | The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 27 | 4260 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 24 | 3700 | 40 |
@@ -635,14 +636,14 @@ flowchart TB
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2446 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 15 | 2311 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2221 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 13 | 1085 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 13 | 1089 | 40 |
+| Whiteboard exchange | A whiteboard read from and written as JSON Canvas, Excalidraw, SVG, PNG and PDF, a PowerPoint deck read into one, and its pictures kept as files. | §45 | 12 | 1741 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 12 | 1873 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 11 | 1483 | 40 |
-| Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1116 | 40 |
+| Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1118 | 40 |
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 8 | 1649 | 40 |
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
-| Whiteboard exchange | A whiteboard read from and written as JSON Canvas, Excalidraw, SVG, PNG and PDF, and its pictures kept as files. | §45 | 7 | 976 | 40 |
 | Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. The layout block of places, kept apart from the data, is read with the same reader. | §70 | 7 | 1374 | 40 |
 | Our own measuring | Reads the DOT the core writes and sizes every box, label and table itself, with no Graphviz. | §53 | 7 | 1123 | 40 |
 | Host helpers | Small helpers the hosts share: the matrix table, refusal words, the vault folder, the graphs and things last opened, the notes' earlier versions. | §10 | 7 | 363 | 40 |
