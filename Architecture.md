@@ -85,7 +85,7 @@ flowchart TB
   display_graph_view["The graph view<br/><i>:Area</i> · 63 files"]
   display_editing["Editing in place<br/><i>:Area</i> · 4 files"]
   display_massive["Huge-graph views<br/><i>:Area</i> · 12 files"]
-  display_board["The whiteboard opened<br/><i>:Area</i> · 22 files"]
+  display_board["The whiteboard opened<br/><i>:Area</i> · 26 files"]
   display_sketch["Drawing on the graph<br/><i>:Area</i> · 2 files"]
   display_space["The space view<br/><i>:Area</i> · 15 files"]
   display_details["Details and quick info<br/><i>:Area</i> · 12 files"]
@@ -172,7 +172,7 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 63 | 10640 | 63 |
-| The whiteboard opened | A board opened in a host: panned and zoomed as a drawing, its items dragged, and every edit by keyboard said aloud. | §45 | 22 | 2621 | 40 |
+| The whiteboard opened | A board opened in a host: panned and zoomed as a drawing, its items dragged, and every edit by keyboard said aloud. | §45 | 26 | 3181 | 40 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2242 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 17 | 1377 | 40 |
 | The new rendering's stage | Helpers of the new rendering's stage: dragging an item to a place, the glide, the camera keys, the angle it looks from (flat, tilted or the globe) and the mini-map. | §68 | 17 | 2253 | 40 |
@@ -262,7 +262,9 @@ flowchart TB
   core_editing["Editing the text<br/><i>:Area</i> · 16 files"]
   core_notes["Notes on things<br/><i>:Area</i> · 4 files"]
   core_style["The style graph<br/><i>:Area</i> · 35 files"]
-  core_board["The whiteboard<br/><i>:Area</i> · 39 files"]
+  core_board["The whiteboard<br/><i>:Area</i> · 36 files"]
+  core_board_exchange["Whiteboard exchange<br/><i>:Area</i> · 6 files"]
+  core_board_view["The whiteboard on screen<br/><i>:Area</i> · 1 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 7 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 6 files"]
   core_views["Views and untangling<br/><i>:Area</i> · 24 files"]
@@ -284,7 +286,7 @@ flowchart TB
   core_word_catalogues["Word catalogues<br/><i>:Area</i> · 45 files"]
   core_first_run["First run, shortcuts and theme<br/><i>:Area</i> · 3 files"]
   core_permissions["Permissions<br/><i>:Area</i> · 2 files"]
-  core_connectors["Connectors<br/><i>:Area</i> · 29 files"]
+  core_connectors["Connectors<br/><i>:Area</i> · 31 files"]
   core_temporal["Temporal security<br/><i>:Area</i> · 1 files"]
   core_export_code["Export to code<br/><i>:Area</i> · 3 files"]
   core_ai_systems["AI systems<br/><i>:Area</i> · 3 files"]
@@ -328,16 +330,22 @@ flowchart TB
   core_altitude -->|1| core_ai
   core_layout -->|10| core_reading
   core_board -->|1| core_permissions
-  core_board -->|25| core_words
+  core_board -->|22| core_words
   core_board -->|5| core_ai
-  core_board -->|20| core_reading
+  core_board -->|18| core_reading
   core_board -->|4| core_style
   core_board -->|5| core_proposals
-  core_board -->|4| core_layout
-  core_board -->|2| core_diagram_types
+  core_board -->|1| core_board_view
+  core_board -->|5| core_layout
+  core_board -->|1| core_diagram_types
+  core_board_exchange -->|8| core_board
+  core_board_exchange -->|1| core_style
+  core_board_exchange -->|3| core_words
   core_board -->|1| core_steps
   core_board -->|7| core_editing
-  core_board -->|4| core_entry
+  core_board_exchange -->|2| core_reading
+  core_board_exchange -->|1| core_entry
+  core_board -->|3| core_entry
   core_board -->|1| core_problems
   core_editing -->|1| core_style
   core_discover -->|4| core_words
@@ -357,11 +365,11 @@ flowchart TB
   core_problems -->|7| core_words
   core_export -->|10| core_words
   core_export -->|3| core_ai
-  core_connectors -->|10| core_ai
-  core_connectors -->|14| core_steps
-  core_connectors -->|8| core_reading
-  core_connectors -->|4| core_export
-  core_connectors -->|18| core_words
+  core_connectors -->|11| core_ai
+  core_connectors -->|15| core_steps
+  core_connectors -->|9| core_reading
+  core_connectors -->|6| core_export
+  core_connectors -->|20| core_words
   core_plugins -->|1| core_ai
   core_plugins -->|10| core_words
   core_diagram_types -->|2| core_layout
@@ -372,7 +380,7 @@ flowchart TB
   core_diagram_types -->|5| core_words
   core_plugins -->|11| core_storage
   core_connectors -->|1| core_massive
-  core_connectors -->|4| core_layout
+  core_connectors -->|5| core_layout
   core_connectors -->|1| core_claude_gate
   core_steps -->|3| core_export
   core_steps -->|10| core_words
@@ -430,9 +438,10 @@ flowchart TB
   core_links_images -->|6| core_words
   core_links_images -->|1| core_steps
   core_links_images -->|1| core_entry
-  core_entry -->|9| core_board
+  core_entry -->|6| core_board
   core_entry -->|3| core_view_types
   core_entry -->|6| core_sketch
+  core_entry -->|3| core_board_exchange
   core_entry -->|6| core_links_images
   core_entry -->|17| core_ai
   core_entry -->|13| core_settings
@@ -480,12 +489,14 @@ flowchart TB
   core_properties -->|2| core_words
   core_properties -->|3| core_editing
   core_sketch -->|11| core_reading
-  core_sketch -->|6| core_board
+  core_sketch -->|7| core_board
   core_sketch -->|6| core_words
   core_sketch -->|4| core_editing
   core_layout -->|1| core_ai
   core_layout -->|1| core_entry
   core_layout -->|1| core_settings
+  core_board_view -->|1| core_diagram_types
+  core_board_view -->|1| core_layout
   core_layout -->|16| core_diagram_types
   core_layout -->|1| core_views
   core_layout -->|2| core_words
@@ -606,12 +617,12 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 45 | 4783 | 45 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 45 | 4834 | 45 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6717 | 40 |
-| The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 39 | 4867 | 40 |
+| The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 36 | 4394 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5268 | 40 |
-| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 29 | 3806 | 40 |
+| Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 31 | 4094 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 28 | 3650 | 40 |
 | The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 27 | 4260 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 24 | 3700 | 40 |
@@ -627,11 +638,12 @@ flowchart TB
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 12 | 1873 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 11 | 1483 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 11 | 1116 | 40 |
-| Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 8 | 1645 | 40 |
+| Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 8 | 1647 | 40 |
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 7 | 1118 | 40 |
-| Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. The layout block of places, kept apart from the data, is read with the same reader. | §70 | 7 | 1403 | 40 |
+| Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. The layout block of places, kept apart from the data, is read with the same reader. | §70 | 7 | 1374 | 40 |
 | Our own measuring | Reads the DOT the core writes and sizes every box, label and table itself, with no Graphviz. | §53 | 7 | 1123 | 40 |
+| Whiteboard exchange | A whiteboard read from and written as JSON Canvas, Excalidraw, SVG, PNG and PDF, and its pictures kept as files. | §45 | 6 | 898 | 40 |
 | Diagram types | Which diagram type fits a graph, and the table drawn without Graphviz. | §15 | 6 | 838 | 40 |
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 6 | 1283 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 509 | 40 |
@@ -648,6 +660,7 @@ flowchart TB
 | Permissions | Who may read or write a thing through a surface the engine serves, and how a change is previewed and confirmed. | §39 | 2 | 503 | 40 |
 | Lenses | The lenses a person can open: the ready-made ones, the saved ones, and how often and how lately each is run. | §33 | 2 | 198 | 40 |
 | Build and command line | The build of the layout worker, and the layout source written from the command line. | §9 | 2 | 61 | 40 |
+| The whiteboard on screen | The parts of a whiteboard drawn on a screen: its view, tools, bars and lists, and the arrange step that places items. | §45 | 1 | 102 | 40 |
 | Our own link routing | Draws the links a person chose right-angled, across and down round the boxes in their way, with no Graphviz. | §25 | 1 | 376 | 40 |
 | Temporal security | What time can undo, and the rules that stop it: erasure through history, clocks, replay and expiry checked at use. | §65 | 1 | 280 | 40 |
 | What Claude may see | What the browser editor may show Claude, and never a credential. | §26 | 1 | 174 | 40 |
@@ -662,6 +675,7 @@ Areas that import each other, which a split would have to untangle:
 - Sending to an AI ↔ Settings
 - Sending to an AI ↔ Plug-ins
 - Layout ↔ Reading and drawing a note
+- Whiteboard exchange ↔ The entry point
 - The whiteboard ↔ The entry point
 - Editing the text ↔ The style graph
 - Problems and fixes ↔ Reading and drawing a note
