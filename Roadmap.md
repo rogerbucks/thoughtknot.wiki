@@ -314,4 +314,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`e37bb86`](https://github.com/rogerbucks/thoughtknot/commit/e37bb8684516c31973f8665705456520973f6ba7) on 18 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`af70db2`](https://github.com/rogerbucks/thoughtknot/commit/af70db2057f2840a036976831e21495956c31261) on 18 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
