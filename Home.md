@@ -31,7 +31,7 @@ The [Roadmap](Roadmap) shows when each part lands.
 
 - **Version:** 0.10.0
 - **Now:** Wave 5 · Automated quality and releases (21 Oct 2026 to 22 Oct 2026)
-- **Requirements proved:** 1173 of 1206 ▓▓▓▓▓▓▓▓▓▓ 97%
+- **Requirements proved:** 1175 of 1208 ▓▓▓▓▓▓▓▓▓▓ 97%
 - **Questions waiting for an answer:** 4 ([Open questions](Open-questions))
 
 ## Start here
