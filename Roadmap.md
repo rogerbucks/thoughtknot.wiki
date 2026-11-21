@@ -23,7 +23,9 @@ gantt
   Wave 5 · Automated quality and releases :crit, 2026-10-21, 2026-10-22
   section Next
   Wave 13 · Slice 9 store  sync and network :2026-11-24, 2026-11-25
-  Wave 14 · Slice 9 web  corporate and iOS :2026-11-26, 2026-11-30
+  Wave 13a · AI queries and the whiteboard first :2026-11-26, 2026-11-28
+  section Later
+  Wave 14 · Slice 9 web  corporate and iOS :2026-11-29, 2026-11-30
   section Held
   Wave 16 · Held  rules and looks :done, 2026-12-03, 2026-12-04
   Wave 17 · Held  calculated values and the table view :done, 2026-12-05, 2026-12-07
@@ -72,7 +74,8 @@ gantt
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 55 / 56 | ⏳ Later | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 72 / 83 | ⏳ Later | — |
+| Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 0 / 12 | ⏳ Later | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 72 / 83 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 24 / 24 | ✅ Done | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
@@ -204,6 +207,13 @@ gantt
 - **Our own layout engine: never text, groups as boxes, strategies** (LE1): 15 of 15 proved
 - **Drawings on the graph: ink, shapes and notes** (DR1): 11 of 12 proved
 
+### Wave 13a · AI queries and the whiteboard first
+
+- **Ask the graph: filters and highlights from plain words** (AQ1): 0 of 7 proved
+- **The whiteboard first** (BF1): 0 of 5 proved
+
+## Later
+
 ### Wave 14 · Slice 9 web, corporate and iOS
 
 - **Web layer and corporate boundary** (W33): 8 of 8 proved
@@ -314,4 +324,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`ff3c96f`](https://github.com/rogerbucks/thoughtknot/commit/ff3c96f0dacc62b7c0f86274f9ad713df0844381) on 21 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`259733b`](https://github.com/rogerbucks/thoughtknot/commit/259733b8900e74da77dcb6237798fbc131459711) on 21 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
