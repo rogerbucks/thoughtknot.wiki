@@ -72,7 +72,7 @@ gantt
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 55 / 56 | ⏳ Later | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 70 / 83 | ⏳ Later | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 26 Nov 2026 to 30 Nov 2026 (estimate) | 72 / 83 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 24 / 24 | ✅ Done | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
@@ -207,7 +207,7 @@ gantt
 ### Wave 14 · Slice 9 web, corporate and iOS
 
 - **Web layer and corporate boundary** (W33): 8 of 8 proved
-- **iOS app** (W32): 0 of 3 proved
+- **iOS app** (W32): 2 of 3 proved
 - **Security response protocol** (SR1): 5 of 5 proved
 - **Live layout: the loop, the glide and the six layers** (LE2): 6 of 7 proved
 - **Projections: all on** (PJ1): 9 of 12 proved
@@ -314,4 +314,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`4e0b01f`](https://github.com/rogerbucks/thoughtknot/commit/4e0b01f0282955c6f34b884d39727758e411fc33) on 21 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`ff3c96f`](https://github.com/rogerbucks/thoughtknot/commit/ff3c96f0dacc62b7c0f86274f9ad713df0844381) on 21 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
