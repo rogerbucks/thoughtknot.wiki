@@ -267,13 +267,13 @@ flowchart TB
   core_board_view["The whiteboard on screen<br/><i>:Area</i> · 1 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 7 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 6 files"]
-  core_views["Views and untangling<br/><i>:Area</i> · 24 files"]
+  core_views["Views and untangling<br/><i>:Area</i> · 25 files"]
   core_paths["Paths and motion<br/><i>:Area</i> · 6 files"]
   core_properties["Properties and lists<br/><i>:Area</i> · 4 files"]
   core_export["Exports<br/><i>:Area</i> · 19 files"]
   core_proposals["Proposals<br/><i>:Area</i> · 15 files"]
   core_links_images["Links and images<br/><i>:Area</i> · 12 files"]
-  core_ai["Sending to an AI<br/><i>:Area</i> · 22 files"]
+  core_ai["Sending to an AI<br/><i>:Area</i> · 23 files"]
   core_steps["Steps, sources and import<br/><i>:Area</i> · 8 files"]
   core_settings["Settings<br/><i>:Area</i> · 18 files"]
   core_mesh["The graph mesh<br/><i>:Area</i> · 11 files"]
@@ -319,12 +319,12 @@ flowchart TB
   core_reading -->|4| core_style
   core_reading -->|13| core_words
   core_reading -->|3| core_editing
-  core_ai -->|20| core_words
+  core_ai -->|21| core_words
   core_ai -->|9| core_settings
-  core_ai -->|11| core_style
+  core_ai -->|12| core_style
   core_ai -->|3| core_links_images
   core_ai_systems -->|1| core_permissions
-  core_ai -->|3| core_views
+  core_ai -->|4| core_views
   core_ai_systems -->|2| core_proposals
   core_ai -->|2| core_plugins
   core_altitude -->|1| core_ai
@@ -392,9 +392,9 @@ flowchart TB
   core_style -->|10| core_diagram_types
   core_style -->|23| core_words
   core_massive -->|27| core_layout
-  core_views -->|22| core_reading
+  core_views -->|23| core_reading
   core_views -->|10| core_layout
-  core_views -->|17| core_words
+  core_views -->|18| core_words
   core_views -->|3| core_properties
   core_layout -->|13| core_plugins
   core_layout -->|1| core_routing
@@ -407,7 +407,7 @@ flowchart TB
   core_massive -->|15| core_reading
   core_massive -->|6| core_mesh
   core_views -->|3| core_massive
-  core_views -->|21| core_style
+  core_views -->|24| core_style
   core_export_code -->|1| core_proposals
   core_export -->|1| core_notes
   core_export -->|3| core_layout
@@ -619,7 +619,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 47 | 4918 | 47 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 47 | 4930 | 47 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6717 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 37 | 4977 | 40 |
@@ -627,9 +627,9 @@ flowchart TB
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5268 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 28 | 3650 | 40 |
 | The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 27 | 4260 | 40 |
+| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 25 | 4116 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 24 | 3700 | 40 |
-| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 24 | 3880 | 40 |
-| Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 22 | 3038 | 40 |
+| Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 23 | 3096 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 22 | 2835 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 19 | 2681 | 40 |
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 18 | 2023 | 40 |
