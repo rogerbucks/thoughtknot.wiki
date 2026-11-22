@@ -189,6 +189,7 @@ itself, so it is always complete.
 
 | Setting | What it does | Choices |
 |---|---|---|
+| **Notes open on** | What a note opens on: its whiteboard, or its graph drawn first. A note you turned to its graph stays so. | The whiteboard, The graph |
 | **View preset** | A way of seeing graphs, named by what it helps with. It sets the Drawing settings below, each still yours to change. | Default, Focus support, Calm and predictable, Detail first, Big picture first, Reading support, Your own |
 | **Your own view preset** | Paste the text of a view preset file to use it as Your own. It is checked first. Export writes the preset in use, as you have set it, to a file. | — |
 | **Direction** | Which way a drawing runs: the best fit, or always one of the directions the locked style allows. | Best fit, Left to right, Top to bottom |
