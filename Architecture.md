@@ -171,17 +171,17 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 63 | 10640 | 63 |
+| The graph view | The drawing on the card: painting, selection, the view bar and its options, viewport and marks. | §3 | 63 | 10721 | 63 |
 | The whiteboard opened | A board opened in a host: panned and zoomed as a drawing, its items dragged, and every edit by keyboard said aloud. | §45 | 27 | 3260 | 40 |
 | The text editor | The block editor: typing, completions, drafts, help and the drawing beside the text. | §4 | 19 | 2242 | 40 |
 | The display shell | The host interface and its contract, the lifecycle, language, progress, shortcuts and the tour. | §10 | 17 | 1377 | 40 |
-| The new rendering's stage | Helpers of the new rendering's stage: dragging an item to a place, the glide, the camera keys, the angle it looks from (flat, tilted or the globe) and the mini-map. | §68 | 17 | 2253 | 40 |
+| The new rendering's stage | Helpers of the new rendering's stage: dragging an item to a place, the glide, the camera keys, the angle it looks from (flat, tilted or the globe) and the mini-map. | §68 | 17 | 2267 | 40 |
 | The space view | The 2.5D and 3D projections: their painters, the switch, the pad and the panel. | §68 | 15 | 2755 | 40 |
 | Levels of detail | Big items first, detail on zoom: the clouds that draw each level, their names, the level badge, the cloud card, calm hover and the undo of a move. | §68 | 13 | 1586 | 40 |
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 12 | 1106 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 12 | 1838 | 40 |
 | On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 10 | 987 | 40 |
-| Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 8 | 1472 | 40 |
+| Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 8 | 1485 | 40 |
 | The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 7 | 830 | 40 |
 | Rules on the card | The marks and legend of the style graph's rules, the form that tries or saves a rule, and the intent shown over the drawing. | §56 | 5 | 728 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 5 | 701 | 40 |
@@ -268,7 +268,7 @@ flowchart TB
   core_board_view["The whiteboard on screen<br/><i>:Area</i> · 1 files"]
   core_sketch["Drawings on the graph<br/><i>:Area</i> · 7 files"]
   core_diagram_types["Diagram types<br/><i>:Area</i> · 6 files"]
-  core_views["Views and untangling<br/><i>:Area</i> · 25 files"]
+  core_views["Views and untangling<br/><i>:Area</i> · 26 files"]
   core_paths["Paths and motion<br/><i>:Area</i> · 6 files"]
   core_properties["Properties and lists<br/><i>:Area</i> · 4 files"]
   core_export["Exports<br/><i>:Area</i> · 19 files"]
@@ -401,7 +401,7 @@ flowchart TB
   core_style -->|23| core_words
   core_massive -->|27| core_layout
   core_views -->|23| core_reading
-  core_views -->|10| core_layout
+  core_views -->|12| core_layout
   core_views -->|18| core_words
   core_views -->|3| core_properties
   core_layout -->|13| core_plugins
@@ -415,7 +415,7 @@ flowchart TB
   core_massive -->|15| core_reading
   core_massive -->|6| core_mesh
   core_views -->|3| core_massive
-  core_views -->|24| core_style
+  core_views -->|25| core_style
   core_export_code -->|1| core_proposals
   core_export -->|1| core_notes
   core_export -->|3| core_layout
@@ -561,6 +561,7 @@ flowchart TB
   core_process -->|1| core_runs
   core_proposals -->|1| core_problems
   core_proposals -->|1| core_export
+  core_views -->|3| core_entry
   core_export -->|1| core_proposals
   core_export -->|1| core_problems
   core_export -->|1| core_massive
@@ -573,6 +574,8 @@ flowchart TB
   core_render -->|6| core_diagram_types
   core_render -->|2| core_words
   core_render -->|2| core_style
+  core_render -->|1| core_entry
+  core_render -->|1| core_views
   core_style -->|6| core_editing
   core_discover -->|1| core_lenses
   core_style -->|11| core_views
@@ -610,7 +613,6 @@ flowchart TB
   core_mesh -->|1| core_entry
   core_mesh -->|1| core_words
   core_diagram_types -->|2| core_properties
-  core_views -->|2| core_entry
   core_views -->|1| core_paths
   core_views -->|1| core_view_types
   core_views -->|1| core_settings
@@ -635,8 +637,8 @@ flowchart TB
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 36 | 4394 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5268 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 28 | 3650 | 40 |
-| The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 27 | 4260 | 40 |
-| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 25 | 4116 | 40 |
+| The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 27 | 4312 | 40 |
+| Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 26 | 4232 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 24 | 3700 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 23 | 3096 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 22 | 2835 | 40 |
