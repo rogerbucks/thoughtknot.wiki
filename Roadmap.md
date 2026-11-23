@@ -74,7 +74,7 @@ gantt
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 55 / 56 | ⏳ Later | — |
 | Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 16 / 16 | ✅ Done | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 72 / 83 | ⏳ Later | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 72 / 89 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 24 / 24 | ✅ Done | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
@@ -223,6 +223,7 @@ gantt
 - **Your own view presets: a list kept in the vault and on every host** (VP2): 3 of 4 proved
 - **Exploring from one thing: mind maps in every view** (MM1): 14 of 19 proved
 - **Editing in every view** (ED1): 14 of 14 proved
+- **AI on the iPhone app** (IA1): 0 of 6 proved
 
 ## Held
 
@@ -322,4 +323,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`72e464b`](https://github.com/rogerbucks/thoughtknot/commit/72e464b18340436a71169028f42cbef11ee698fb) on 23 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`90a4f8e`](https://github.com/rogerbucks/thoughtknot/commit/90a4f8e30f4f669ef664224ae7b020e902ca0fa0) on 23 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
