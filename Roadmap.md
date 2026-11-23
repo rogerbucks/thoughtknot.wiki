@@ -63,7 +63,7 @@ gantt
 | Wave 1 · Slice 3 finish | 4 Sept 2026 to 17 Sept 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 2 · Slice 4 notes in the editor | 18 Sept 2026 to 1 Oct 2026 (estimate) | 4 / 4 | ✅ Done | — |
 | Wave 3 · Slice 4 viewer aids | 2 Oct 2026 to 15 Oct 2026 (estimate) | 6 / 6 | ✅ Done | 2 (0.4.3 to 0.4.5) |
-| Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 20 Oct 2026 (estimate) | 65 / 65 | ✅ Done | 3 (0.5.0 to 0.7.0) |
+| Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 20 Oct 2026 (estimate) | 66 / 66 | ✅ Done | 3 (0.5.0 to 0.7.0) |
 | Wave 5 · Automated quality and releases | 21 Oct 2026 to 22 Oct 2026 (estimate) | 28 / 29 | 🔴 Behind | — |
 | Wave 6 · Host, storage and plug-in contracts | 23 Oct 2026 to 27 Oct 2026 (estimate) | 31 / 31 | ✅ Done | — |
 | Wave 7 · Language, theming, the standalone app and massive graphs | 28 Oct 2026 to 30 Oct 2026 (estimate) | 41 / 41 | ✅ Done | — |
@@ -74,7 +74,7 @@ gantt
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 55 / 56 | ⏳ Later | — |
 | Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 16 / 16 | ✅ Done | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 72 / 89 | ⏳ Later | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 78 / 89 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 24 / 24 | ✅ Done | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
@@ -119,7 +119,7 @@ gantt
 
 - **Editor server and its security** (C0): 11 of 11 proved
 - **Editor in the Claude Code mod** (C2): 3 of 3 proved
-- **Classification in the core and the Claude ceiling** (C3): 2 of 2 proved
+- **Classification in the core and the Claude ceiling** (C3): 3 of 3 proved
 - **Shared display layer** (C4): 2 of 2 proved
 - **Browser host shell** (C5): 7 of 7 proved
 - **Editor export** (C6): 2 of 2 proved
@@ -223,7 +223,7 @@ gantt
 - **Your own view presets: a list kept in the vault and on every host** (VP2): 3 of 4 proved
 - **Exploring from one thing: mind maps in every view** (MM1): 14 of 19 proved
 - **Editing in every view** (ED1): 14 of 14 proved
-- **AI on the iPhone app** (IA1): 0 of 6 proved
+- **AI on the iPhone app** (IA1): 6 of 6 proved
 
 ## Held
 
@@ -323,4 +323,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`2e12309`](https://github.com/rogerbucks/thoughtknot/commit/2e123092a5287c3c5ec515523dd91938637511ab) on 23 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`c03fc2b`](https://github.com/rogerbucks/thoughtknot/commit/c03fc2b9bda85a8e2df9391abc678b6c650bdf69) on 23 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
