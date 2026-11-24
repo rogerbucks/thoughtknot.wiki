@@ -22,8 +22,8 @@ gantt
   Wave 15 · Obsidian community release :done, 2026-12-01, 2026-12-02
   section Now
   Wave 5 · Automated quality and releases :crit, 2026-10-21, 2026-10-22
+  Wave 13 · Slice 9 store  sync and network :active, 2026-11-24, 2026-11-25
   section Next
-  Wave 13 · Slice 9 store  sync and network :2026-11-24, 2026-11-25
   Wave 14 · Slice 9 web  corporate and iOS :2026-11-29, 2026-11-30
   section Held
   Wave 16 · Held  rules and looks :done, 2026-12-03, 2026-12-04
@@ -72,7 +72,7 @@ gantt
 | Wave 10 · Slice 7 clusters, lenses and process | 14 Nov 2026 to 16 Nov 2026 (estimate) | 25 / 25 | ✅ Done | 1 (0.9.0) |
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
-| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 55 / 56 | ⏳ Later | — |
+| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 55 / 56 | 🟡 Now | — |
 | Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 16 / 16 | ✅ Done | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 78 / 89 | ⏳ Later | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
@@ -81,7 +81,7 @@ gantt
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
 | Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 (estimate) | 10 / 10 | ✅ Done | — |
-| Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (estimate) | 27 / 32 | ⏳ Later | — |
+| Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (estimate) | 28 / 32 | ⏳ Later | — |
 | Wave 22 · Held: whiteboard brainstorming and working together | 18 Dec 2026 to 19 Dec 2026 (estimate) | 11 / 11 | ✅ Done | — |
 | Wave 23 · Held: Copilot Cowork skill | 20 Dec 2026 to 21 Dec 2026 (estimate) | 7 / 7 | ✅ Done | — |
 | Wave 24 · Held: text to graph with AI | 22 Dec 2026 to 24 Dec 2026 (estimate) | 7 / 7 | ✅ Done | — |
@@ -199,8 +199,6 @@ gantt
 - **Library release on GitHub** (R1): 3 of 3 proved
 - **Every graph-spec rule checked in CI** (GS1): 4 of 4 proved
 
-## Next
-
 ### Wave 13 · Slice 9 store, sync and network
 
 - **The graph spec's axioms, stated and checked** (GS8): 8 of 8 proved
@@ -211,6 +209,8 @@ gantt
 - **Updates across connectors through the CRDT** (CN3): 5 of 5 proved
 - **Our own layout engine: never text, groups as boxes, strategies** (LE1): 15 of 15 proved
 - **Drawings on the graph: ink, shapes and notes** (DR1): 11 of 12 proved
+
+## Next
 
 ### Wave 14 · Slice 9 web, corporate and iOS
 
@@ -250,7 +250,7 @@ gantt
 
 ### Wave 21 · Held: whiteboard board and graph
 
-- **Whiteboard: the board** (B1): 20 of 24 proved
+- **Whiteboard: the board** (B1): 21 of 24 proved
 - **Whiteboard: board and graph** (B2): 7 of 8 proved
 
 ### Wave 22 · Held: whiteboard brainstorming and working together
@@ -323,4 +323,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`c03fc2b`](https://github.com/rogerbucks/thoughtknot/commit/c03fc2b9bda85a8e2df9391abc678b6c650bdf69) on 23 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`98885bd`](https://github.com/rogerbucks/thoughtknot/commit/98885bd2646ee26093e2662b582d4158821e474f) on 24 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
