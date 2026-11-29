@@ -2,7 +2,7 @@
 
 When each wave was planned to finish, and when it did. The real dates make later plans better. A requirement counts as proved on the first day main held every test it names as written. The history on main starts on 9 Oct 2026, so work proved before then counts from that day.
 
-- **Waves finished:** 31 of 38 with requirements
+- **Waves finished:** 31 of 39 with requirements
 - **Average slip of a finished wave:** -33.3 days
 - **Rate now:** 3.00 a day, over the last seven days
 
@@ -48,7 +48,8 @@ When each wave was planned to finish, and when it did. The real dates make later
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (first plan to 12 Jan 2027) | 3 / 3 | 6 Nov 2026 | 6 Nov 2026 | 0.9.0 (14 Nov 2026) | 77 days early; 67 days early from the first plan |
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 | 20 / 30 | 6 Nov 2026 | — | — | — |
 | Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 | 10 / 10 | 12 Nov 2026 | 12 Nov 2026 | 0.9.0 (14 Nov 2026) | 92 days early |
-| Roger’s held changes, after all waves | 13 Feb 2027 to 20 Feb 2027 (first plan to 6 Feb 2027) | — | — | — | — | — |
+| Wave 38 · Held: semantic layers and the plain notation | 13 Feb 2027 to 26 Feb 2027 | 0 / 24 | — | — | — | — |
+| Roger’s held changes, after all waves | 27 Feb 2027 to 6 Mar 2027 (first plan to 20 Feb 2027) | — | — | — | — | — |
 
 A release is the first stable one published on or after the wave's last proved day. Slip is the days from the planned end to the last proved day. A wave planned again shows its first planned end too, so the first estimate is judged as well as the latest.
 
@@ -65,6 +66,7 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 33 · Held: data tables and cubes | 2 | 5 Dec 2026 | 3 M |
 | Wave 34 · Held: massive graphs read in parts | 1 | 5 Dec 2026 | 1 M |
 | Wave 36 · Held: rendering rebuilt to a spec | 10 | 8 Dec 2026 | 1 M, 1 L |
+| Wave 38 · Held: semantic layers and the plain notation | 24 | 16 Dec 2026 | 1 L |
 
 ## Capacity each week
 
@@ -126,4 +128,4 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 29 Nov 2026 | 8 | 1214 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`3e37695`](https://github.com/rogerbucks/thoughtknot/commit/3e37695e187606184bf674601aa3aba0259aedfc) on 29 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`4488565`](https://github.com/rogerbucks/thoughtknot/commit/448856584479326b664e47c374e7dc7bb71b720a) on 29 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
