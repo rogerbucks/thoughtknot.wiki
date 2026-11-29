@@ -101,7 +101,7 @@ flowchart TB
   display_images["Images<br/><i>:Area</i> · 2 files"]
   display_proposals["Proposal strip<br/><i>:Area</i> · 2 files"]
   display_board -->|2| display_details
-  display_board -->|6| display_shell
+  display_board -->|7| display_shell
   display_board -->|3| display_graph_view
   display_board -->|2| display_untangle
   display_editor -->|11| display_shell
@@ -635,7 +635,7 @@ flowchart TB
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6717 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 37 | 4977 | 40 |
-| The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 36 | 4498 | 40 |
+| The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 36 | 4512 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5272 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 30 | 4586 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 28 | 3650 | 40 |
