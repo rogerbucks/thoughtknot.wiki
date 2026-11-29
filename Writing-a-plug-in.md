@@ -22,7 +22,7 @@ flowchart LR
    and VS Code.
 5. If your code throws while running, ThoughtKnot catches it and names your plug-in. A drawing is never left blank.
 
-The interface is version `1.2`. It and each extension point carry a version, major.minor:
+The interface is version `1.3`. It and each extension point carry a version, major.minor:
 
 - A plug-in built for the same major and a minor no higher loads. Any other is refused.
 - Name each point with the version you built for, such as `exports@1.0`. A point named with no version counts as
@@ -50,6 +50,8 @@ way a host runs one it did not ship: in a worker, held to each point's contract.
 | `syncstore` | A place the sealed records of a shared vault are kept, such as a synced folder or a bucket. It sees only sealed bytes, and passes the record store contract. |
 | `transport` | A way between devices, such as a relay or a local socket. It carries sealed messages whole and in order, and passes the transport contract. |
 | `identity` | A system that says who a person is, such as a company directory. It sees only a device’s public key, can only narrow what an invitation gives, and passes the identity contract. |
+| `boardkinds` | An item kind of the whiteboard, such as a poll, drawn and edited like a built-in kind it names, in its own size and a hue of the style. |
+| `boardtemplates` | A whiteboard template, named under its id: a board written as text that starts a new board. |
 
 Diagram types, graph steps and sources, storage, AI providers and commands join these one at a time, each with its own
 contract checks.
