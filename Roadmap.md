@@ -19,10 +19,10 @@ gantt
   Wave 11 · Slice 8 permissions  AI and export :done, 2026-11-17, 2026-11-20
   Wave 12 · Slice 8 runs  drawing and profiles :done, 2026-11-21, 2026-11-23
   Wave 13 · Slice 9 store  sync and network :done, 2026-11-24, 2026-11-25
-  Wave 13a · AI queries and the whiteboard first :done, 2026-11-26, 2026-11-28
   Wave 15 · Obsidian community release :done, 2026-12-01, 2026-12-02
   section Now
   Wave 5 · Automated quality and releases :crit, 2026-10-21, 2026-10-22
+  Wave 13a · AI queries and the whiteboard first :crit, 2026-11-26, 2026-11-28
   Wave 14 · Slice 9 web  corporate and iOS :active, 2026-11-29, 2026-11-30
   section Held
   Wave 16 · Held  rules and looks :done, 2026-12-03, 2026-12-04
@@ -72,7 +72,7 @@ gantt
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 44 / 44 | ✅ Done | — |
-| Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 16 / 16 | ✅ Done | — |
+| Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 20 / 21 | 🔴 Behind | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 78 / 89 | 🟡 Now | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 24 / 24 | ✅ Done | — |
@@ -188,12 +188,6 @@ gantt
 - **Updates across connectors through the CRDT** (CN3): 5 of 5 proved
 - **Our own layout engine: never text, groups as boxes, strategies** (LE1): 15 of 15 proved
 
-### Wave 13a · AI queries and the whiteboard first
-
-- **Ask the graph: filters and highlights from plain words** (AQ1): 7 of 7 proved
-- **The whiteboard first** (BF1): 5 of 5 proved
-- **Saved AI queries: replay, cache and checks** (AQ5): 4 of 4 proved
-
 ### Wave 15 · Obsidian community release
 
 - **Obsidian community release** (R2): 2 of 2 proved
@@ -207,6 +201,13 @@ gantt
 - **Automated quality checks** (A1): 11 of 11 proved
 - **Library release on GitHub** (R1): 3 of 3 proved
 - **Every graph-spec rule checked in CI** (GS1): 4 of 4 proved
+
+### Wave 13a · AI queries and the whiteboard first
+
+- **Ask the graph: filters and highlights from plain words** (AQ1): 7 of 7 proved
+- **The whiteboard first** (BF1): 5 of 5 proved
+- **Saved AI queries: replay, cache and checks** (AQ5): 4 of 4 proved
+- **Loose lines to GQL** (X2): 4 of 5 proved
 
 ### Wave 14 · Slice 9 web, corporate and iOS
 
@@ -320,4 +321,4 @@ gantt
 
 - **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`a86e4fe`](https://github.com/rogerbucks/thoughtknot/commit/a86e4fe23c159a493b06321e176288f4ae167ca8) on 29 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`5f75c82`](https://github.com/rogerbucks/thoughtknot/commit/5f75c82932e41ab60acbb0b9b83e6af29939f193) on 29 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
