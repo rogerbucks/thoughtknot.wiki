@@ -105,7 +105,7 @@ gantt
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 3 / 3 | ✅ Done | — |
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 20 / 30 | ⏳ Later | — |
 | Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 (estimate) | 10 / 10 | ✅ Done | — |
-| Wave 38 · Held: semantic layers and the plain notation | 13 Feb 2027 to 26 Feb 2027 (estimate) | 2 / 25 | ⏳ Later | — |
+| Wave 38 · Held: semantic layers and the plain notation | 13 Feb 2027 to 26 Feb 2027 (estimate) | 3 / 25 | ⏳ Later | — |
 | Wave 39 · Held: the notation finished in both readers | 27 Feb 2027 to 12 Mar 2027 (estimate) | 1 / 6 | ⏳ Later | — |
 | Wave 40 · Held: kinds, lists, numbers and questions | 13 Mar 2027 to 26 Mar 2027 (estimate) | 0 / 12 | ⏳ Later | — |
 | Wave 41 · Held: old notes and old tests moved | 27 Mar 2027 to 9 Apr 2027 (estimate) | 0 / 6 | ⏳ Later | — |
@@ -340,7 +340,7 @@ gantt
 
 ### Wave 38 · Held: semantic layers and the plain notation
 
-- **Semantic layers and the plain notation** (SN1): 2 of 25 proved
+- **Semantic layers and the plain notation** (SN1): 3 of 25 proved
 
 ### Wave 39 · Held: the notation finished in both readers
 
@@ -370,4 +370,4 @@ gantt
 
 - **Looks, offers and words on screen** (SN8): 0 of 6 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`014e5d1`](https://github.com/rogerbucks/thoughtknot/commit/014e5d1af080d57febc1ab688eab41d9a883a636) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`d101d1b`](https://github.com/rogerbucks/thoughtknot/commit/d101d1bdb088cdf4ac37181bcdb70759cb8c0350) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

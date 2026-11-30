@@ -227,7 +227,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Reading a graph | Reads a note's graph text into a store and a plain graph, with its values, times and hashes. | §51 | 23 | 3221 | 40 |
+| Reading a graph | Reads a note's graph text into a store and a plain graph, with its values, times and hashes. | §51 | 23 | 3224 | 40 |
 | The rules | The spec's rules run on a graph: types, readings, paths, certainty, provenance, judgements and completeness. | §51 | 15 | 1548 | 40 |
 | Joins and change sets | Graphs joined by claim with trust and a three-way merge, and change sets checked before they apply. | §51 | 13 | 1998 | 40 |
 | The mesh | Graphs joined into one mesh: certainty, time, text merges, same-as links, types and contexts. | §27 | 6 | 661 | 40 |
@@ -641,7 +641,7 @@ flowchart TB
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 28 | 3935 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 28 | 3650 | 40 |
 | The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 27 | 4312 | 40 |
-| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 24 | 3700 | 40 |
+| Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 24 | 3704 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 23 | 2950 | 40 |
 | Settings | The editor's options, each with its words, choices and default, and strictness. | §21 | 20 | 2080 | 40 |
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 19 | 2681 | 40 |

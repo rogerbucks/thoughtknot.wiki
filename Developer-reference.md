@@ -19,7 +19,7 @@ Every problem the reader raises has a stable code, the same in JavaScript and Py
 |---|---|---|---|---|
 | `GN101` | the block names no graph | start it with '// graph: &lt;name>' | §3 | JavaScript, Python |
 | `GN102` | the graph name '{name}' is not one word | use letters, digits and underscores only, such as reader_choice, not reader-choice | §3 | JavaScript, Python |
-| `GN103` | a comment must be on a line of its own: // also occurs inside values, such as ni:/// hashes | put the comment on its own line | §3 | JavaScript, Python |
+| `GN103` | a comment after code needs a space before it: // also occurs inside values, such as ni:/// hashes | add a space before // | §3 | JavaScript, Python |
 | `GN104` | cannot read '{text}' | a data block holds only things, links and plain values | — | JavaScript, Python |
 | `GN105` | '{escape}' is not an escape GQL names | double the backslash to write a backslash: \\{escape} | — | JavaScript, Python |
 | `GN106` | the block is written in format {version}, newer than this reader, which reads format {reads} | read it with a newer reader: its text is kept as written | §3 | JavaScript, Python |
@@ -81,4 +81,4 @@ A graph can name one in its first line, such as `// graph: reader · schema deci
 | `intent@1` | The standard schema for an intent: what a person is trying to reach, and the things that support or contradict it. |
 
 ---
-_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`014e5d1`](https://github.com/rogerbucks/thoughtknot/commit/014e5d1af080d57febc1ab688eab41d9a883a636) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `packages/graph-spec/src/reader/problem-codes.json`, the core and its contracts at [`d101d1b`](https://github.com/rogerbucks/thoughtknot/commit/d101d1bdb088cdf4ac37181bcdb70759cb8c0350) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
