@@ -2,6 +2,7 @@
 
 **Using it**
 - [How to use ThoughtKnot](How-to-use-ThoughtKnot)
+- [Notation starter](Notation-starter)
 
 **The project**
 - [Ethos](Ethos)
