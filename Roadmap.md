@@ -370,4 +370,4 @@ gantt
 
 - **Looks, offers and words on screen** (SN8): 0 of 6 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`e62465a`](https://github.com/rogerbucks/thoughtknot/commit/e62465aa36fc66bd8178e5ee573647dee8c9ff44) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`afb92cd`](https://github.com/rogerbucks/thoughtknot/commit/afb92cd3d6490270012072d22473c3cc4ebfa06b) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
