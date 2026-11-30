@@ -184,7 +184,7 @@ flowchart TB
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 11 | 1936 | 40 |
 | On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 10 | 1004 | 40 |
 | The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 7 | 830 | 40 |
-| Rules on the card | The marks and legend of the style graph's rules, the form that tries or saves a rule, and the intent shown over the drawing. | §56 | 5 | 728 | 40 |
+| Rules on the card | The marks and legend of the style graph's rules, the form that tries or saves a rule, and the intent shown over the drawing. | §56 | 5 | 741 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 5 | 701 | 40 |
 | Editing in place | The editor beside a selected thing: its name, adding, linking and deleting where things are drawn, and how each edit is written and undone. | §72 | 4 | 813 | 40 |
 | Drawing on the graph | The Draw tools on the card: the pen, shapes and notes, the layer they draw on, hiding them, and picking one. | §70 | 2 | 425 | 40 |
@@ -211,7 +211,7 @@ Areas that import each other, which a split would have to untangle:
 ```mermaid
 flowchart TB
   lib_entry["The library's entry point<br/><i>:Area</i> · 3 files"]
-  lib_reading["Reading a graph<br/><i>:Area</i> · 17 files"]
+  lib_reading["Reading a graph<br/><i>:Area</i> · 23 files"]
   lib_rules["The rules<br/><i>:Area</i> · 15 files"]
   lib_joins["Joins and change sets<br/><i>:Area</i> · 13 files"]
   lib_views["Views as text<br/><i>:Area</i> · 2 files"]
@@ -227,7 +227,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Reading a graph | Reads a note's graph text into a store and a plain graph, with its values, times and hashes. | §51 | 17 | 1565 | 40 |
+| Reading a graph | Reads a note's graph text into a store and a plain graph, with its values, times and hashes. | §51 | 23 | 3221 | 40 |
 | The rules | The spec's rules run on a graph: types, readings, paths, certainty, provenance, judgements and completeness. | §51 | 15 | 1548 | 40 |
 | Joins and change sets | Graphs joined by claim with trust and a three-way merge, and change sets checked before they apply. | §51 | 13 | 1998 | 40 |
 | The mesh | Graphs joined into one mesh: certainty, time, text merges, same-as links, types and contexts. | §27 | 6 | 661 | 40 |
@@ -275,7 +275,7 @@ flowchart TB
   core_export["Exports<br/><i>:Area</i> · 19 files"]
   core_proposals["Proposals<br/><i>:Area</i> · 15 files"]
   core_links_images["Links and images<br/><i>:Area</i> · 12 files"]
-  core_ai["Sending to an AI<br/><i>:Area</i> · 27 files"]
+  core_ai["Sending to an AI<br/><i>:Area</i> · 28 files"]
   core_steps["Steps, sources and import<br/><i>:Area</i> · 8 files"]
   core_settings["Settings<br/><i>:Area</i> · 20 files"]
   core_mesh["The graph mesh<br/><i>:Area</i> · 11 files"]
@@ -311,7 +311,7 @@ flowchart TB
   core_editing -->|4| core_properties
   core_editing -->|3| core_problems
   core_editing -->|8| core_words
-  core_ai -->|20| core_reading
+  core_ai -->|21| core_reading
   core_ai -->|19| core_proposals
   core_ai -->|3| core_editing
   core_proposals -->|38| core_reading
@@ -321,7 +321,7 @@ flowchart TB
   core_reading -->|4| core_style
   core_reading -->|14| core_words
   core_reading -->|3| core_editing
-  core_ai -->|25| core_words
+  core_ai -->|26| core_words
   core_ai -->|9| core_settings
   core_ai -->|15| core_style
   core_ai -->|3| core_links_images
@@ -456,7 +456,7 @@ flowchart TB
   core_entry -->|4| core_board_exchange
   core_entry -->|16| core_connectors
   core_entry -->|6| core_links_images
-  core_entry -->|20| core_ai
+  core_entry -->|21| core_ai
   core_entry -->|2| core_lenses
   core_entry -->|16| core_style
   core_entry -->|1| core_export_code
@@ -631,15 +631,15 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 47 | 5111 | 47 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 47 | 5134 | 47 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6717 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 37 | 4587 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 37 | 4977 | 40 |
-| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5272 | 40 |
+| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5423 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 30 | 4586 | 40 |
+| Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 28 | 3935 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 28 | 3650 | 40 |
-| Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 27 | 3753 | 40 |
 | The rendering rebuild | The new rendering, one way down: the scene of a graph, then rooms, detail, marks and the painters (wiki/Rendering-spec.md). | §73 | 27 | 4312 | 40 |
 | Reading and drawing a note | Reads a note's graph blocks and works out the boxes, links, colours and zoom to draw. | §3 | 24 | 3700 | 40 |
 | Plug-ins | The plug-in interface and its contract, how plug-ins are loaded, called, isolated and served. | §43 | 23 | 2950 | 40 |
@@ -648,7 +648,7 @@ flowchart TB
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2446 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 15 | 2311 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2221 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 13 | 1062 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 13 | 1074 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 12 | 1873 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 12 | 1177 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 11 | 1483 | 40 |

@@ -25,7 +25,7 @@ gantt
   Wave 13a · AI queries and the whiteboard first :crit, 2026-11-26, 2026-11-28
   Wave 14 · Slice 9 web  corporate and iOS :active, 2026-11-29, 2026-11-30
   section Held
-  Wave 16 · Held  rules and looks :done, 2026-12-03, 2026-12-04
+  Wave 16 · Held  rules and looks :2026-12-03, 2026-12-04
   Wave 17 · Held  calculated values and the table view :done, 2026-12-05, 2026-12-07
   Wave 18 · Held  intents and the pole view :done, 2026-12-08, 2026-12-09
   Wave 19 · Held  AI suggestions for categories and intents :done, 2026-12-10, 2026-12-10
@@ -55,8 +55,7 @@ gantt
   Wave 43 · Held  exports  parcels and copies :2027-04-24, 2027-05-07
   Wave 44 · Held  a view for each layer :2027-05-08, 2027-05-21
   Wave 45 · Held  looks  offers and words on screen :2027-05-22, 2027-06-04
-  Wave 15a · Held  pending Roger’s yes  host gates made safe :2027-06-05, 2027-06-18
-  Roger’s held changes  after all waves :2027-06-19, 2027-06-26
+  Roger’s held changes  after all waves :2027-06-05, 2027-06-12
   section Releases
   0.4.3 :milestone, 2026-10-13, 0d
   0.5.0 :milestone, 2026-10-16, 0d
@@ -84,7 +83,7 @@ gantt
 | Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 20 / 21 | 🔴 Behind | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 78 / 89 | 🟡 Now | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
-| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 24 / 24 | ✅ Done | — |
+| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 24 / 32 | ⏳ Later | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
@@ -106,16 +105,15 @@ gantt
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 3 / 3 | ✅ Done | — |
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 20 / 30 | ⏳ Later | — |
 | Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 (estimate) | 10 / 10 | ✅ Done | — |
-| Wave 38 · Held: semantic layers and the plain notation | 13 Feb 2027 to 26 Feb 2027 (estimate) | 0 / 25 | ⏳ Later | — |
-| Wave 39 · Held: the notation finished in both readers | 27 Feb 2027 to 12 Mar 2027 (estimate) | 0 / 6 | ⏳ Later | — |
+| Wave 38 · Held: semantic layers and the plain notation | 13 Feb 2027 to 26 Feb 2027 (estimate) | 2 / 25 | ⏳ Later | — |
+| Wave 39 · Held: the notation finished in both readers | 27 Feb 2027 to 12 Mar 2027 (estimate) | 1 / 6 | ⏳ Later | — |
 | Wave 40 · Held: kinds, lists, numbers and questions | 13 Mar 2027 to 26 Mar 2027 (estimate) | 0 / 12 | ⏳ Later | — |
 | Wave 41 · Held: old notes and old tests moved | 27 Mar 2027 to 9 Apr 2027 (estimate) | 0 / 6 | ⏳ Later | — |
 | Wave 42 · Held: AI answers and proposals in the notation | 10 Apr 2027 to 23 Apr 2027 (estimate) | 0 / 12 | ⏳ Later | — |
 | Wave 43 · Held: exports, parcels and copies | 24 Apr 2027 to 7 May 2027 (estimate) | 0 / 4 | ⏳ Later | — |
 | Wave 44 · Held: a view for each layer | 8 May 2027 to 21 May 2027 (estimate) | 0 / 9 | ⏳ Later | — |
 | Wave 45 · Held: looks, offers and words on screen | 22 May 2027 to 4 Jun 2027 (estimate) | 0 / 6 | ⏳ Later | — |
-| Wave 15a · Held: pending Roger’s yes, host gates made safe | 5 Jun 2027 to 18 Jun 2027 (estimate) | 0 / 8 | ⏳ Later | — |
-| Roger’s held changes, after all waves | 19 Jun 2027 to 26 Jun 2027 (estimate) | — | ⏳ Later | — |
+| Roger’s held changes, after all waves | 5 Jun 2027 to 12 Jun 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
 
@@ -244,6 +242,7 @@ gantt
 
 ### Wave 16 · Held: rules and looks
 
+- **Host gates made safe** (SN3): 0 of 8 proved
 - **Rules and looks** (RL1): 13 of 13 proved
 - **A picture for readers without ThoughtKnot** (RP1): 11 of 11 proved
 
@@ -341,11 +340,11 @@ gantt
 
 ### Wave 38 · Held: semantic layers and the plain notation
 
-- **Semantic layers and the plain notation** (SN1): 0 of 25 proved
+- **Semantic layers and the plain notation** (SN1): 2 of 25 proved
 
 ### Wave 39 · Held: the notation finished in both readers
 
-- **The notation: grammar and both readers** (SN2): 0 of 6 proved
+- **The notation: grammar and both readers** (SN2): 1 of 6 proved
 
 ### Wave 40 · Held: kinds, lists, numbers and questions
 
@@ -370,9 +369,5 @@ gantt
 ### Wave 45 · Held: looks, offers and words on screen
 
 - **Looks, offers and words on screen** (SN8): 0 of 6 proved
-
-### Wave 15a · Held: pending Roger’s yes, host gates made safe
-
-- **Host gates made safe** (SN3): 0 of 8 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`f210768`](https://github.com/rogerbucks/thoughtknot/commit/f210768a663be5b2bf99dd76aa93669837b7408c) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`d62d2c7`](https://github.com/rogerbucks/thoughtknot/commit/d62d2c7397d95378a296aa9d86b6a62de9b352a7) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
