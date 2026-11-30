@@ -48,7 +48,15 @@ gantt
   Wave 36 · Held  rendering rebuilt to a spec :2027-01-23, 2027-01-29
   Wave 37 · Held  ethos rules from the neurodivergence report :done, 2027-01-30, 2027-02-12
   Wave 38 · Held  semantic layers and the plain notation :2027-02-13, 2027-02-26
-  Roger’s held changes  after all waves :2027-02-27, 2027-03-06
+  Wave 39 · Held  the notation finished in both readers :2027-02-27, 2027-03-12
+  Wave 40 · Held  kinds  lists  numbers and questions :2027-03-13, 2027-03-26
+  Wave 41 · Held  old notes and old tests moved :2027-03-27, 2027-04-09
+  Wave 42 · Held  AI answers and proposals in the notation :2027-04-10, 2027-04-23
+  Wave 43 · Held  exports  parcels and copies :2027-04-24, 2027-05-07
+  Wave 44 · Held  a view for each layer :2027-05-08, 2027-05-21
+  Wave 45 · Held  looks  offers and words on screen :2027-05-22, 2027-06-04
+  Wave 15a · Held  pending Roger’s yes  host gates made safe :2027-06-05, 2027-06-18
+  Roger’s held changes  after all waves :2027-06-19, 2027-06-26
   section Releases
   0.4.3 :milestone, 2026-10-13, 0d
   0.5.0 :milestone, 2026-10-16, 0d
@@ -99,7 +107,15 @@ gantt
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 20 / 30 | ⏳ Later | — |
 | Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 38 · Held: semantic layers and the plain notation | 13 Feb 2027 to 26 Feb 2027 (estimate) | 0 / 25 | ⏳ Later | — |
-| Roger’s held changes, after all waves | 27 Feb 2027 to 6 Mar 2027 (estimate) | — | ⏳ Later | — |
+| Wave 39 · Held: the notation finished in both readers | 27 Feb 2027 to 12 Mar 2027 (estimate) | 0 / 6 | ⏳ Later | — |
+| Wave 40 · Held: kinds, lists, numbers and questions | 13 Mar 2027 to 26 Mar 2027 (estimate) | 0 / 12 | ⏳ Later | — |
+| Wave 41 · Held: old notes and old tests moved | 27 Mar 2027 to 9 Apr 2027 (estimate) | 0 / 6 | ⏳ Later | — |
+| Wave 42 · Held: AI answers and proposals in the notation | 10 Apr 2027 to 23 Apr 2027 (estimate) | 0 / 12 | ⏳ Later | — |
+| Wave 43 · Held: exports, parcels and copies | 24 Apr 2027 to 7 May 2027 (estimate) | 0 / 4 | ⏳ Later | — |
+| Wave 44 · Held: a view for each layer | 8 May 2027 to 21 May 2027 (estimate) | 0 / 9 | ⏳ Later | — |
+| Wave 45 · Held: looks, offers and words on screen | 22 May 2027 to 4 Jun 2027 (estimate) | 0 / 6 | ⏳ Later | — |
+| Wave 15a · Held: pending Roger’s yes, host gates made safe | 5 Jun 2027 to 18 Jun 2027 (estimate) | 0 / 8 | ⏳ Later | — |
+| Roger’s held changes, after all waves | 19 Jun 2027 to 26 Jun 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
 
@@ -326,5 +342,37 @@ gantt
 ### Wave 38 · Held: semantic layers and the plain notation
 
 - **Semantic layers and the plain notation** (SN1): 0 of 25 proved
+
+### Wave 39 · Held: the notation finished in both readers
+
+- **The notation: grammar and both readers** (SN2): 0 of 6 proved
+
+### Wave 40 · Held: kinds, lists, numbers and questions
+
+- **Kinds, lists, numbers and questions in the model** (SN4): 0 of 12 proved
+
+### Wave 41 · Held: old notes and old tests moved
+
+- **Old notes and old tests moved** (SN9): 0 of 6 proved
+
+### Wave 42 · Held: AI answers and proposals in the notation
+
+- **AI answers and proposals in the notation** (SN5): 0 of 12 proved
+
+### Wave 43 · Held: exports, parcels and copies
+
+- **Exports, parcels and copies that keep the notation** (SN6): 0 of 4 proved
+
+### Wave 44 · Held: a view for each layer
+
+- **A view for each layer** (SN7): 0 of 9 proved
+
+### Wave 45 · Held: looks, offers and words on screen
+
+- **Looks, offers and words on screen** (SN8): 0 of 6 proved
+
+### Wave 15a · Held: pending Roger’s yes, host gates made safe
+
+- **Host gates made safe** (SN3): 0 of 8 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`8ef8411`](https://github.com/rogerbucks/thoughtknot/commit/8ef841148a05e4b9df7776c20aa556e9e1e23482) on 29 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`f210768`](https://github.com/rogerbucks/thoughtknot/commit/f210768a663be5b2bf99dd76aa93669837b7408c) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
