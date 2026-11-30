@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 31 of 47 with requirements
 - **Average slip of a finished wave:** -33.3 days
-- **Rate now:** 1.29 a day, over the last seven days
+- **Rate now:** 1.71 a day, over the last seven days
 
 ## Waves
 
@@ -48,8 +48,8 @@ When each wave was planned to finish, and when it did. The real dates make later
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (first plan to 12 Jan 2027) | 3 / 3 | 6 Nov 2026 | 6 Nov 2026 | 0.9.0 (14 Nov 2026) | 77 days early; 67 days early from the first plan |
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 | 20 / 30 | 6 Nov 2026 | — | — | — |
 | Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 | 10 / 10 | 12 Nov 2026 | 12 Nov 2026 | 0.9.0 (14 Nov 2026) | 92 days early |
-| Wave 38 · Held: semantic layers and the plain notation | 13 Feb 2027 to 26 Feb 2027 | 0 / 25 | — | — | — | — |
-| Wave 39 · Held: the notation finished in both readers | 27 Feb 2027 to 12 Mar 2027 | 0 / 6 | — | — | — | — |
+| Wave 38 · Held: semantic layers and the plain notation | 13 Feb 2027 to 26 Feb 2027 | 2 / 25 | 30 Nov 2026 | — | — | — |
+| Wave 39 · Held: the notation finished in both readers | 27 Feb 2027 to 12 Mar 2027 | 1 / 6 | 30 Nov 2026 | — | — | — |
 | Wave 40 · Held: kinds, lists, numbers and questions | 13 Mar 2027 to 26 Mar 2027 | 0 / 12 | — | — | — | — |
 | Wave 41 · Held: old notes and old tests moved | 27 Mar 2027 to 9 Apr 2027 | 0 / 6 | — | — | — | — |
 | Wave 42 · Held: AI answers and proposals in the notation | 10 Apr 2027 to 23 Apr 2027 | 0 / 12 | — | — | — | — |
@@ -69,20 +69,20 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 |---|---|---|---|
 | Wave 5 · Automated quality and releases | 1 | 1 Dec 2026 | 3 S, 2 M |
 | Wave 13a · AI queries and the whiteboard first | 1 | 2 Dec 2026 | 4 M |
-| Wave 14 · Slice 9 web, corporate and iOS | 11 | 11 Dec 2026 | 1 S, 5 M, 4 L |
-| Wave 21 · Held: whiteboard board and graph | 1 | 11 Dec 2026 | 3 M |
-| Wave 33 · Held: data tables and cubes | 2 | 13 Dec 2026 | 3 M |
-| Wave 34 · Held: massive graphs read in parts | 1 | 14 Dec 2026 | 1 M |
-| Wave 36 · Held: rendering rebuilt to a spec | 10 | 21 Dec 2026 | 1 M, 1 L |
-| Wave 38 · Held: semantic layers and the plain notation | 25 | 10 Jan 2027 | 1 L |
-| Wave 39 · Held: the notation finished in both readers | 6 | 15 Jan 2027 | 1 L |
-| Wave 40 · Held: kinds, lists, numbers and questions | 12 | 24 Jan 2027 | 1 L |
-| Wave 41 · Held: old notes and old tests moved | 6 | 29 Jan 2027 | 1 L |
-| Wave 42 · Held: AI answers and proposals in the notation | 12 | 7 Feb 2027 | 1 L |
-| Wave 43 · Held: exports, parcels and copies | 4 | 10 Feb 2027 | 1 L |
-| Wave 44 · Held: a view for each layer | 9 | 17 Feb 2027 | 1 L |
-| Wave 45 · Held: looks, offers and words on screen | 6 | 22 Feb 2027 | 1 L |
-| Wave 15a · Held: pending Roger’s yes, host gates made safe | 8 | 28 Feb 2027 | 1 M |
+| Wave 14 · Slice 9 web, corporate and iOS | 11 | 8 Dec 2026 | 1 S, 5 M, 4 L |
+| Wave 21 · Held: whiteboard board and graph | 1 | 9 Dec 2026 | 3 M |
+| Wave 33 · Held: data tables and cubes | 2 | 10 Dec 2026 | 3 M |
+| Wave 34 · Held: massive graphs read in parts | 1 | 10 Dec 2026 | 1 M |
+| Wave 36 · Held: rendering rebuilt to a spec | 10 | 16 Dec 2026 | 1 M, 1 L |
+| Wave 38 · Held: semantic layers and the plain notation | 23 | 30 Dec 2026 | 1 L |
+| Wave 39 · Held: the notation finished in both readers | 5 | 2 Jan 2027 | 1 L |
+| Wave 40 · Held: kinds, lists, numbers and questions | 12 | 9 Jan 2027 | 1 L |
+| Wave 41 · Held: old notes and old tests moved | 6 | 12 Jan 2027 | 1 L |
+| Wave 42 · Held: AI answers and proposals in the notation | 12 | 19 Jan 2027 | 1 L |
+| Wave 43 · Held: exports, parcels and copies | 4 | 21 Jan 2027 | 1 L |
+| Wave 44 · Held: a view for each layer | 9 | 27 Jan 2027 | 1 L |
+| Wave 45 · Held: looks, offers and words on screen | 6 | 30 Jan 2027 | 1 L |
+| Wave 15a · Held: pending Roger’s yes, host gates made safe | 8 | 4 Feb 2027 | 1 M |
 
 ## Capacity each week
 
@@ -142,6 +142,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 23 Nov 2026 | 12 | 1205 |
 | 24 Nov 2026 | 1 | 1206 |
 | 29 Nov 2026 | 8 | 1214 |
+| 30 Nov 2026 | 3 | 1217 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`f210768`](https://github.com/rogerbucks/thoughtknot/commit/f210768a663be5b2bf99dd76aa93669837b7408c) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`86bf318`](https://github.com/rogerbucks/thoughtknot/commit/86bf318bd2eae56317f5bf4fc0fc18f991fad146) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
