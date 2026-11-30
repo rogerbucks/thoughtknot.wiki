@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 30 of 46 with requirements
 - **Average slip of a finished wave:** -33.7 days
-- **Rate now:** 1.86 a day, over the last seven days
+- **Rate now:** 2.43 a day, over the last seven days
 
 ## Waves
 
@@ -26,7 +26,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 | Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 | 20 / 21 | 22 Nov 2026 | — | — | 2 days late so far |
 | Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (first plan to 28 Mar 2027) | 78 / 89 | 23 Oct 2026 | — | — | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (first plan to 11 Apr 2027) | 2 / 2 | 19 Oct 2026 | 29 Oct 2026 | 0.8.0 (4 Nov 2026) | 34 days early; 164 days early from the first plan |
-| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 | 24 / 32 | 30 Oct 2026 | — | — | — |
+| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 | 28 / 32 | 30 Oct 2026 | — | — | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 | 9 / 9 | 3 Nov 2026 | 6 Nov 2026 | 0.9.0 (14 Nov 2026) | 31 days early |
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 | 8 / 8 | 24 Oct 2026 | 3 Nov 2026 | 0.8.0 (4 Nov 2026) | 36 days early |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 | 5 / 5 | 3 Nov 2026 | 3 Nov 2026 | 0.8.0 (4 Nov 2026) | 37 days early |
@@ -67,21 +67,21 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave | Left to prove | Forecast finish | Sizes |
 |---|---|---|---|
 | Wave 5 · Automated quality and releases | 1 | 1 Dec 2026 | 3 S, 2 M |
-| Wave 13a · AI queries and the whiteboard first | 1 | 2 Dec 2026 | 4 M |
-| Wave 14 · Slice 9 web, corporate and iOS | 11 | 7 Dec 2026 | 1 S, 5 M, 4 L |
-| Wave 16 · Held: rules and looks | 8 | 12 Dec 2026 | 3 M |
-| Wave 21 · Held: whiteboard board and graph | 1 | 12 Dec 2026 | 3 M |
-| Wave 33 · Held: data tables and cubes | 2 | 13 Dec 2026 | 3 M |
-| Wave 34 · Held: massive graphs read in parts | 1 | 14 Dec 2026 | 1 M |
-| Wave 36 · Held: rendering rebuilt to a spec | 10 | 19 Dec 2026 | 1 M, 1 L |
-| Wave 38 · Held: semantic layers and the plain notation | 22 | 31 Dec 2026 | 1 L |
-| Wave 39 · Held: the notation finished in both readers | 5 | 3 Jan 2027 | 1 L |
-| Wave 40 · Held: kinds, lists, numbers and questions | 12 | 9 Jan 2027 | 1 L |
-| Wave 41 · Held: old notes and old tests moved | 6 | 13 Jan 2027 | 1 L |
-| Wave 42 · Held: AI answers and proposals in the notation | 12 | 19 Jan 2027 | 1 L |
-| Wave 43 · Held: exports, parcels and copies | 4 | 21 Jan 2027 | 1 L |
-| Wave 44 · Held: a view for each layer | 9 | 26 Jan 2027 | 1 L |
-| Wave 45 · Held: looks, offers and words on screen | 6 | 29 Jan 2027 | 1 L |
+| Wave 13a · AI queries and the whiteboard first | 1 | 1 Dec 2026 | 4 M |
+| Wave 14 · Slice 9 web, corporate and iOS | 11 | 6 Dec 2026 | 1 S, 5 M, 4 L |
+| Wave 16 · Held: rules and looks | 4 | 8 Dec 2026 | 3 M |
+| Wave 21 · Held: whiteboard board and graph | 1 | 8 Dec 2026 | 3 M |
+| Wave 33 · Held: data tables and cubes | 2 | 9 Dec 2026 | 3 M |
+| Wave 34 · Held: massive graphs read in parts | 1 | 9 Dec 2026 | 1 M |
+| Wave 36 · Held: rendering rebuilt to a spec | 10 | 13 Dec 2026 | 1 M, 1 L |
+| Wave 38 · Held: semantic layers and the plain notation | 22 | 22 Dec 2026 | 1 L |
+| Wave 39 · Held: the notation finished in both readers | 5 | 24 Dec 2026 | 1 L |
+| Wave 40 · Held: kinds, lists, numbers and questions | 12 | 29 Dec 2026 | 1 L |
+| Wave 41 · Held: old notes and old tests moved | 6 | 1 Jan 2027 | 1 L |
+| Wave 42 · Held: AI answers and proposals in the notation | 12 | 6 Jan 2027 | 1 L |
+| Wave 43 · Held: exports, parcels and copies | 4 | 7 Jan 2027 | 1 L |
+| Wave 44 · Held: a view for each layer | 9 | 11 Jan 2027 | 1 L |
+| Wave 45 · Held: looks, offers and words on screen | 6 | 14 Jan 2027 | 1 L |
 
 ## Capacity each week
 
@@ -141,7 +141,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 23 Nov 2026 | 12 | 1205 |
 | 24 Nov 2026 | 1 | 1206 |
 | 29 Nov 2026 | 8 | 1214 |
-| 30 Nov 2026 | 4 | 1218 |
+| 30 Nov 2026 | 8 | 1222 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`9e1550a`](https://github.com/rogerbucks/thoughtknot/commit/9e1550a8cf0986262986d8a1a5a6d73749fe0c60) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`ad0bf29`](https://github.com/rogerbucks/thoughtknot/commit/ad0bf295da07f1a1bce1920a051b8967bbb1b3fe) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
