@@ -18,10 +18,10 @@ gantt
   Wave 10 · Slice 7 clusters  lenses and process :done, 2026-11-14, 2026-11-16
   Wave 11 · Slice 8 permissions  AI and export :done, 2026-11-17, 2026-11-20
   Wave 12 · Slice 8 runs  drawing and profiles :done, 2026-11-21, 2026-11-23
-  Wave 13 · Slice 9 store  sync and network :done, 2026-11-24, 2026-11-25
   Wave 15 · Obsidian community release :done, 2026-12-01, 2026-12-02
   section Now
   Wave 5 · Automated quality and releases :crit, 2026-10-21, 2026-10-22
+  Wave 13 · Slice 9 store  sync and network :crit, 2026-11-24, 2026-11-25
   Wave 13a · AI queries and the whiteboard first :crit, 2026-11-26, 2026-11-28
   Wave 14 · Slice 9 web  corporate and iOS :active, 2026-11-29, 2026-11-30
   section Held
@@ -79,7 +79,7 @@ gantt
 | Wave 10 · Slice 7 clusters, lenses and process | 14 Nov 2026 to 16 Nov 2026 (estimate) | 25 / 25 | ✅ Done | 1 (0.9.0) |
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
-| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 44 / 44 | ✅ Done | — |
+| Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 43 / 44 | 🔴 Behind | — |
 | Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 20 / 21 | 🔴 Behind | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 78 / 89 | 🟡 Now | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
@@ -106,7 +106,7 @@ gantt
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 20 / 30 | ⏳ Later | — |
 | Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 38 · Held: semantic layers and the plain notation | 13 Feb 2027 to 26 Feb 2027 (estimate) | 4 / 25 | ⏳ Later | — |
-| Wave 39 · Held: the notation finished in both readers | 27 Feb 2027 to 12 Mar 2027 (estimate) | 3 / 6 | ⏳ Later | — |
+| Wave 39 · Held: the notation finished in both readers | 27 Feb 2027 to 12 Mar 2027 (estimate) | 4 / 6 | ⏳ Later | — |
 | Wave 40 · Held: kinds, lists, numbers and questions | 13 Mar 2027 to 26 Mar 2027 (estimate) | 0 / 12 | ⏳ Later | — |
 | Wave 41 · Held: old notes and old tests moved | 27 Mar 2027 to 9 Apr 2027 (estimate) | 0 / 6 | ⏳ Later | — |
 | Wave 42 · Held: AI answers and proposals in the notation | 10 Apr 2027 to 23 Apr 2027 (estimate) | 0 / 12 | ⏳ Later | — |
@@ -194,16 +194,6 @@ gantt
 - **Trust in the drawing and the theme graph** (W25): 8 of 8 proved
 - **Personal profiles** (W29): 7 of 7 proved
 
-### Wave 13 · Slice 9 store, sync and network
-
-- **The graph spec's axioms, stated and checked** (GS8): 8 of 8 proved
-- **Temporal security: history, clocks, replay and expiry** (TS1): 4 of 4 proved
-- **Encrypted local store and CRDT transport** (W30): 5 of 5 proved
-- **Peer-to-peer network fabric** (W31): 1 of 1 proved
-- **Connectors: one graph from many GQL sources** (CN1): 6 of 6 proved
-- **Updates across connectors through the CRDT** (CN3): 5 of 5 proved
-- **Our own layout engine: never text, groups as boxes, strategies** (LE1): 15 of 15 proved
-
 ### Wave 15 · Obsidian community release
 
 - **Obsidian community release** (R2): 2 of 2 proved
@@ -217,6 +207,16 @@ gantt
 - **Automated quality checks** (A1): 11 of 11 proved
 - **Library release on GitHub** (R1): 3 of 3 proved
 - **Every graph-spec rule checked in CI** (GS1): 4 of 4 proved
+
+### Wave 13 · Slice 9 store, sync and network
+
+- **The graph spec's axioms, stated and checked** (GS8): 8 of 8 proved
+- **Temporal security: history, clocks, replay and expiry** (TS1): 4 of 4 proved
+- **Encrypted local store and CRDT transport** (W30): 4 of 5 proved
+- **Peer-to-peer network fabric** (W31): 1 of 1 proved
+- **Connectors: one graph from many GQL sources** (CN1): 6 of 6 proved
+- **Updates across connectors through the CRDT** (CN3): 5 of 5 proved
+- **Our own layout engine: never text, groups as boxes, strategies** (LE1): 15 of 15 proved
 
 ### Wave 13a · AI queries and the whiteboard first
 
@@ -344,7 +344,7 @@ gantt
 
 ### Wave 39 · Held: the notation finished in both readers
 
-- **The notation: grammar and both readers** (SN2): 3 of 6 proved
+- **The notation: grammar and both readers** (SN2): 4 of 6 proved
 
 ### Wave 40 · Held: kinds, lists, numbers and questions
 
@@ -370,4 +370,4 @@ gantt
 
 - **Looks, offers and words on screen** (SN8): 0 of 6 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`afb92cd`](https://github.com/rogerbucks/thoughtknot/commit/afb92cd3d6490270012072d22473c3cc4ebfa06b) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`69b1d3c`](https://github.com/rogerbucks/thoughtknot/commit/69b1d3c388f55c0dc21359f4929e92d542624104) on 30 Nov 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
