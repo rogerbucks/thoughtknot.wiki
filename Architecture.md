@@ -227,7 +227,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Reading a graph | Reads a note's graph text into a store and a plain graph, with its values, times and hashes. | §51 | 23 | 3224 | 40 |
+| Reading a graph | Reads a note's graph text into a store and a plain graph, with its values, times and hashes. | §51 | 23 | 3231 | 40 |
 | The rules | The spec's rules run on a graph: types, readings, paths, certainty, provenance, judgements and completeness. | §51 | 15 | 1548 | 40 |
 | Joins and change sets | Graphs joined by claim with trust and a three-way merge, and change sets checked before they apply. | §51 | 13 | 1998 | 40 |
 | The mesh | Graphs joined into one mesh: certainty, time, text merges, same-as links, types and contexts. | §27 | 6 | 661 | 40 |
