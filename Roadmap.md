@@ -88,7 +88,7 @@ gantt
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 44 / 44 | ✅ Done | — |
 | Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 20 / 21 | 🔴 Behind | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 77 / 89 | 🔴 Behind | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 77 / 88 | 🔴 Behind | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 28 / 32 | ⏳ Later | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
@@ -126,7 +126,7 @@ gantt
 | Wave 49 · Held: the semantic model completed | 17 Jul 2027 to 30 Jul 2027 (estimate) | 0 / 7 | ⏳ Later | — |
 | Wave 50 · Held: schema and path renamed | 31 Jul 2027 to 13 Aug 2027 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 51 · Held: fisheye renamed bends | 14 Aug 2027 to 27 Aug 2027 (estimate) | 0 / 1 | ⏳ Later | — |
-| Wave 52 · Held: motion to traverse and edit | 28 Aug 2027 to 24 Sept 2027 (estimate) | 0 / 22 | ⏳ Later | — |
+| Wave 52 · Held: motion to traverse and edit | 28 Aug 2027 to 24 Sept 2027 (estimate) | 0 / 23 | ⏳ Later | — |
 | Roger’s held changes, after all waves | 25 Sept 2027 to 2 Oct 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
@@ -246,7 +246,7 @@ gantt
 - **Security response protocol** (SR1): 5 of 5 proved
 - **Live layout: the loop, the glide and the six layers** (LE2): 6 of 7 proved
 - **Projections: all on** (PJ1): 9 of 12 proved
-- **View presets by need: saved, safe and portable** (VP1): 10 of 11 proved
+- **View presets by need: saved, safe and portable** (VP1): 10 of 10 proved
 - **Your own view presets: a list kept in the vault and on every host** (VP2): 3 of 4 proved
 - **Exploring from one thing: mind maps in every view** (MM1): 14 of 19 proved
 - **Editing in every view** (ED1): 14 of 14 proved
@@ -410,6 +410,6 @@ gantt
 
 ### Wave 52 · Held: motion to traverse and edit
 
-- **Motion to traverse and edit** (SN16): 0 of 22 proved
+- **Motion to traverse and edit** (SN16): 0 of 23 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`f45336d`](https://github.com/rogerbucks/thoughtknot/commit/f45336d4822d3c994f437d881d7d2f207b8f4fa3) on 1 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`2aea127`](https://github.com/rogerbucks/thoughtknot/commit/2aea127346975a74cef4e5cb949ccf066554f66a) on 1 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
