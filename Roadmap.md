@@ -61,7 +61,8 @@ gantt
   Wave 49 · Held  the semantic model completed :2027-07-17, 2027-07-30
   Wave 50 · Held  schema and path renamed :2027-07-31, 2027-08-13
   Wave 51 · Held  fisheye renamed bends :2027-08-14, 2027-08-27
-  Roger’s held changes  after all waves :2027-08-28, 2027-09-04
+  Wave 52 · Held  motion to traverse and edit :2027-08-28, 2027-09-24
+  Roger’s held changes  after all waves :2027-09-25, 2027-10-02
   section Releases
   0.4.3 :milestone, 2026-10-13, 0d
   0.5.0 :milestone, 2026-10-16, 0d
@@ -87,7 +88,7 @@ gantt
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 44 / 44 | ✅ Done | — |
 | Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 20 / 21 | 🔴 Behind | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 78 / 89 | 🔴 Behind | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 77 / 89 | 🔴 Behind | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 28 / 32 | ⏳ Later | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
@@ -125,7 +126,8 @@ gantt
 | Wave 49 · Held: the semantic model completed | 17 Jul 2027 to 30 Jul 2027 (estimate) | 0 / 7 | ⏳ Later | — |
 | Wave 50 · Held: schema and path renamed | 31 Jul 2027 to 13 Aug 2027 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 51 · Held: fisheye renamed bends | 14 Aug 2027 to 27 Aug 2027 (estimate) | 0 / 1 | ⏳ Later | — |
-| Roger’s held changes, after all waves | 28 Aug 2027 to 4 Sept 2027 (estimate) | — | ⏳ Later | — |
+| Wave 52 · Held: motion to traverse and edit | 28 Aug 2027 to 24 Sept 2027 (estimate) | 0 / 22 | ⏳ Later | — |
+| Roger’s held changes, after all waves | 25 Sept 2027 to 2 Oct 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
 
@@ -244,7 +246,7 @@ gantt
 - **Security response protocol** (SR1): 5 of 5 proved
 - **Live layout: the loop, the glide and the six layers** (LE2): 6 of 7 proved
 - **Projections: all on** (PJ1): 9 of 12 proved
-- **View presets by need: saved, safe and portable** (VP1): 11 of 11 proved
+- **View presets by need: saved, safe and portable** (VP1): 10 of 11 proved
 - **Your own view presets: a list kept in the vault and on every host** (VP2): 3 of 4 proved
 - **Exploring from one thing: mind maps in every view** (MM1): 14 of 19 proved
 - **Editing in every view** (ED1): 14 of 14 proved
@@ -405,5 +407,9 @@ gantt
 ### Wave 51 · Held: fisheye renamed bends
 
 - **Renames: bends and lens** (SN15): 0 of 1 proved
+
+### Wave 52 · Held: motion to traverse and edit
+
+- **Motion to traverse and edit** (SN16): 0 of 22 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`23ec3ea`](https://github.com/rogerbucks/thoughtknot/commit/23ec3eaaf88b933f6f9756c714bc5a39ce417bc8) on 1 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`4bd6dcc`](https://github.com/rogerbucks/thoughtknot/commit/4bd6dcc29f2692593fc709c516642efa4d7c0b1b) on 1 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
