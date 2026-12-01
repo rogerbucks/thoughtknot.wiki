@@ -55,7 +55,12 @@ gantt
   Wave 43 · Held  exports  parcels and copies :2027-04-24, 2027-05-07
   Wave 44 · Held  a view for each layer :2027-05-08, 2027-05-21
   Wave 45 · Held  looks  offers and words on screen :2027-05-22, 2027-06-04
-  Roger’s held changes  after all waves :2027-06-05, 2027-06-12
+  Wave 46 · Held  exports to Turtle and JSON-LD :2027-06-05, 2027-06-18
+  Wave 47 · Held  addresses for use lines :2027-06-19, 2027-07-02
+  Wave 48 · Held  lists with SKOS extras :2027-07-03, 2027-07-16
+  Wave 49 · Held  the semantic model completed :2027-07-17, 2027-07-30
+  Wave 50 · Held  schema and path renamed :2027-07-31, 2027-08-13
+  Roger’s held changes  after all waves :2027-08-14, 2027-08-21
   section Releases
   0.4.3 :milestone, 2026-10-13, 0d
   0.5.0 :milestone, 2026-10-16, 0d
@@ -106,14 +111,19 @@ gantt
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 20 / 30 | ⏳ Later | — |
 | Wave 37 · Held: ethos rules from the neurodivergence report | 30 Jan 2027 to 12 Feb 2027 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 38 · Held: semantic layers and the plain notation | 13 Feb 2027 to 26 Feb 2027 (estimate) | 4 / 25 | ⏳ Later | — |
-| Wave 39 · Held: the notation finished in both readers | 27 Feb 2027 to 12 Mar 2027 (estimate) | 4 / 6 | ⏳ Later | — |
+| Wave 39 · Held: the notation finished in both readers | 27 Feb 2027 to 12 Mar 2027 (estimate) | 4 / 14 | ⏳ Later | — |
 | Wave 40 · Held: kinds, lists, numbers and questions | 13 Mar 2027 to 26 Mar 2027 (estimate) | 0 / 12 | ⏳ Later | — |
 | Wave 41 · Held: old notes and old tests moved | 27 Mar 2027 to 9 Apr 2027 (estimate) | 0 / 6 | ⏳ Later | — |
 | Wave 42 · Held: AI answers and proposals in the notation | 10 Apr 2027 to 23 Apr 2027 (estimate) | 0 / 12 | ⏳ Later | — |
-| Wave 43 · Held: exports, parcels and copies | 24 Apr 2027 to 7 May 2027 (estimate) | 0 / 4 | ⏳ Later | — |
+| Wave 43 · Held: exports, parcels and copies | 24 Apr 2027 to 7 May 2027 (estimate) | 0 / 7 | ⏳ Later | — |
 | Wave 44 · Held: a view for each layer | 8 May 2027 to 21 May 2027 (estimate) | 0 / 9 | ⏳ Later | — |
 | Wave 45 · Held: looks, offers and words on screen | 22 May 2027 to 4 Jun 2027 (estimate) | 0 / 6 | ⏳ Later | — |
-| Roger’s held changes, after all waves | 5 Jun 2027 to 12 Jun 2027 (estimate) | — | ⏳ Later | — |
+| Wave 46 · Held: exports to Turtle and JSON-LD | 5 Jun 2027 to 18 Jun 2027 (estimate) | 0 / 2 | ⏳ Later | — |
+| Wave 47 · Held: addresses for use lines | 19 Jun 2027 to 2 Jul 2027 (estimate) | 0 / 1 | ⏳ Later | — |
+| Wave 48 · Held: lists with SKOS extras | 3 Jul 2027 to 16 Jul 2027 (estimate) | 0 / 1 | ⏳ Later | — |
+| Wave 49 · Held: the semantic model completed | 17 Jul 2027 to 30 Jul 2027 (estimate) | 0 / 7 | ⏳ Later | — |
+| Wave 50 · Held: schema and path renamed | 31 Jul 2027 to 13 Aug 2027 (estimate) | 0 / 1 | ⏳ Later | — |
+| Roger’s held changes, after all waves | 14 Aug 2027 to 21 Aug 2027 (estimate) | — | ⏳ Later | — |
 
 ## Shipped
 
@@ -344,7 +354,7 @@ gantt
 
 ### Wave 39 · Held: the notation finished in both readers
 
-- **The notation: grammar and both readers** (SN2): 4 of 6 proved
+- **The notation: grammar and both readers** (SN2): 4 of 14 proved
 
 ### Wave 40 · Held: kinds, lists, numbers and questions
 
@@ -360,7 +370,7 @@ gantt
 
 ### Wave 43 · Held: exports, parcels and copies
 
-- **Exports, parcels and copies that keep the notation** (SN6): 0 of 4 proved
+- **Exports, parcels and copies that keep the notation** (SN6): 0 of 7 proved
 
 ### Wave 44 · Held: a view for each layer
 
@@ -369,5 +379,25 @@ gantt
 ### Wave 45 · Held: looks, offers and words on screen
 
 - **Looks, offers and words on screen** (SN8): 0 of 6 proved
+
+### Wave 46 · Held: exports to Turtle and JSON-LD
+
+- **Exports: Turtle, JSON-LD and canonical form** (SN10): 0 of 2 proved
+
+### Wave 47 · Held: addresses for use lines
+
+- **Addresses: base IRI and namespaces** (SN11): 0 of 1 proved
+
+### Wave 48 · Held: lists with SKOS extras
+
+- **Lists: SKOS extras and ordered lists** (SN12): 0 of 1 proved
+
+### Wave 49 · Held: the semantic model completed
+
+- **Numbers: the semantic model completed** (SN13): 0 of 7 proved
+
+### Wave 50 · Held: schema and path renamed
+
+- **Renames: kinds and storyline** (SN14): 0 of 1 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`712d1ef`](https://github.com/rogerbucks/thoughtknot/commit/712d1ef065e266c3c24471d493d41465fce9bc7f) on 1 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`75f0fbe`](https://github.com/rogerbucks/thoughtknot/commit/75f0fbeefccb87603e7feddc3fd29ab23787695f) on 1 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
