@@ -747,7 +747,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Sync: the five layers | Notes as Automerge text, sealed at rest and on the wire, checked by the engine before they replicate, read by a projection, and one interface for every editor. | §40 | 28 | 2923 | 40 |
+| Sync: the five layers | Notes as Automerge text, sealed at rest and on the wire, checked by the engine before they replicate, read by a projection, and one interface for every editor. | §40 | 28 | 2924 | 40 |
 
 ### The web layer (`packages/web`)
 
