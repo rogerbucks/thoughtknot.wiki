@@ -2,7 +2,7 @@
 
 When each wave was planned to finish, and when it did. The real dates make later plans better. A requirement counts as proved on the first day main held every test it names as written. The history on main starts on 9 Oct 2026, so work proved before then counts from that day.
 
-- **Waves finished:** 30 of 51 with requirements
+- **Waves finished:** 30 of 52 with requirements
 - **Average slip of a finished wave:** -33.7 days
 - **Rate now:** 2.86 a day, over the last seven days
 
@@ -52,16 +52,17 @@ When each wave was planned to finish, and when it did. The real dates make later
 | Wave 39 · Held: the notation finished in both readers | 27 Feb 2027 to 12 Mar 2027 | 4 / 14 | 30 Nov 2026 | — | — | — |
 | Wave 40 · Held: kinds, lists, numbers and questions | 13 Mar 2027 to 26 Mar 2027 | 0 / 12 | — | — | — | — |
 | Wave 41 · Held: old notes and old tests moved | 27 Mar 2027 to 9 Apr 2027 | 0 / 6 | — | — | — | — |
-| Wave 42 · Held: AI answers and proposals in the notation | 10 Apr 2027 to 23 Apr 2027 | 0 / 12 | — | — | — | — |
+| Wave 42 · Held: AI answers and proposals in the notation | 10 Apr 2027 to 23 Apr 2027 | 0 / 15 | — | — | — | — |
 | Wave 43 · Held: exports, parcels and copies | 24 Apr 2027 to 7 May 2027 | 0 / 7 | — | — | — | — |
-| Wave 44 · Held: a view for each layer | 8 May 2027 to 21 May 2027 | 0 / 9 | — | — | — | — |
+| Wave 44 · Held: a view for each layer | 8 May 2027 to 21 May 2027 | 0 / 10 | — | — | — | — |
 | Wave 45 · Held: looks, offers and words on screen | 22 May 2027 to 4 Jun 2027 | 0 / 6 | — | — | — | — |
 | Wave 46 · Held: exports to Turtle and JSON-LD | 5 Jun 2027 to 18 Jun 2027 | 0 / 2 | — | — | — | — |
 | Wave 47 · Held: addresses for use lines | 19 Jun 2027 to 2 Jul 2027 | 0 / 1 | — | — | — | — |
 | Wave 48 · Held: lists with SKOS extras | 3 Jul 2027 to 16 Jul 2027 | 0 / 1 | — | — | — | — |
 | Wave 49 · Held: the semantic model completed | 17 Jul 2027 to 30 Jul 2027 | 0 / 7 | — | — | — | — |
 | Wave 50 · Held: schema and path renamed | 31 Jul 2027 to 13 Aug 2027 | 0 / 1 | — | — | — | — |
-| Roger’s held changes, after all waves | 14 Aug 2027 to 21 Aug 2027 (first plan to 12 Jun 2027) | — | — | — | — | — |
+| Wave 51 · Held: fisheye renamed bends | 14 Aug 2027 to 27 Aug 2027 | 0 / 1 | — | — | — | — |
+| Roger’s held changes, after all waves | 28 Aug 2027 to 4 Sept 2027 (first plan to 21 Aug 2027) | — | — | — | — | — |
 
 A release is the first stable one published on or after the wave's last proved day. Slip is the days from the planned end to the last proved day. A wave planned again shows its first planned end too, so the first estimate is judged as well as the latest.
 
@@ -83,15 +84,16 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 39 · Held: the notation finished in both readers | 10 | 23 Dec 2026 | 1 L |
 | Wave 40 · Held: kinds, lists, numbers and questions | 12 | 27 Dec 2026 | 1 L |
 | Wave 41 · Held: old notes and old tests moved | 6 | 29 Dec 2026 | 1 L |
-| Wave 42 · Held: AI answers and proposals in the notation | 12 | 3 Jan 2027 | 1 L |
-| Wave 43 · Held: exports, parcels and copies | 7 | 5 Jan 2027 | 1 L |
-| Wave 44 · Held: a view for each layer | 9 | 8 Jan 2027 | 1 L |
-| Wave 45 · Held: looks, offers and words on screen | 6 | 10 Jan 2027 | 1 L |
-| Wave 46 · Held: exports to Turtle and JSON-LD | 2 | 11 Jan 2027 | 1 M |
-| Wave 47 · Held: addresses for use lines | 1 | 11 Jan 2027 | 1 S |
-| Wave 48 · Held: lists with SKOS extras | 1 | 12 Jan 2027 | 1 M |
-| Wave 49 · Held: the semantic model completed | 7 | 14 Jan 2027 | 1 L |
-| Wave 50 · Held: schema and path renamed | 1 | 15 Jan 2027 | 1 S |
+| Wave 42 · Held: AI answers and proposals in the notation | 15 | 4 Jan 2027 | 1 L |
+| Wave 43 · Held: exports, parcels and copies | 7 | 6 Jan 2027 | 1 L |
+| Wave 44 · Held: a view for each layer | 10 | 10 Jan 2027 | 1 L |
+| Wave 45 · Held: looks, offers and words on screen | 6 | 12 Jan 2027 | 1 L |
+| Wave 46 · Held: exports to Turtle and JSON-LD | 2 | 12 Jan 2027 | 1 M |
+| Wave 47 · Held: addresses for use lines | 1 | 13 Jan 2027 | 1 S |
+| Wave 48 · Held: lists with SKOS extras | 1 | 13 Jan 2027 | 1 M |
+| Wave 49 · Held: the semantic model completed | 7 | 16 Jan 2027 | 1 L |
+| Wave 50 · Held: schema and path renamed | 1 | 16 Jan 2027 | 1 S |
+| Wave 51 · Held: fisheye renamed bends | 1 | 16 Jan 2027 | 1 S |
 
 ## Capacity each week
 
@@ -154,4 +156,4 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 30 Nov 2026 | 12 | 1226 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`86dab5b`](https://github.com/rogerbucks/thoughtknot/commit/86dab5b6b35045bbd3b9f75b12e8b7cdcfe89562) on 1 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`23ec3ea`](https://github.com/rogerbucks/thoughtknot/commit/23ec3eaaf88b933f6f9756c714bc5a39ce417bc8) on 1 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
