@@ -30,8 +30,8 @@ The [Roadmap](Roadmap) shows when each part lands.
 ## Where things stand
 
 - **Version:** 0.10.0
-- **Now:** Wave 5 · Automated quality and releases (21 Oct 2026 to 22 Oct 2026)
-- **Requirements proved:** 1225 of 1379 ▓▓▓▓▓▓▓▓▓░ 89%
+- **Now:** Wave 14 · Slice 9 web, corporate and iOS (29 Nov 2026 to 30 Nov 2026)
+- **Requirements proved:** 1226 of 1379 ▓▓▓▓▓▓▓▓▓░ 89%
 - **Questions waiting for an answer:** 4 ([Open questions](Open-questions))
 
 ## Start here

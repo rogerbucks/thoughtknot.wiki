@@ -11,6 +11,7 @@ gantt
   Wave 2 · Slice 4 notes in the editor :done, 2026-09-18, 2026-10-01
   Wave 3 · Slice 4 viewer aids :done, 2026-10-02, 2026-10-15
   Wave 4 · Slice 4 finish and slice 5 :done, 2026-10-16, 2026-10-20
+  Wave 5 · Automated quality and releases :done, 2026-10-21, 2026-10-22
   Wave 6 · Host  storage and plug-in contracts :done, 2026-10-23, 2026-10-27
   Wave 7 · Language  theming  the standalone app and massive graphs :done, 2026-10-28, 2026-10-30
   Wave 8 · Clusters  new views and the VS Code plugin :done, 2026-10-31, 2026-11-06
@@ -40,7 +41,6 @@ gantt
   Wave 35 · Held  storage of your choice :done, 2027-01-19, 2027-01-22
   Wave 37 · Held  ethos rules from the neurodivergence report :done, 2027-01-30, 2027-02-12
   section Now
-  Wave 5 · Automated quality and releases :crit, 2026-10-21, 2026-10-22
   Wave 14 · Slice 9 web  corporate and iOS :crit, 2026-11-29, 2026-11-30
   section Held
   Wave 16 · Held  rules and looks :2026-12-03, 2026-12-04
@@ -78,7 +78,7 @@ gantt
 | Wave 2 · Slice 4 notes in the editor | 18 Sept 2026 to 1 Oct 2026 (estimate) | 4 / 4 | ✅ Done | — |
 | Wave 3 · Slice 4 viewer aids | 2 Oct 2026 to 15 Oct 2026 (estimate) | 6 / 6 | ✅ Done | 2 (0.4.3 to 0.4.5) |
 | Wave 4 · Slice 4 finish and slice 5 | 16 Oct 2026 to 20 Oct 2026 (estimate) | 66 / 66 | ✅ Done | 3 (0.5.0 to 0.7.0) |
-| Wave 5 · Automated quality and releases | 21 Oct 2026 to 22 Oct 2026 (estimate) | 28 / 29 | 🔴 Behind | — |
+| Wave 5 · Automated quality and releases | 21 Oct 2026 to 22 Oct 2026 (estimate) | 29 / 29 | ✅ Done | — |
 | Wave 6 · Host, storage and plug-in contracts | 23 Oct 2026 to 27 Oct 2026 (estimate) | 31 / 31 | ✅ Done | — |
 | Wave 7 · Language, theming, the standalone app and massive graphs | 28 Oct 2026 to 30 Oct 2026 (estimate) | 41 / 41 | ✅ Done | — |
 | Wave 8 · Clusters, new views and the VS Code plugin | 31 Oct 2026 to 6 Nov 2026 (estimate) | 15 / 15 | ✅ Done | 1 (0.8.0) |
@@ -159,6 +159,14 @@ gantt
 - **Moving boxes** (W36): 6 of 6 proved
 - **Links, attachments and rich details** (W7): 12 of 12 proved
 - **Sources, steps and views across notes** (W10): 10 of 10 proved
+
+### Wave 5 · Automated quality and releases
+
+- **Changes view and pull request review** (V1): 2 of 2 proved
+- **Project wiki and user guide** (D1): 9 of 9 proved
+- **Automated quality checks** (A1): 11 of 11 proved
+- **Library release on GitHub** (R1): 3 of 3 proved
+- **Every graph-spec rule checked in CI** (GS1): 4 of 4 proved
 
 ### Wave 6 · Host, storage and plug-in contracts
 
@@ -308,14 +316,6 @@ gantt
 
 ## Now
 
-### Wave 5 · Automated quality and releases
-
-- **Changes view and pull request review** (V1): 2 of 2 proved
-- **Project wiki and user guide** (D1): 8 of 9 proved
-- **Automated quality checks** (A1): 11 of 11 proved
-- **Library release on GitHub** (R1): 3 of 3 proved
-- **Every graph-spec rule checked in CI** (GS1): 4 of 4 proved
-
 ### Wave 14 · Slice 9 web, corporate and iOS
 
 - **Web layer and corporate boundary** (W33): 8 of 8 proved
@@ -412,4 +412,4 @@ gantt
 
 - **Motion to traverse and edit** (SN16): 0 of 23 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`0453bb2`](https://github.com/rogerbucks/thoughtknot/commit/0453bb268b36444b551e77b6bec544413e532251) on 1 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`8e91af1`](https://github.com/rogerbucks/thoughtknot/commit/8e91af1f84cc2ea39bdf0b74c0070e074a4cc273) on 1 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
