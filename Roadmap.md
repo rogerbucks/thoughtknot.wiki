@@ -412,4 +412,4 @@ gantt
 
 - **Motion to traverse and edit** (SN16): 0 of 22 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`4bd6dcc`](https://github.com/rogerbucks/thoughtknot/commit/4bd6dcc29f2692593fc709c516642efa4d7c0b1b) on 1 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`bf5b48d`](https://github.com/rogerbucks/thoughtknot/commit/bf5b48d2fecb561206cc3d20e09e3f63302899b6) on 1 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
