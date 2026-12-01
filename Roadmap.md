@@ -19,18 +19,12 @@ gantt
   Wave 11 · Slice 8 permissions  AI and export :done, 2026-11-17, 2026-11-20
   Wave 12 · Slice 8 runs  drawing and profiles :done, 2026-11-21, 2026-11-23
   Wave 13 · Slice 9 store  sync and network :done, 2026-11-24, 2026-11-25
+  Wave 13a · AI queries and the whiteboard first :done, 2026-11-26, 2026-11-28
   Wave 15 · Obsidian community release :done, 2026-12-01, 2026-12-02
-  section Now
-  Wave 5 · Automated quality and releases :crit, 2026-10-21, 2026-10-22
-  Wave 13a · AI queries and the whiteboard first :crit, 2026-11-26, 2026-11-28
-  Wave 14 · Slice 9 web  corporate and iOS :crit, 2026-11-29, 2026-11-30
-  section Held
-  Wave 16 · Held  rules and looks :2026-12-03, 2026-12-04
   Wave 17 · Held  calculated values and the table view :done, 2026-12-05, 2026-12-07
   Wave 18 · Held  intents and the pole view :done, 2026-12-08, 2026-12-09
   Wave 19 · Held  AI suggestions for categories and intents :done, 2026-12-10, 2026-12-10
   Wave 20 · Held  discovery in large graphs :done, 2026-12-11, 2026-12-12
-  Wave 21 · Held  whiteboard board and graph :2026-12-13, 2026-12-17
   Wave 22 · Held  whiteboard brainstorming and working together :done, 2026-12-18, 2026-12-19
   Wave 23 · Held  Copilot Cowork skill :done, 2026-12-20, 2026-12-21
   Wave 24 · Held  text to graph with AI :done, 2026-12-22, 2026-12-24
@@ -42,11 +36,17 @@ gantt
   Wave 30 · Held  the graph spec versioned and written down for other programs :done, 2027-01-05, 2027-01-07
   Wave 31 · Held  AI rules in the graph spec that agree :done, 2027-01-08, 2027-01-09
   Wave 32 · Held  a graph spec that reads easily  and its smaller gaps :done, 2027-01-10, 2027-01-11
-  Wave 33 · Held  data tables and cubes :2027-01-12, 2027-01-14
-  Wave 34 · Held  massive graphs read in parts :2027-01-15, 2027-01-18
+  Wave 33 · Held  data tables and cubes :done, 2027-01-12, 2027-01-14
   Wave 35 · Held  storage of your choice :done, 2027-01-19, 2027-01-22
-  Wave 36 · Held  rendering rebuilt to a spec :2027-01-23, 2027-01-29
   Wave 37 · Held  ethos rules from the neurodivergence report :done, 2027-01-30, 2027-02-12
+  section Now
+  Wave 5 · Automated quality and releases :crit, 2026-10-21, 2026-10-22
+  Wave 14 · Slice 9 web  corporate and iOS :crit, 2026-11-29, 2026-11-30
+  section Held
+  Wave 16 · Held  rules and looks :2026-12-03, 2026-12-04
+  Wave 21 · Held  whiteboard board and graph :2026-12-13, 2026-12-17
+  Wave 34 · Held  massive graphs read in parts :2027-01-15, 2027-01-18
+  Wave 36 · Held  rendering rebuilt to a spec :2027-01-23, 2027-01-29
   Wave 38 · Held  semantic layers and the plain notation :2027-02-13, 2027-02-26
   Wave 39 · Held  the notation finished in both readers :2027-02-27, 2027-03-12
   Wave 40 · Held  kinds  lists  numbers and questions :2027-03-13, 2027-03-26
@@ -87,7 +87,7 @@ gantt
 | Wave 11 · Slice 8 permissions, AI and export | 17 Nov 2026 to 20 Nov 2026 (estimate) | 27 / 27 | ✅ Done | — |
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 44 / 44 | ✅ Done | — |
-| Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 20 / 21 | 🔴 Behind | — |
+| Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 20 / 21 | ✅ Done | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 77 / 88 | 🔴 Behind | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 28 / 32 | ⏳ Later | — |
@@ -107,7 +107,7 @@ gantt
 | Wave 30 · Held: the graph spec versioned and written down for other programs | 5 Jan 2027 to 7 Jan 2027 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 31 · Held: AI rules in the graph spec that agree | 8 Jan 2027 to 9 Jan 2027 (estimate) | 1 / 1 | ✅ Done | — |
 | Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 10 Jan 2027 to 11 Jan 2027 (estimate) | 9 / 9 | ✅ Done | — |
-| Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 19 / 21 | ⏳ Later | — |
+| Wave 33 · Held: data tables and cubes | 12 Jan 2027 to 14 Jan 2027 (estimate) | 19 / 21 | ✅ Done | — |
 | Wave 34 · Held: massive graphs read in parts | 15 Jan 2027 to 18 Jan 2027 (estimate) | 7 / 8 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 19 Jan 2027 to 22 Jan 2027 (estimate) | 3 / 3 | ✅ Done | — |
 | Wave 36 · Held: rendering rebuilt to a spec | 23 Jan 2027 to 29 Jan 2027 (estimate) | 20 / 30 | ⏳ Later | — |
@@ -218,20 +218,6 @@ gantt
 - **Updates across connectors through the CRDT** (CN3): 5 of 5 proved
 - **Our own layout engine: never text, groups as boxes, strategies** (LE1): 15 of 15 proved
 
-### Wave 15 · Obsidian community release
-
-- **Obsidian community release** (R2): 2 of 2 proved
-
-## Now
-
-### Wave 5 · Automated quality and releases
-
-- **Changes view and pull request review** (V1): 2 of 2 proved
-- **Project wiki and user guide** (D1): 8 of 9 proved
-- **Automated quality checks** (A1): 11 of 11 proved
-- **Library release on GitHub** (R1): 3 of 3 proved
-- **Every graph-spec rule checked in CI** (GS1): 4 of 4 proved
-
 ### Wave 13a · AI queries and the whiteboard first
 
 - **Ask the graph: filters and highlights from plain words** (AQ1): 7 of 7 proved
@@ -239,26 +225,9 @@ gantt
 - **Saved AI queries: replay, cache and checks** (AQ5): 4 of 4 proved
 - **Loose lines to GQL** (X2): 4 of 5 proved
 
-### Wave 14 · Slice 9 web, corporate and iOS
+### Wave 15 · Obsidian community release
 
-- **Web layer and corporate boundary** (W33): 8 of 8 proved
-- **iOS app** (W32): 2 of 3 proved
-- **Security response protocol** (SR1): 5 of 5 proved
-- **Live layout: the loop, the glide and the six layers** (LE2): 6 of 7 proved
-- **Projections: all on** (PJ1): 9 of 12 proved
-- **View presets by need: saved, safe and portable** (VP1): 10 of 10 proved
-- **Your own view presets: a list kept in the vault and on every host** (VP2): 3 of 4 proved
-- **Exploring from one thing: mind maps in every view** (MM1): 14 of 19 proved
-- **Editing in every view** (ED1): 14 of 14 proved
-- **AI on the iPhone app** (IA1): 6 of 6 proved
-
-## Held
-
-### Wave 16 · Held: rules and looks
-
-- **Host gates made safe** (SN3): 4 of 8 proved
-- **Rules and looks** (RL1): 13 of 13 proved
-- **A picture for readers without ThoughtKnot** (RP1): 11 of 11 proved
+- **Obsidian community release** (R2): 2 of 2 proved
 
 ### Wave 17 · Held: calculated values and the table view
 
@@ -275,12 +244,6 @@ gantt
 ### Wave 20 · Held: discovery in large graphs
 
 - **Discovery in large graphs** (DX1): 10 of 10 proved
-
-### Wave 21 · Held: whiteboard board and graph
-
-- **Whiteboard: the board** (B1): 23 of 24 proved
-- **Whiteboard: board and graph** (B2): 8 of 8 proved
-- **Drawings on the graph: ink, shapes and notes** (DR1): 12 of 12 proved
 
 ### Wave 22 · Held: whiteboard brainstorming and working together
 
@@ -335,22 +298,59 @@ gantt
 - **Connectors for text, CSV, Excel and SQLite files** (CN2): 5 of 5 proved
 - **Data formats: files as sources, content and parallel views** (DF1): 11 of 11 proved
 
-### Wave 34 · Held: massive graphs read in parts
-
-- **Massive graphs read in parts** (Z2): 7 of 8 proved
-
 ### Wave 35 · Held: storage of your choice
 
 - **Storage of your choice** (ST1): 3 of 3 proved
+
+### Wave 37 · Held: ethos rules from the neurodivergence report
+
+- **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
+
+## Now
+
+### Wave 5 · Automated quality and releases
+
+- **Changes view and pull request review** (V1): 2 of 2 proved
+- **Project wiki and user guide** (D1): 8 of 9 proved
+- **Automated quality checks** (A1): 11 of 11 proved
+- **Library release on GitHub** (R1): 3 of 3 proved
+- **Every graph-spec rule checked in CI** (GS1): 4 of 4 proved
+
+### Wave 14 · Slice 9 web, corporate and iOS
+
+- **Web layer and corporate boundary** (W33): 8 of 8 proved
+- **iOS app** (W32): 2 of 3 proved
+- **Security response protocol** (SR1): 5 of 5 proved
+- **Live layout: the loop, the glide and the six layers** (LE2): 6 of 7 proved
+- **Projections: all on** (PJ1): 9 of 12 proved
+- **View presets by need: saved, safe and portable** (VP1): 10 of 10 proved
+- **Your own view presets: a list kept in the vault and on every host** (VP2): 3 of 4 proved
+- **Exploring from one thing: mind maps in every view** (MM1): 14 of 19 proved
+- **Editing in every view** (ED1): 14 of 14 proved
+- **AI on the iPhone app** (IA1): 6 of 6 proved
+
+## Held
+
+### Wave 16 · Held: rules and looks
+
+- **Host gates made safe** (SN3): 4 of 8 proved
+- **Rules and looks** (RL1): 13 of 13 proved
+- **A picture for readers without ThoughtKnot** (RP1): 11 of 11 proved
+
+### Wave 21 · Held: whiteboard board and graph
+
+- **Whiteboard: the board** (B1): 23 of 24 proved
+- **Whiteboard: board and graph** (B2): 8 of 8 proved
+- **Drawings on the graph: ink, shapes and notes** (DR1): 12 of 12 proved
+
+### Wave 34 · Held: massive graphs read in parts
+
+- **Massive graphs read in parts** (Z2): 7 of 8 proved
 
 ### Wave 36 · Held: rendering rebuilt to a spec
 
 - **Rendering rebuilt to a spec** (RR1): 9 of 17 proved
 - **Metadata from Reading view, private AI review and the layout block** (MR1): 11 of 13 proved
-
-### Wave 37 · Held: ethos rules from the neurodivergence report
-
-- **Ethos rules from the neurodivergence report** (ET1): 10 of 10 proved
 
 ### Wave 38 · Held: semantic layers and the plain notation
 
@@ -412,4 +412,4 @@ gantt
 
 - **Motion to traverse and edit** (SN16): 0 of 23 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`2aea127`](https://github.com/rogerbucks/thoughtknot/commit/2aea127346975a74cef4e5cb949ccf066554f66a) on 1 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`0453bb2`](https://github.com/rogerbucks/thoughtknot/commit/0453bb268b36444b551e77b6bec544413e532251) on 1 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
