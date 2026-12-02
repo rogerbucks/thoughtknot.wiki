@@ -245,12 +245,12 @@ flowchart TB
 
 ```mermaid
 flowchart TB
-  boundary_rules["The boundary<br/><i>:Area</i> · 6 files"]
+  boundary_rules["The boundary<br/><i>:Area</i> · 7 files"]
 ```
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| The boundary | What may cross from the personal layer to a corporate one: a setting, a parcel with no key, the platform's permissions first, and filtered views. | §40 | 6 | 483 | 40 |
+| The boundary | What may cross from the personal layer to a corporate one: a setting, a parcel with no key, the platform's permissions first, and filtered views. | §40 | 7 | 491 | 40 |
 
 ### Core (`packages/core`)
 
@@ -451,7 +451,7 @@ flowchart TB
   core_links_images -->|7| core_words
   core_links_images -->|1| core_steps
   core_entry -->|7| core_board
-  core_entry -->|3| core_view_types
+  core_entry -->|4| core_view_types
   core_entry -->|1| core_board_first
   core_entry -->|14| core_settings
   core_entry -->|6| core_sketch
