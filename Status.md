@@ -2,7 +2,7 @@
 
 - **Version:** 0.10.0
 - **Now:** Wave 14 · Slice 9 web, corporate and iOS (29 Nov 2026 to 30 Nov 2026)
-- **Requirements proved:** 1226 of 1379 ▓▓▓▓▓▓▓▓▓░ 89%
+- **Requirements proved:** 1227 of 1391 ▓▓▓▓▓▓▓▓▓░ 88%
 - **Questions waiting for an answer:** 4 ([Open questions](Open-questions))
 
 ## By slice
@@ -18,9 +18,9 @@
 | 7 | 34 / 34 | ▓▓▓▓▓▓▓▓▓▓ 100% |
 | 8 | 57 / 57 | ▓▓▓▓▓▓▓▓▓▓ 100% |
 | 9 | 45 / 46 | ▓▓▓▓▓▓▓▓▓▓ 98% |
-| 10 | 511 / 663 | ▓▓▓▓▓▓▓▓░░ 77% |
+| 10 | 512 / 675 | ▓▓▓▓▓▓▓▓░░ 76% |
 
 A requirement is **proved** when every test it names is written and passing in CI. Each requirement, with its build status, is tracked on the [requirements project](https://github.com/rogerbucks/thoughtknot/projects).
 
 ---
-_Made from `requirements/editor-requirements.md` at [`15ec163`](https://github.com/rogerbucks/thoughtknot/commit/15ec16397c19e5643413d1ab22a6c9b069d18ece) on 5 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`c0285ec`](https://github.com/rogerbucks/thoughtknot/commit/c0285ec2367478f98a2e2ebd5632242624e557e1) on 5 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

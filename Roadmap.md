@@ -23,7 +23,7 @@ gantt
   Wave 13a · AI queries and the whiteboard first :done, 2026-11-26, 2026-11-28
   Wave 15 · Obsidian community release :done, 2026-12-01, 2026-12-02
   Wave 17 · Held  calculated values and the table view :done, 2026-12-05, 2026-12-07
-  Wave 18 · Held  intents and the pole view :done, 2026-12-08, 2026-12-09
+  Wave 18 · Held  intents and the pole view :done, 2026-12-09, 2026-12-09
   Wave 19 · Held  AI suggestions for categories and intents :done, 2026-12-10, 2026-12-10
   Wave 20 · Held  discovery in large graphs :done, 2026-12-11, 2026-12-12
   Wave 22 · Held  whiteboard brainstorming and working together :done, 2026-12-18, 2026-12-19
@@ -46,6 +46,7 @@ gantt
   Wave 21 · whiteboard board and graph :2026-12-13, 2026-12-17
   section Held
   Wave 16 · Held  rules and looks :crit, 2026-12-03, 2026-12-04
+  Wave 17a · Held  logic models :2026-12-08, 2026-12-08
   Wave 34 · Held  massive graphs read in parts :2027-01-15, 2027-01-18
   Wave 36 · Held  rendering rebuilt to a spec :2027-01-23, 2027-01-29
   Wave 38 · Held  semantic layers and the plain notation :2027-02-13, 2027-02-26
@@ -93,7 +94,8 @@ gantt
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 28 / 32 | 🔴 Behind | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
-| Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
+| Wave 17a · Held: logic models | 8 Dec 2026 to 8 Dec 2026 (estimate) | 1 / 12 | ⏳ Later | — |
+| Wave 18 · Held: intents and the pole view | 9 Dec 2026 to 9 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
 | Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 21 · whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (estimate) | 43 / 44 | ⏳ Later | — |
@@ -346,6 +348,10 @@ gantt
 - **Rules and looks** (RL1): 13 of 13 proved
 - **A picture for readers without ThoughtKnot** (RP1): 11 of 11 proved
 
+### Wave 17a · Held: logic models
+
+- **Logic models: statements that facts are checked against** (LM1): 1 of 12 proved
+
 ### Wave 34 · Held: massive graphs read in parts
 
 - **Massive graphs read in parts** (Z2): 7 of 8 proved
@@ -415,4 +421,4 @@ gantt
 
 - **Motion to traverse and edit** (SN16): 0 of 23 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`15ec163`](https://github.com/rogerbucks/thoughtknot/commit/15ec16397c19e5643413d1ab22a6c9b069d18ece) on 5 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`c0285ec`](https://github.com/rogerbucks/thoughtknot/commit/c0285ec2367478f98a2e2ebd5632242624e557e1) on 5 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
