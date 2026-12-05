@@ -42,9 +42,10 @@ gantt
   Wave 37 · Held  ethos rules from the neurodivergence report :done, 2027-01-30, 2027-02-12
   section Now
   Wave 14 · Slice 9 web  corporate and iOS :crit, 2026-11-29, 2026-11-30
+  section Next
+  Wave 21 · whiteboard board and graph :2026-12-13, 2026-12-17
   section Held
   Wave 16 · Held  rules and looks :crit, 2026-12-03, 2026-12-04
-  Wave 21 · Held  whiteboard board and graph :2026-12-13, 2026-12-17
   Wave 34 · Held  massive graphs read in parts :2027-01-15, 2027-01-18
   Wave 36 · Held  rendering rebuilt to a spec :2027-01-23, 2027-01-29
   Wave 38 · Held  semantic layers and the plain notation :2027-02-13, 2027-02-26
@@ -95,7 +96,7 @@ gantt
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
 | Wave 20 · Held: discovery in large graphs | 11 Dec 2026 to 12 Dec 2026 (estimate) | 10 / 10 | ✅ Done | — |
-| Wave 21 · Held: whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (estimate) | 43 / 44 | ⏳ Later | — |
+| Wave 21 · whiteboard board and graph | 13 Dec 2026 to 17 Dec 2026 (estimate) | 43 / 44 | ⏳ Later | — |
 | Wave 22 · Held: whiteboard brainstorming and working together | 18 Dec 2026 to 19 Dec 2026 (estimate) | 11 / 11 | ✅ Done | — |
 | Wave 23 · Held: Copilot Cowork skill | 20 Dec 2026 to 21 Dec 2026 (estimate) | 7 / 7 | ✅ Done | — |
 | Wave 24 · Held: text to graph with AI | 22 Dec 2026 to 24 Dec 2026 (estimate) | 7 / 7 | ✅ Done | — |
@@ -329,6 +330,14 @@ gantt
 - **Editing in every view** (ED1): 14 of 14 proved
 - **AI on the iPhone app** (IA1): 6 of 6 proved
 
+## Next
+
+### Wave 21 · whiteboard board and graph
+
+- **Whiteboard: the board** (B1): 23 of 24 proved
+- **Whiteboard: board and graph** (B2): 8 of 8 proved
+- **Drawings on the graph: ink, shapes and notes** (DR1): 12 of 12 proved
+
 ## Held
 
 ### Wave 16 · Held: rules and looks
@@ -336,12 +345,6 @@ gantt
 - **Host gates made safe** (SN3): 4 of 8 proved
 - **Rules and looks** (RL1): 13 of 13 proved
 - **A picture for readers without ThoughtKnot** (RP1): 11 of 11 proved
-
-### Wave 21 · Held: whiteboard board and graph
-
-- **Whiteboard: the board** (B1): 23 of 24 proved
-- **Whiteboard: board and graph** (B2): 8 of 8 proved
-- **Drawings on the graph: ink, shapes and notes** (DR1): 12 of 12 proved
 
 ### Wave 34 · Held: massive graphs read in parts
 
@@ -412,4 +415,4 @@ gantt
 
 - **Motion to traverse and edit** (SN16): 0 of 23 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`b526c83`](https://github.com/rogerbucks/thoughtknot/commit/b526c8338f42ac1cb66c04e79a882d99bb8bda86) on 5 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`74e4976`](https://github.com/rogerbucks/thoughtknot/commit/74e497694b6b38fc07ea865ca28c8e2a5cb8b00e) on 5 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
