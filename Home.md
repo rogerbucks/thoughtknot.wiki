@@ -31,7 +31,7 @@ The [Roadmap](Roadmap) shows when each part lands.
 
 - **Version:** 0.10.0
 - **Now:** Wave 14 · Slice 9 web, corporate and iOS (29 Nov 2026 to 30 Nov 2026)
-- **Requirements proved:** 1227 of 1391 ▓▓▓▓▓▓▓▓▓░ 88%
+- **Requirements proved:** 1228 of 1391 ▓▓▓▓▓▓▓▓▓░ 88%
 - **Questions waiting for an answer:** 4 ([Open questions](Open-questions))
 
 ## Start here

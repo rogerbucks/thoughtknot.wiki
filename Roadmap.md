@@ -42,10 +42,10 @@ gantt
   Wave 37 · Held  ethos rules from the neurodivergence report :done, 2027-02-02, 2027-02-15
   section Now
   Wave 14 · Slice 9 web  corporate and iOS :crit, 2026-11-29, 2026-11-30
+  Wave 16 · rules and looks :crit, 2026-12-03, 2026-12-04
   section Next
   Wave 21 · whiteboard board and graph :2026-12-16, 2026-12-20
   section Held
-  Wave 16 · Held  rules and looks :crit, 2026-12-03, 2026-12-04
   Wave 17a · Held  logic models :2026-12-08, 2026-12-10
   Wave 34 · Held  massive graphs read in parts :2027-01-18, 2027-01-21
   Wave 36 · Held  rendering rebuilt to a spec :2027-01-26, 2027-02-01
@@ -92,7 +92,7 @@ gantt
 | Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 20 / 21 | ✅ Done | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 77 / 88 | 🔴 Behind | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
-| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 28 / 32 | 🔴 Behind | — |
+| Wave 16 · rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 29 / 32 | 🔴 Behind | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
 | Wave 17a · Held: logic models | 8 Dec 2026 to 10 Dec 2026 (estimate) | 1 / 12 | ⏳ Later | — |
 | Wave 18 · Held: intents and the pole view | 11 Dec 2026 to 12 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
@@ -332,6 +332,12 @@ gantt
 - **Editing in every view** (ED1): 14 of 14 proved
 - **AI on the iPhone app** (IA1): 6 of 6 proved
 
+### Wave 16 · rules and looks
+
+- **Host gates made safe** (SN3): 5 of 8 proved
+- **Rules and looks** (RL1): 13 of 13 proved
+- **A picture for readers without ThoughtKnot** (RP1): 11 of 11 proved
+
 ## Next
 
 ### Wave 21 · whiteboard board and graph
@@ -341,12 +347,6 @@ gantt
 - **Drawings on the graph: ink, shapes and notes** (DR1): 12 of 12 proved
 
 ## Held
-
-### Wave 16 · Held: rules and looks
-
-- **Host gates made safe** (SN3): 4 of 8 proved
-- **Rules and looks** (RL1): 13 of 13 proved
-- **A picture for readers without ThoughtKnot** (RP1): 11 of 11 proved
 
 ### Wave 17a · Held: logic models
 
@@ -421,4 +421,4 @@ gantt
 
 - **Motion to traverse and edit** (SN16): 0 of 23 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`26786db`](https://github.com/rogerbucks/thoughtknot/commit/26786db7674e1eafa3cff0309cb5dc38ad639375) on 5 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`ed79f63`](https://github.com/rogerbucks/thoughtknot/commit/ed79f63ea892b82597feb25bd43b9c84ff7813eb) on 5 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
