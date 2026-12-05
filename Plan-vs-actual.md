@@ -2,8 +2,8 @@
 
 When each wave was planned to finish, and when it did. The real dates make later plans better. A requirement counts as proved on the first day main held every test it names as written. The history on main starts on 9 Oct 2026, so work proved before then counts from that day.
 
-- **Waves finished:** 31 of 54 with requirements
-- **Average slip of a finished wave:** -32.8 days
+- **Waves finished:** 31 of 55 with requirements
+- **Average slip of a finished wave:** -33.9 days
 - **Rate now:** 3.29 a day, over the last seven days
 
 ## Waves
@@ -27,44 +27,45 @@ When each wave was planned to finish, and when it did. The real dates make later
 | Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (first plan to 28 Mar 2027) | 77 / 88 | 23 Oct 2026 | — | — | 5 days late so far |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (first plan to 11 Apr 2027) | 2 / 2 | 19 Oct 2026 | 29 Oct 2026 | 0.8.0 (4 Nov 2026) | 34 days early; 164 days early from the first plan |
 | Wave 16 · rules and looks | 3 Dec 2026 to 4 Dec 2026 | 29 / 32 | 30 Oct 2026 | — | — | 1 day late so far |
-| Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 | 9 / 9 | 3 Nov 2026 | 6 Nov 2026 | 0.9.0 (14 Nov 2026) | 31 days early |
-| Wave 17a · Held: logic models | 8 Dec 2026 to 10 Dec 2026 | 1 / 12 | 5 Dec 2026 | — | — | — |
-| Wave 18 · Held: intents and the pole view | 11 Dec 2026 to 12 Dec 2026 | 8 / 8 | 24 Oct 2026 | 3 Nov 2026 | 0.8.0 (4 Nov 2026) | 39 days early |
-| Wave 19 · Held: AI suggestions for categories and intents | 13 Dec 2026 to 13 Dec 2026 | 5 / 5 | 3 Nov 2026 | 3 Nov 2026 | 0.8.0 (4 Nov 2026) | 40 days early |
-| Wave 20 · Held: discovery in large graphs | 14 Dec 2026 to 15 Dec 2026 | 10 / 10 | 3 Nov 2026 | 3 Nov 2026 | 0.8.0 (4 Nov 2026) | 42 days early |
-| Wave 21 · whiteboard board and graph | 16 Dec 2026 to 20 Dec 2026 (first plan to 25 Apr 2027) | 43 / 44 | 28 Oct 2026 | — | — | — |
-| Wave 22 · Held: whiteboard brainstorming and working together | 21 Dec 2026 to 22 Dec 2026 (first plan to 9 May 2027) | 11 / 11 | 6 Nov 2026 | 6 Nov 2026 | 0.9.0 (14 Nov 2026) | 46 days early; 184 days early from the first plan |
-| Wave 23 · Held: Copilot Cowork skill | 23 Dec 2026 to 24 Dec 2026 (first plan to 23 May 2027) | 7 / 7 | 3 Nov 2026 | 3 Nov 2026 | 0.8.0 (4 Nov 2026) | 51 days early; 201 days early from the first plan |
-| Wave 24 · Held: text to graph with AI | 25 Dec 2026 to 27 Dec 2026 (first plan to 6 Jun 2027) | 7 / 7 | 4 Nov 2026 | 4 Nov 2026 | 0.8.0 (4 Nov 2026) | 53 days early; 214 days early from the first plan |
-| Wave 25 · Held: project home page | 28 Dec 2026 to 29 Dec 2026 (first plan to 20 Jun 2027) | 2 / 2 | 18 Oct 2026 | 24 Oct 2026 | 0.8.0 (4 Nov 2026) | 66 days early; 239 days early from the first plan |
-| Wave 26 · Held: developer site | 30 Dec 2026 to 31 Dec 2026 (first plan to 4 Jul 2027) | 1 / 1 | 6 Nov 2026 | 6 Nov 2026 | 0.9.0 (14 Nov 2026) | 55 days early; 240 days early from the first plan |
-| Wave 27 · Held: graphs in a GitHub repository | 1 Jan 2027 to 3 Jan 2027 (first plan to 18 Jul 2027) | 4 / 4 | 5 Nov 2026 | 5 Nov 2026 | 0.9.0 (14 Nov 2026) | 59 days early; 255 days early from the first plan |
-| Wave 28 · Held: Claude presents and decides in Claude Code | 4 Jan 2027 to 5 Jan 2027 (first plan to 1 Aug 2027) | 6 / 6 | 5 Nov 2026 | 5 Nov 2026 | 0.9.0 (14 Nov 2026) | 61 days early; 269 days early from the first plan |
-| Wave 29 · Held: graphs and decisions in Claude chat | 6 Jan 2027 to 7 Jan 2027 (first plan to 15 Aug 2027) | 5 / 5 | 5 Nov 2026 | 5 Nov 2026 | 0.9.0 (14 Nov 2026) | 63 days early; 283 days early from the first plan |
-| Wave 30 · Held: the graph spec versioned and written down for other programs | 8 Jan 2027 to 10 Jan 2027 (first plan to 29 Aug 2027) | 10 / 10 | 5 Nov 2026 | 9 Nov 2026 | 0.9.0 (14 Nov 2026) | 62 days early; 293 days early from the first plan |
-| Wave 31 · Held: AI rules in the graph spec that agree | 11 Jan 2027 to 12 Jan 2027 (first plan to 12 Sept 2027) | 1 / 1 | 14 Nov 2026 | 14 Nov 2026 | 0.9.0 (14 Nov 2026) | 59 days early; 302 days early from the first plan |
-| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 13 Jan 2027 to 14 Jan 2027 (first plan to 26 Sept 2027) | 9 / 9 | 20 Oct 2026 | 14 Nov 2026 | 0.9.0 (14 Nov 2026) | 61 days early; 316 days early from the first plan |
-| Wave 33 · Held: data tables and cubes | 15 Jan 2027 to 17 Jan 2027 (first plan to 10 Oct 2027) | 19 / 21 | 5 Nov 2026 | — | — | — |
-| Wave 34 · Held: massive graphs read in parts | 18 Jan 2027 to 21 Jan 2027 (first plan to 8 Jan 2027) | 7 / 8 | 23 Oct 2026 | — | — | — |
-| Wave 35 · Held: storage of your choice | 22 Jan 2027 to 25 Jan 2027 (first plan to 12 Jan 2027) | 3 / 3 | 6 Nov 2026 | 6 Nov 2026 | 0.9.0 (14 Nov 2026) | 80 days early; 67 days early from the first plan |
-| Wave 36 · Held: rendering rebuilt to a spec | 26 Jan 2027 to 1 Feb 2027 | 20 / 30 | 6 Nov 2026 | — | — | — |
-| Wave 37 · Held: ethos rules from the neurodivergence report | 2 Feb 2027 to 15 Feb 2027 | 10 / 10 | 12 Nov 2026 | 12 Nov 2026 | 0.9.0 (14 Nov 2026) | 95 days early |
-| Wave 38 · Held: semantic layers and the plain notation | 16 Feb 2027 to 1 Mar 2027 | 4 / 25 | 30 Nov 2026 | — | — | — |
-| Wave 39 · Held: the notation finished in both readers | 2 Mar 2027 to 15 Mar 2027 | 4 / 14 | 30 Nov 2026 | — | — | — |
-| Wave 40 · Held: kinds, lists, numbers and questions | 16 Mar 2027 to 29 Mar 2027 | 0 / 12 | — | — | — | — |
-| Wave 41 · Held: old notes and old tests moved | 30 Mar 2027 to 12 Apr 2027 | 0 / 6 | — | — | — | — |
-| Wave 42 · Held: AI answers and proposals in the notation | 13 Apr 2027 to 26 Apr 2027 | 0 / 15 | — | — | — | — |
-| Wave 43 · Held: exports, parcels and copies | 27 Apr 2027 to 10 May 2027 | 0 / 7 | — | — | — | — |
-| Wave 44 · Held: a view for each layer | 11 May 2027 to 24 May 2027 | 0 / 10 | — | — | — | — |
-| Wave 45 · Held: looks, offers and words on screen | 25 May 2027 to 7 Jun 2027 | 0 / 6 | — | — | — | — |
-| Wave 46 · Held: exports to Turtle and JSON-LD | 8 Jun 2027 to 21 Jun 2027 | 0 / 2 | — | — | — | — |
-| Wave 47 · Held: addresses for use lines | 22 Jun 2027 to 5 Jul 2027 | 0 / 1 | — | — | — | — |
-| Wave 48 · Held: lists with SKOS extras | 6 Jul 2027 to 19 Jul 2027 | 0 / 1 | — | — | — | — |
-| Wave 49 · Held: the semantic model completed | 20 Jul 2027 to 2 Aug 2027 | 0 / 7 | — | — | — | — |
-| Wave 50 · Held: schema and path renamed | 3 Aug 2027 to 16 Aug 2027 | 0 / 1 | — | — | — | — |
-| Wave 51 · Held: fisheye renamed bends | 17 Aug 2027 to 30 Aug 2027 | 0 / 1 | — | — | — | — |
-| Wave 52 · Held: motion to traverse and edit | 31 Aug 2027 to 27 Sept 2027 | 0 / 23 | — | — | — | — |
-| Roger’s held changes, after all waves | 28 Sept 2027 to 5 Oct 2027 (first plan to 4 Sept 2027) | — | — | — | — | — |
+| Wave 16a · libraries for other programs | 5 Dec 2026 to 6 Dec 2026 | 0 / 14 | — | — | — | — |
+| Wave 17 · Held: calculated values and the table view | 7 Dec 2026 to 9 Dec 2026 | 9 / 9 | 3 Nov 2026 | 6 Nov 2026 | 0.9.0 (14 Nov 2026) | 33 days early |
+| Wave 17a · Held: logic models | 10 Dec 2026 to 12 Dec 2026 | 1 / 12 | 5 Dec 2026 | — | — | — |
+| Wave 18 · Held: intents and the pole view | 13 Dec 2026 to 14 Dec 2026 | 8 / 8 | 24 Oct 2026 | 3 Nov 2026 | 0.8.0 (4 Nov 2026) | 41 days early |
+| Wave 19 · Held: AI suggestions for categories and intents | 15 Dec 2026 to 15 Dec 2026 | 5 / 5 | 3 Nov 2026 | 3 Nov 2026 | 0.8.0 (4 Nov 2026) | 42 days early |
+| Wave 20 · Held: discovery in large graphs | 16 Dec 2026 to 17 Dec 2026 | 10 / 10 | 3 Nov 2026 | 3 Nov 2026 | 0.8.0 (4 Nov 2026) | 44 days early |
+| Wave 21 · whiteboard board and graph | 18 Dec 2026 to 22 Dec 2026 (first plan to 25 Apr 2027) | 43 / 44 | 28 Oct 2026 | — | — | — |
+| Wave 22 · Held: whiteboard brainstorming and working together | 23 Dec 2026 to 24 Dec 2026 (first plan to 9 May 2027) | 11 / 11 | 6 Nov 2026 | 6 Nov 2026 | 0.9.0 (14 Nov 2026) | 48 days early; 184 days early from the first plan |
+| Wave 23 · Held: Copilot Cowork skill | 25 Dec 2026 to 26 Dec 2026 (first plan to 23 May 2027) | 7 / 7 | 3 Nov 2026 | 3 Nov 2026 | 0.8.0 (4 Nov 2026) | 53 days early; 201 days early from the first plan |
+| Wave 24 · Held: text to graph with AI | 27 Dec 2026 to 29 Dec 2026 (first plan to 6 Jun 2027) | 7 / 7 | 4 Nov 2026 | 4 Nov 2026 | 0.8.0 (4 Nov 2026) | 55 days early; 214 days early from the first plan |
+| Wave 25 · Held: project home page | 30 Dec 2026 to 31 Dec 2026 (first plan to 20 Jun 2027) | 2 / 2 | 18 Oct 2026 | 24 Oct 2026 | 0.8.0 (4 Nov 2026) | 68 days early; 239 days early from the first plan |
+| Wave 26 · Held: developer site | 1 Jan 2027 to 2 Jan 2027 (first plan to 4 Jul 2027) | 1 / 1 | 6 Nov 2026 | 6 Nov 2026 | 0.9.0 (14 Nov 2026) | 57 days early; 240 days early from the first plan |
+| Wave 27 · Held: graphs in a GitHub repository | 3 Jan 2027 to 5 Jan 2027 (first plan to 18 Jul 2027) | 4 / 4 | 5 Nov 2026 | 5 Nov 2026 | 0.9.0 (14 Nov 2026) | 61 days early; 255 days early from the first plan |
+| Wave 28 · Held: Claude presents and decides in Claude Code | 6 Jan 2027 to 7 Jan 2027 (first plan to 1 Aug 2027) | 6 / 6 | 5 Nov 2026 | 5 Nov 2026 | 0.9.0 (14 Nov 2026) | 63 days early; 269 days early from the first plan |
+| Wave 29 · Held: graphs and decisions in Claude chat | 8 Jan 2027 to 9 Jan 2027 (first plan to 15 Aug 2027) | 5 / 5 | 5 Nov 2026 | 5 Nov 2026 | 0.9.0 (14 Nov 2026) | 65 days early; 283 days early from the first plan |
+| Wave 30 · Held: the graph spec versioned and written down for other programs | 10 Jan 2027 to 12 Jan 2027 (first plan to 29 Aug 2027) | 10 / 10 | 5 Nov 2026 | 9 Nov 2026 | 0.9.0 (14 Nov 2026) | 64 days early; 293 days early from the first plan |
+| Wave 31 · Held: AI rules in the graph spec that agree | 13 Jan 2027 to 14 Jan 2027 (first plan to 12 Sept 2027) | 1 / 1 | 14 Nov 2026 | 14 Nov 2026 | 0.9.0 (14 Nov 2026) | 61 days early; 302 days early from the first plan |
+| Wave 32 · Held: a graph spec that reads easily, and its smaller gaps | 15 Jan 2027 to 16 Jan 2027 (first plan to 26 Sept 2027) | 9 / 9 | 20 Oct 2026 | 14 Nov 2026 | 0.9.0 (14 Nov 2026) | 63 days early; 316 days early from the first plan |
+| Wave 33 · Held: data tables and cubes | 17 Jan 2027 to 19 Jan 2027 (first plan to 10 Oct 2027) | 19 / 21 | 5 Nov 2026 | — | — | — |
+| Wave 34 · Held: massive graphs read in parts | 20 Jan 2027 to 23 Jan 2027 (first plan to 8 Jan 2027) | 7 / 8 | 23 Oct 2026 | — | — | — |
+| Wave 35 · Held: storage of your choice | 24 Jan 2027 to 27 Jan 2027 (first plan to 12 Jan 2027) | 3 / 3 | 6 Nov 2026 | 6 Nov 2026 | 0.9.0 (14 Nov 2026) | 82 days early; 67 days early from the first plan |
+| Wave 36 · Held: rendering rebuilt to a spec | 28 Jan 2027 to 3 Feb 2027 | 20 / 30 | 6 Nov 2026 | — | — | — |
+| Wave 37 · Held: ethos rules from the neurodivergence report | 4 Feb 2027 to 17 Feb 2027 | 10 / 10 | 12 Nov 2026 | 12 Nov 2026 | 0.9.0 (14 Nov 2026) | 97 days early |
+| Wave 38 · Held: semantic layers and the plain notation | 18 Feb 2027 to 3 Mar 2027 | 4 / 25 | 30 Nov 2026 | — | — | — |
+| Wave 39 · Held: the notation finished in both readers | 4 Mar 2027 to 17 Mar 2027 | 4 / 14 | 30 Nov 2026 | — | — | — |
+| Wave 40 · Held: kinds, lists, numbers and questions | 18 Mar 2027 to 31 Mar 2027 | 0 / 12 | — | — | — | — |
+| Wave 41 · Held: old notes and old tests moved | 1 Apr 2027 to 14 Apr 2027 | 0 / 6 | — | — | — | — |
+| Wave 42 · Held: AI answers and proposals in the notation | 15 Apr 2027 to 28 Apr 2027 | 0 / 15 | — | — | — | — |
+| Wave 43 · Held: exports, parcels and copies | 29 Apr 2027 to 12 May 2027 | 0 / 7 | — | — | — | — |
+| Wave 44 · Held: a view for each layer | 13 May 2027 to 26 May 2027 | 0 / 10 | — | — | — | — |
+| Wave 45 · Held: looks, offers and words on screen | 27 May 2027 to 9 Jun 2027 | 0 / 6 | — | — | — | — |
+| Wave 46 · Held: exports to Turtle and JSON-LD | 10 Jun 2027 to 23 Jun 2027 | 0 / 2 | — | — | — | — |
+| Wave 47 · Held: addresses for use lines | 24 Jun 2027 to 7 Jul 2027 | 0 / 1 | — | — | — | — |
+| Wave 48 · Held: lists with SKOS extras | 8 Jul 2027 to 21 Jul 2027 | 0 / 1 | — | — | — | — |
+| Wave 49 · Held: the semantic model completed | 22 Jul 2027 to 4 Aug 2027 | 0 / 7 | — | — | — | — |
+| Wave 50 · Held: schema and path renamed | 5 Aug 2027 to 18 Aug 2027 | 0 / 1 | — | — | — | — |
+| Wave 51 · Held: fisheye renamed bends | 19 Aug 2027 to 1 Sept 2027 | 0 / 1 | — | — | — | — |
+| Wave 52 · Held: motion to traverse and edit | 2 Sept 2027 to 29 Sept 2027 | 0 / 23 | — | — | — | — |
+| Roger’s held changes, after all waves | 30 Sept 2027 to 7 Oct 2027 (first plan to 4 Sept 2027) | — | — | — | — | — |
 
 A release is the first stable one published on or after the wave's last proved day. Slip is the days from the planned end to the last proved day. A wave planned again shows its first planned end too, so the first estimate is judged as well as the latest.
 
@@ -77,26 +78,27 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 | Wave 13a · AI queries and the whiteboard first | 1 | 6 Dec 2026 | 4 M |
 | Wave 14 · Slice 9 web, corporate and iOS | 11 | 9 Dec 2026 | 1 S, 5 M, 4 L |
 | Wave 16 · rules and looks | 3 | 10 Dec 2026 | 3 M |
-| Wave 17a · Held: logic models | 11 | 13 Dec 2026 | 1 L |
-| Wave 21 · whiteboard board and graph | 1 | 14 Dec 2026 | 3 M |
-| Wave 33 · Held: data tables and cubes | 2 | 14 Dec 2026 | 3 M |
-| Wave 34 · Held: massive graphs read in parts | 1 | 15 Dec 2026 | 1 M |
-| Wave 36 · Held: rendering rebuilt to a spec | 10 | 18 Dec 2026 | 1 M, 1 L |
-| Wave 38 · Held: semantic layers and the plain notation | 21 | 24 Dec 2026 | 1 L |
-| Wave 39 · Held: the notation finished in both readers | 10 | 27 Dec 2026 | 1 L |
-| Wave 40 · Held: kinds, lists, numbers and questions | 12 | 31 Dec 2026 | 1 L |
-| Wave 41 · Held: old notes and old tests moved | 6 | 2 Jan 2027 | 1 L |
-| Wave 42 · Held: AI answers and proposals in the notation | 15 | 6 Jan 2027 | 1 L |
-| Wave 43 · Held: exports, parcels and copies | 7 | 8 Jan 2027 | 1 L |
-| Wave 44 · Held: a view for each layer | 10 | 11 Jan 2027 | 1 L |
-| Wave 45 · Held: looks, offers and words on screen | 6 | 13 Jan 2027 | 1 L |
-| Wave 46 · Held: exports to Turtle and JSON-LD | 2 | 14 Jan 2027 | 1 M |
-| Wave 47 · Held: addresses for use lines | 1 | 14 Jan 2027 | 1 S |
-| Wave 48 · Held: lists with SKOS extras | 1 | 14 Jan 2027 | 1 M |
-| Wave 49 · Held: the semantic model completed | 7 | 16 Jan 2027 | 1 L |
-| Wave 50 · Held: schema and path renamed | 1 | 17 Jan 2027 | 1 S |
-| Wave 51 · Held: fisheye renamed bends | 1 | 17 Jan 2027 | 1 S |
-| Wave 52 · Held: motion to traverse and edit | 23 | 24 Jan 2027 | 1 L |
+| Wave 16a · libraries for other programs | 14 | 14 Dec 2026 | 1 L |
+| Wave 17a · Held: logic models | 11 | 18 Dec 2026 | 1 L |
+| Wave 21 · whiteboard board and graph | 1 | 18 Dec 2026 | 3 M |
+| Wave 33 · Held: data tables and cubes | 2 | 19 Dec 2026 | 3 M |
+| Wave 34 · Held: massive graphs read in parts | 1 | 19 Dec 2026 | 1 M |
+| Wave 36 · Held: rendering rebuilt to a spec | 10 | 22 Dec 2026 | 1 M, 1 L |
+| Wave 38 · Held: semantic layers and the plain notation | 21 | 28 Dec 2026 | 1 L |
+| Wave 39 · Held: the notation finished in both readers | 10 | 31 Dec 2026 | 1 L |
+| Wave 40 · Held: kinds, lists, numbers and questions | 12 | 4 Jan 2027 | 1 L |
+| Wave 41 · Held: old notes and old tests moved | 6 | 6 Jan 2027 | 1 L |
+| Wave 42 · Held: AI answers and proposals in the notation | 15 | 10 Jan 2027 | 1 L |
+| Wave 43 · Held: exports, parcels and copies | 7 | 13 Jan 2027 | 1 L |
+| Wave 44 · Held: a view for each layer | 10 | 16 Jan 2027 | 1 L |
+| Wave 45 · Held: looks, offers and words on screen | 6 | 17 Jan 2027 | 1 L |
+| Wave 46 · Held: exports to Turtle and JSON-LD | 2 | 18 Jan 2027 | 1 M |
+| Wave 47 · Held: addresses for use lines | 1 | 18 Jan 2027 | 1 S |
+| Wave 48 · Held: lists with SKOS extras | 1 | 19 Jan 2027 | 1 M |
+| Wave 49 · Held: the semantic model completed | 7 | 21 Jan 2027 | 1 L |
+| Wave 50 · Held: schema and path renamed | 1 | 21 Jan 2027 | 1 S |
+| Wave 51 · Held: fisheye renamed bends | 1 | 21 Jan 2027 | 1 S |
+| Wave 52 · Held: motion to traverse and edit | 23 | 28 Jan 2027 | 1 L |
 
 ## Capacity each week
 
@@ -161,4 +163,4 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 5 Dec 2026 | 2 | 1228 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`ed79f63`](https://github.com/rogerbucks/thoughtknot/commit/ed79f63ea892b82597feb25bd43b9c84ff7813eb) on 5 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`6a3b0f2`](https://github.com/rogerbucks/thoughtknot/commit/6a3b0f2b134b18ecb19ac82624fa4f2432ebbdf9) on 5 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
