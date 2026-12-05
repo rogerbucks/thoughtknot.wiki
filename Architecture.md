@@ -276,7 +276,7 @@ flowchart TB
   core_proposals["Proposals<br/><i>:Area</i> · 15 files"]
   core_links_images["Links and images<br/><i>:Area</i> · 12 files"]
   core_ai["Sending to an AI<br/><i>:Area</i> · 29 files"]
-  core_steps["Steps, sources and import<br/><i>:Area</i> · 8 files"]
+  core_steps["Steps, sources and import<br/><i>:Area</i> · 12 files"]
   core_settings["Settings<br/><i>:Area</i> · 20 files"]
   core_mesh["The graph mesh<br/><i>:Area</i> · 11 files"]
   core_plugins["Plug-ins<br/><i>:Area</i> · 23 files"]
@@ -329,6 +329,8 @@ flowchart TB
   core_ai -->|11| core_views
   core_ai_systems -->|2| core_proposals
   core_ai -->|2| core_plugins
+  core_steps -->|1| core_ai
+  core_steps -->|12| core_words
   core_altitude -->|1| core_ai
   core_layout -->|10| core_reading
   core_board -->|1| core_permissions
@@ -393,7 +395,6 @@ flowchart TB
   core_connectors -->|5| core_layout
   core_connectors -->|1| core_claude_gate
   core_steps -->|3| core_export
-  core_steps -->|10| core_words
   core_proposals -->|6| core_properties
   core_proposals -->|7| core_editing
   core_problems -->|3| core_editing
@@ -436,6 +437,7 @@ flowchart TB
   core_views -->|6| core_editing
   core_massive -->|8| core_style
   core_views -->|1| core_diagram_types
+  core_storage -->|1| core_steps
   core_storage -->|1| core_editing
   core_storage -->|4| core_ai
   core_storage -->|1| core_claude_gate
@@ -480,7 +482,7 @@ flowchart TB
   core_mesh -->|4| core_runs
   core_profiles -->|1| core_hosts
   core_entry -->|5| core_paths
-  core_entry -->|8| core_steps
+  core_entry -->|9| core_steps
   core_entry -->|5| core_plugins
   core_entry -->|5| core_layout
   core_entry -->|5| core_problems
@@ -539,6 +541,7 @@ flowchart TB
   core_reading -->|2| core_diagram_types
   core_reading -->|3| core_views
   core_notes -->|1| core_editing
+  core_steps -->|16| core_reading
   core_massive -->|1| core_entry
   core_editing -->|1| core_layout
   core_editing -->|1| core_export_code
@@ -592,7 +595,6 @@ flowchart TB
   core_sketch -->|1| core_style
   core_sketch -->|2| core_proposals
   core_sketch -->|1| core_steps
-  core_steps -->|12| core_reading
   core_steps -->|1| core_layout
   core_massive -->|3| core_diagram_types
   core_steps -->|3| core_views
@@ -633,7 +635,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 47 | 5187 | 47 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 47 | 5211 | 47 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6717 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 37 | 4593 | 40 |
@@ -649,13 +651,13 @@ flowchart TB
 | Exports | Exports of the drawing and the data: pictures, pages, frames, CSV, GraphML and more. | §16 | 19 | 2681 | 40 |
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2446 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 15 | 2311 | 40 |
-| Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2221 | 40 |
+| Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2223 | 40 |
 | The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 13 | 1074 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 12 | 1873 | 40 |
+| Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 12 | 2086 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 12 | 1177 | 40 |
 | The graph mesh | The local store of every note's graph, its rows, its backends and its history. | §27 | 11 | 1483 | 40 |
 | Problems and fixes | Finds what is wrong or missing in a graph and offers each fix, in Language Server Protocol shapes. | §8 | 8 | 1179 | 40 |
-| Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 8 | 1649 | 40 |
 | Discovery in large graphs | Finding things in a large graph: gap lenses, comparing sets, a working set, bulk edits, a graph as at a day, watching a rule, suggested group names and saved trails. | §60 | 8 | 357 | 40 |
 | Whiteboard exchange | A whiteboard read from and written as JSON Canvas, Excalidraw, SVG, PNG and PDF, a PowerPoint deck read into one, and its pictures kept as files. | §45 | 7 | 1088 | 40 |
 | Drawings on the graph | Ink, shapes and notes drawn over a graph, kept as a drawings block in the note: read, written, checked, drawn in every view and offered as things and links. The layout block of places, kept apart from the data, is read with the same reader. | §70 | 7 | 1374 | 40 |
