@@ -43,7 +43,7 @@ gantt
   section Now
   Wave 14 · Slice 9 web  corporate and iOS :crit, 2026-11-29, 2026-11-30
   section Held
-  Wave 16 · Held  rules and looks :active, 2026-12-03, 2026-12-04
+  Wave 16 · Held  rules and looks :crit, 2026-12-03, 2026-12-04
   Wave 21 · Held  whiteboard board and graph :2026-12-13, 2026-12-17
   Wave 34 · Held  massive graphs read in parts :2027-01-15, 2027-01-18
   Wave 36 · Held  rendering rebuilt to a spec :2027-01-23, 2027-01-29
@@ -90,7 +90,7 @@ gantt
 | Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 20 / 21 | ✅ Done | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 77 / 88 | 🔴 Behind | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
-| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 28 / 32 | 🟡 Now | — |
+| Wave 16 · Held: rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 28 / 32 | 🔴 Behind | — |
 | Wave 17 · Held: calculated values and the table view | 5 Dec 2026 to 7 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
 | Wave 18 · Held: intents and the pole view | 8 Dec 2026 to 9 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 10 Dec 2026 to 10 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
@@ -412,4 +412,4 @@ gantt
 
 - **Motion to traverse and edit** (SN16): 0 of 23 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`3331685`](https://github.com/rogerbucks/thoughtknot/commit/33316858a5f5873b750fc5bbb6700618e1431bee) on 3 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`1bac13f`](https://github.com/rogerbucks/thoughtknot/commit/1bac13f29cb9d155568274959ff98637b802fcfa) on 5 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
