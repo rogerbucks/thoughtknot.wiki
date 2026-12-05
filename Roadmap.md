@@ -94,7 +94,7 @@ gantt
 | Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 77 / 88 | 🔴 Behind | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 30 / 32 | 🔴 Behind | — |
-| Wave 16a · libraries for other programs | 5 Dec 2026 to 6 Dec 2026 (estimate) | 0 / 14 | 🟡 Now | — |
+| Wave 16a · libraries for other programs | 5 Dec 2026 to 6 Dec 2026 (estimate) | 5 / 20 | 🟡 Now | — |
 | Wave 17 · Held: calculated values and the table view | 7 Dec 2026 to 9 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
 | Wave 17a · Held: logic models | 10 Dec 2026 to 12 Dec 2026 (estimate) | 1 / 12 | ⏳ Later | — |
 | Wave 18 · Held: intents and the pole view | 13 Dec 2026 to 14 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
@@ -342,7 +342,7 @@ gantt
 
 ### Wave 16a · libraries for other programs
 
-- **Libraries for other programs** (LB1): 0 of 14 proved
+- **Libraries for other programs** (LB1): 5 of 20 proved
 
 ## Next
 
@@ -427,4 +427,4 @@ gantt
 
 - **Motion to traverse and edit** (SN16): 0 of 23 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`bb825b8`](https://github.com/rogerbucks/thoughtknot/commit/bb825b806ea5355a434fdba41a8ad5489c1bff88) on 5 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`b3cb10d`](https://github.com/rogerbucks/thoughtknot/commit/b3cb10d6fc18c4f9d8867ec4dc5a676360bc0fee) on 5 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
