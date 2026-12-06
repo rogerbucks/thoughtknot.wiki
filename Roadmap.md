@@ -93,7 +93,7 @@ gantt
 | Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 20 / 21 | ✅ Done | — |
 | Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 77 / 88 | 🔴 Behind | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
-| Wave 16 · rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 30 / 32 | 🔴 Behind | — |
+| Wave 16 · rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 29 / 32 | 🔴 Behind | — |
 | Wave 16a · libraries for other programs | 5 Dec 2026 to 6 Dec 2026 (estimate) | 5 / 20 | 🟡 Now | — |
 | Wave 17 · Held: calculated values and the table view | 7 Dec 2026 to 9 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
 | Wave 17a · Held: logic models | 10 Dec 2026 to 12 Dec 2026 (estimate) | 1 / 12 | ⏳ Later | — |
@@ -336,7 +336,7 @@ gantt
 
 ### Wave 16 · rules and looks
 
-- **Host gates made safe** (SN3): 6 of 8 proved
+- **Host gates made safe** (SN3): 5 of 8 proved
 - **Rules and looks** (RL1): 13 of 13 proved
 - **A picture for readers without ThoughtKnot** (RP1): 11 of 11 proved
 
@@ -427,4 +427,4 @@ gantt
 
 - **Motion to traverse and edit** (SN16): 0 of 23 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`b3cb10d`](https://github.com/rogerbucks/thoughtknot/commit/b3cb10d6fc18c4f9d8867ec4dc5a676360bc0fee) on 5 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`41a620d`](https://github.com/rogerbucks/thoughtknot/commit/41a620ddb0234c22f98408d7a0f77b5e3d059121) on 6 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
