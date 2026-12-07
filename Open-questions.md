@@ -21,6 +21,7 @@ Questions still waiting for an answer, by the slice that needs them first.
 ## Slice 10
 
 - **Q-44** Should ThoughtKnot plan backwards from a goal and its date: each step before it given its latest start and finish, so the user sees what must begin now and what slack is left? If so, where does it sit, and is it also how the waves are dated?
+- **Q-45** Should ThoughtKnot write a business case for a piece of work from its mission and its work-back plan: why it matters, what it costs, by when and at what risk? If so, is it a derived view the user reads, and what does it need from the mission and the plan?
 
 ---
-_Made from `requirements/editor-requirements.md` at [`4611c83`](https://github.com/rogerbucks/thoughtknot/commit/4611c83ac9c72990656a6be8308ddb7ab5a87a49) on 7 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`9f64d64`](https://github.com/rogerbucks/thoughtknot/commit/9f64d642fc11037bc50ab969855cf0ac1a3645f1) on 7 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
