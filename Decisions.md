@@ -4,6 +4,7 @@ Every question the project has answered, newest first.
 
 | | Question | Decision | Date |
 |---|---|---|---|
+| Q-46 | With graphs kept as blocks in ordinary Markdown notes that Obsidian reads, should ThoughtKnot keep building its own desktop and phone app, or put Obsidian first? | Obsidian first. The Obsidian plug-in is the product, on desktop and on the phone. The own app (standalone_app, ios_app, android_app) is frozen: its code stays, but gets no new work. Its own sync gives way to Obsidian Sync. The plug-in is checked in real Obsidian on an iPhone first. | 8 Dec 2026 |
 | Q-41 | What is a Check: a test of one kind, or a model of statements that facts pass through, and what does a failure do? | A logic model: a set of statements about how things may relate, covering anything and written in plain words, in logic symbols or both. It is not a fact; facts pass through it. The user sets for each model whether a failure only reports or also blocks (section 78). | 5 Dec 2026 |
 | Q-42 | Is unknown a third result, or counted as a pass or a fail? | A third result. Unknown names the missing fact and is never counted as a pass or a fail. | 5 Dec 2026 |
 | Q-43 | Should ThoughtKnot be built as libraries that other programs reuse in their own code, when, and as how many packages? | Yes, now, as a new section (section 79, wave 16a). The libraries are the graph format in JavaScript and Python, the core, sync and boundary, and the web view for embedding. They ship as three packages: graph-spec in JavaScript, graph_spec in Python, and core with boundary, sync and web as its subpaths. | 5 Dec 2026 |
@@ -45,4 +46,4 @@ Every question the project has answered, newest first.
 | Q-16 | Where are the requirements edited: in a vault, or in this repository? | In this repository: requirements/editor-requirements.md is the one source, changed in a pull request like any file, and no vault holds them. Once graph notes can hold it, the graph moves into one. | 16 Oct 2026 |
 
 ---
-_Made from `requirements/editor-requirements.md` at [`a078370`](https://github.com/rogerbucks/thoughtknot/commit/a07837040dab125485d9042f2b3a8071be91fd20) on 8 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`dd014ce`](https://github.com/rogerbucks/thoughtknot/commit/dd014ce09af469b2909da00b6fd1652283ccc7e9) on 8 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
