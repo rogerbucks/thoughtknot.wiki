@@ -91,7 +91,7 @@ gantt
 | Wave 12 · Slice 8 runs, drawing and profiles | 21 Nov 2026 to 23 Nov 2026 (estimate) | 23 / 23 | ✅ Done | — |
 | Wave 13 · Slice 9 store, sync and network | 24 Nov 2026 to 25 Nov 2026 (estimate) | 44 / 44 | ✅ Done | — |
 | Wave 13a · AI queries and the whiteboard first | 26 Nov 2026 to 28 Nov 2026 (estimate) | 20 / 21 | ✅ Done | — |
-| Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 78 / 88 | 🔴 Behind | — |
+| Wave 14 · Slice 9 web, corporate and iOS | 29 Nov 2026 to 30 Nov 2026 (estimate) | 81 / 91 | 🔴 Behind | — |
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 29 / 32 | 🔴 Behind | — |
 | Wave 16a · libraries for other programs | 5 Dec 2026 to 6 Dec 2026 (estimate) | 5 / 20 | 🔴 Behind | — |
@@ -102,7 +102,7 @@ gantt
 | Wave 20 · Held: discovery in large graphs | 16 Dec 2026 to 17 Dec 2026 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 21 · whiteboard board and graph | 18 Dec 2026 to 22 Dec 2026 (estimate) | 43 / 44 | ⏳ Later | — |
 | Wave 22 · Held: whiteboard brainstorming and working together | 23 Dec 2026 to 24 Dec 2026 (estimate) | 11 / 11 | ✅ Done | — |
-| Wave 23 · Held: Copilot Cowork skill | 25 Dec 2026 to 26 Dec 2026 (estimate) | 7 / 7 | ✅ Done | — |
+| Wave 23 · Held: Copilot Cowork skill | 25 Dec 2026 to 26 Dec 2026 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 24 · Held: text to graph with AI | 27 Dec 2026 to 29 Dec 2026 (estimate) | 7 / 7 | ✅ Done | — |
 | Wave 25 · Held: project home page | 30 Dec 2026 to 31 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 26 · Held: developer site | 1 Jan 2027 to 2 Jan 2027 (estimate) | 1 / 1 | ✅ Done | — |
@@ -115,7 +115,7 @@ gantt
 | Wave 33 · Held: data tables and cubes | 17 Jan 2027 to 19 Jan 2027 (estimate) | 19 / 21 | ✅ Done | — |
 | Wave 34 · Held: massive graphs read in parts | 20 Jan 2027 to 23 Jan 2027 (estimate) | 7 / 8 | ⏳ Later | — |
 | Wave 35 · Held: storage of your choice | 24 Jan 2027 to 27 Jan 2027 (estimate) | 3 / 3 | ✅ Done | — |
-| Wave 36 · Held: rendering rebuilt to a spec | 28 Jan 2027 to 3 Feb 2027 (estimate) | 20 / 30 | ⏳ Later | — |
+| Wave 36 · Held: rendering rebuilt to a spec | 28 Jan 2027 to 3 Feb 2027 (estimate) | 22 / 32 | ⏳ Later | — |
 | Wave 37 · Held: ethos rules from the neurodivergence report | 4 Feb 2027 to 17 Feb 2027 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 38 · Held: semantic layers and the plain notation | 18 Feb 2027 to 3 Mar 2027 (estimate) | 4 / 25 | ⏳ Later | — |
 | Wave 39 · Held: the notation finished in both readers | 4 Mar 2027 to 17 Mar 2027 (estimate) | 4 / 14 | ⏳ Later | — |
@@ -265,7 +265,7 @@ gantt
 
 ### Wave 23 · Held: Copilot Cowork skill
 
-- **Copilot Cowork skill** (M1): 7 of 7 proved
+- **Copilot Cowork skill** (M1): 10 of 10 proved
 
 ### Wave 24 · Held: text to graph with AI
 
@@ -331,7 +331,7 @@ gantt
 - **View presets by need: saved, safe and portable** (VP1): 10 of 10 proved
 - **Your own view presets: a list kept in the vault and on every host** (VP2): 3 of 4 proved
 - **Exploring from one thing: mind maps in every view** (MM1): 14 of 19 proved
-- **Editing in every view** (ED1): 14 of 14 proved
+- **Editing in every view** (ED1): 17 of 17 proved
 - **AI on the iPhone app** (IA1): 6 of 6 proved
 
 ### Wave 16 · rules and looks
@@ -365,7 +365,7 @@ gantt
 ### Wave 36 · Held: rendering rebuilt to a spec
 
 - **Rendering rebuilt to a spec** (RR1): 9 of 17 proved
-- **Metadata from Reading view, private AI review and the layout block** (MR1): 11 of 13 proved
+- **Metadata from Reading view, private AI review and the layout block** (MR1): 13 of 15 proved
 
 ### Wave 38 · Held: semantic layers and the plain notation
 
@@ -427,4 +427,4 @@ gantt
 
 - **Motion to traverse and edit** (SN16): 0 of 23 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`968a153`](https://github.com/rogerbucks/thoughtknot/commit/968a1535509613132753de0e47f82b7a6057fb92) on 8 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`f8678aa`](https://github.com/rogerbucks/thoughtknot/commit/f8678aadd47d0a208c7ba9de63fb58c5b6123e0e) on 8 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._

@@ -24,4 +24,4 @@ Questions still waiting for an answer, by the slice that needs them first.
 - **Q-45** Should ThoughtKnot write a business case for a piece of work from its mission and its work-back plan: why it matters, what it costs, by when and at what risk? If so, is it a derived view the user reads, and what does it need from the mission and the plan?
 
 ---
-_Made from `requirements/editor-requirements.md` at [`968a153`](https://github.com/rogerbucks/thoughtknot/commit/968a1535509613132753de0e47f82b7a6057fb92) on 8 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/editor-requirements.md` at [`f8678aa`](https://github.com/rogerbucks/thoughtknot/commit/f8678aadd47d0a208c7ba9de63fb58c5b6123e0e) on 8 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
