@@ -111,6 +111,7 @@ flowchart TB
   display_export -->|2| display_shell
   display_graph_view -->|37| display_shell
   display_graph_view -->|2| display_images
+  display_graph_view -->|12| display_details
   display_levels -->|11| display_graph_view
   display_levels -->|2| display_shell
   display_controls -->|2| display_shell
@@ -129,7 +130,6 @@ flowchart TB
   display_editing -->|2| display_levels
   display_untangle -->|2| display_controls
   display_untangle -->|2| display_rules
-  display_graph_view -->|12| display_details
   display_graph_view -->|2| display_editing
   display_graph_view -->|3| display_sketch
   display_graph_view -->|3| display_export
@@ -182,7 +182,7 @@ flowchart TB
 | Huge-graph views | The overview, filters, search, growing and laying out of a huge graph on the card. | §53 | 12 | 1106 | 40 |
 | Details and quick info | The details panel, sheet and summary of the selected thing, and the quick info shown on hover. | §14 | 12 | 1838 | 40 |
 | Untangling | Finding the way round a tangled drawing: the banner, the finder, the legend and exploring from one thing. | §25 | 11 | 1936 | 40 |
-| On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 10 | 1005 | 40 |
+| On-screen controls | The docks, chips and sheets that hold a view's controls over the drawing, never shrinking it. | §25 | 10 | 1007 | 40 |
 | The table | A graph drawn as a table that works as a data table: its grid, keys, sorting, resizing and look. | §15 | 7 | 830 | 40 |
 | Rules on the card | The marks and legend of the style graph's rules, the form that tries or saves a rule, and the intent shown over the drawing. | §56 | 5 | 741 | 40 |
 | Property forms | The forms that edit properties and lists, and where a menu is placed. | §14 | 5 | 701 | 40 |
@@ -299,6 +299,7 @@ flowchart TB
   core_profiles["Personal profiles<br/><i>:Area</i> · 5 files"]
   core_discover["Discovery in large graphs<br/><i>:Area</i> · 8 files"]
   core_lenses["Lenses<br/><i>:Area</i> · 2 files"]
+  core_vault_lenses["Lenses over the vault<br/><i>:Area</i> · 5 files"]
   core_claude_gate["What Claude may see<br/><i>:Area</i> · 1 files"]
   core_tools["Build and command line<br/><i>:Area</i> · 2 files"]
   core_hosts["Host helpers<br/><i>:Area</i> · 7 files"]
@@ -331,6 +332,7 @@ flowchart TB
   core_ai -->|2| core_plugins
   core_steps -->|12| core_words
   core_altitude -->|1| core_ai
+  core_style -->|8| core_massive
   core_layout -->|10| core_reading
   core_board -->|1| core_permissions
   core_board -->|22| core_words
@@ -397,7 +399,6 @@ flowchart TB
   core_proposals -->|6| core_properties
   core_proposals -->|7| core_editing
   core_problems -->|3| core_editing
-  core_style -->|8| core_massive
   core_style -->|10| core_diagram_types
   core_style -->|23| core_words
   core_massive -->|27| core_layout
@@ -468,6 +469,7 @@ flowchart TB
   core_entry -->|19| core_views
   core_entry -->|11| core_editing
   core_entry -->|11| core_storage
+  core_entry -->|1| core_vault_lenses
   core_mesh -->|1| core_editing
   core_mesh -->|9| core_reading
   core_entry -->|16| core_reading
@@ -634,12 +636,12 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 47 | 5224 | 47 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 47 | 5262 | 47 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6717 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 37 | 4603 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 37 | 4977 | 40 |
-| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5423 | 40 |
+| The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5434 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 31 | 4246 | 40 |
 | Views and untangling | Views as queries in the note, what each shows, and the switches that untangle a drawing. | §7 | 30 | 4586 | 40 |
 | View types | The view types drawn without Graphviz: arcs, blocks, chords, density, ego, force, grid, hive, matrix, plan, pole, treemap. | §7 | 30 | 3919 | 40 |
@@ -666,6 +668,7 @@ flowchart TB
 | Paths and motion | Paths through a graph: edited, played, animated and exported as motion. | §7 | 6 | 1283 | 40 |
 | Trust in the drawing | A drawing that follows the engine and holds no state, the accessibility lens, the render cascade and the theme graph. | §36 | 6 | 509 | 40 |
 | Personal profiles | A person's own profile shown on their cards alone, what is learned and approved, the pace of a session, and the reminders an outside tool sends. | §39 | 5 | 359 | 40 |
+| Lenses over the vault | The Lenses screen's core: an index of every note's facts, a lens run as a list or a board, the Now lens and a lens saved as a note. | §33 | 5 | 441 | 40 |
 | Notes on things | The `///` comment lines a thing or link owns, and the note they make. | §24 | 4 | 305 | 40 |
 | Properties and lists | Every property of a thing or link, shown inline or in the inspector, lists among them. | §14 | 4 | 913 | 40 |
 | Altitude | The altitude and topic index of a note, moving between altitudes, drafts at the bands next to a thing, and a transition that changes depth. | §32 | 4 | 231 | 40 |

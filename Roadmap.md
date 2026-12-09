@@ -22,7 +22,8 @@ gantt
   Wave 13 · Slice 9 store  sync and network :done, 2026-11-24, 2026-11-25
   Wave 13a · AI queries and the whiteboard first :done, 2026-11-26, 2026-11-28
   Wave 15 · Obsidian community release :done, 2026-12-01, 2026-12-02
-  Wave 17 · Held  calculated values and the table view :done, 2026-12-07, 2026-12-09
+  Wave 16b · lenses  the first slice of the screen :done, 2026-12-08, 2026-12-08
+  Wave 17 · Held  calculated values and the table view :done, 2026-12-09, 2026-12-09
   Wave 18 · Held  intents and the pole view :done, 2026-12-13, 2026-12-14
   Wave 19 · Held  AI suggestions for categories and intents :done, 2026-12-15, 2026-12-15
   Wave 20 · Held  discovery in large graphs :done, 2026-12-16, 2026-12-17
@@ -63,7 +64,6 @@ gantt
   Wave 48 · Held  lists with SKOS extras :2027-07-08, 2027-07-21
   Wave 49 · Held  the semantic model completed :2027-07-22, 2027-08-04
   Wave 50 · Held  schema and path renamed :2027-08-05, 2027-08-18
-  Wave 51 · Held  fisheye renamed bends :2027-08-19, 2027-09-01
   Wave 52 · Held  motion to traverse and edit :2027-09-02, 2027-09-29
   Roger’s held changes  after all waves :2027-09-30, 2027-10-07
   section Releases
@@ -95,7 +95,8 @@ gantt
 | Wave 15 · Obsidian community release | 1 Dec 2026 to 2 Dec 2026 (estimate) | 2 / 2 | ✅ Done | — |
 | Wave 16 · rules and looks | 3 Dec 2026 to 4 Dec 2026 (estimate) | 29 / 32 | 🔴 Behind | — |
 | Wave 16a · libraries for other programs | 5 Dec 2026 to 6 Dec 2026 (estimate) | 5 / 20 | 🔴 Behind | — |
-| Wave 17 · Held: calculated values and the table view | 7 Dec 2026 to 9 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
+| Wave 16b · lenses: the first slice of the screen | 8 Dec 2026 to 8 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
+| Wave 17 · Held: calculated values and the table view | 9 Dec 2026 to 9 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
 | Wave 17a · Held: logic models | 10 Dec 2026 to 12 Dec 2026 (estimate) | 1 / 12 | ⏳ Later | — |
 | Wave 18 · Held: intents and the pole view | 13 Dec 2026 to 14 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 15 Dec 2026 to 15 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
@@ -130,7 +131,6 @@ gantt
 | Wave 48 · Held: lists with SKOS extras | 8 Jul 2027 to 21 Jul 2027 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 49 · Held: the semantic model completed | 22 Jul 2027 to 4 Aug 2027 (estimate) | 0 / 7 | ⏳ Later | — |
 | Wave 50 · Held: schema and path renamed | 5 Aug 2027 to 18 Aug 2027 (estimate) | 0 / 1 | ⏳ Later | — |
-| Wave 51 · Held: fisheye renamed bends | 19 Aug 2027 to 1 Sept 2027 (estimate) | 0 / 1 | ⏳ Later | — |
 | Wave 52 · Held: motion to traverse and edit | 2 Sept 2027 to 29 Sept 2027 (estimate) | 0 / 23 | ⏳ Later | — |
 | Roger’s held changes, after all waves | 30 Sept 2027 to 7 Oct 2027 (estimate) | — | ⏳ Later | — |
 
@@ -241,6 +241,11 @@ gantt
 ### Wave 15 · Obsidian community release
 
 - **Obsidian community release** (R2): 2 of 2 proved
+
+### Wave 16b · lenses: the first slice of the screen
+
+- **The Lenses screen: its first slice** (LN1): 8 of 8 proved
+- **Renames: bends and lens** (SN15): 1 of 1 proved
 
 ### Wave 17 · Held: calculated values and the table view
 
@@ -419,12 +424,8 @@ gantt
 
 - **Renames: kinds and storyline** (SN14): 0 of 1 proved
 
-### Wave 51 · Held: fisheye renamed bends
-
-- **Renames: bends and lens** (SN15): 0 of 1 proved
-
 ### Wave 52 · Held: motion to traverse and edit
 
 - **Motion to traverse and edit** (SN16): 0 of 23 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`f8678aa`](https://github.com/rogerbucks/thoughtknot/commit/f8678aadd47d0a208c7ba9de63fb58c5b6123e0e) on 8 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`f135574`](https://github.com/rogerbucks/thoughtknot/commit/f1355743a94dbad5c2b893df81cd8846d0665663) on 9 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
