@@ -48,7 +48,7 @@ gantt
   section Next
   Wave 21 · whiteboard board and graph :2026-12-18, 2026-12-22
   section Held
-  Wave 17a · Held  logic models :2026-12-10, 2026-12-12
+  Wave 17a · Held  logic models :active, 2026-12-10, 2026-12-12
   Wave 34 · Held  massive graphs read in parts :2027-01-20, 2027-01-23
   Wave 36 · Held  rendering rebuilt to a spec :2027-01-28, 2027-02-03
   Wave 38 · Held  semantic layers and the plain notation :2027-02-18, 2027-03-03
@@ -97,7 +97,7 @@ gantt
 | Wave 16a · libraries for other programs | 5 Dec 2026 to 6 Dec 2026 (estimate) | 5 / 20 | 🔴 Behind | — |
 | Wave 16b · lenses: the first slice of the screen | 8 Dec 2026 to 8 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
 | Wave 17 · Held: calculated values and the table view | 9 Dec 2026 to 9 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
-| Wave 17a · Held: logic models | 10 Dec 2026 to 12 Dec 2026 (estimate) | 1 / 12 | ⏳ Later | — |
+| Wave 17a · Held: logic models | 10 Dec 2026 to 12 Dec 2026 (estimate) | 1 / 12 | 🟡 Now | — |
 | Wave 18 · Held: intents and the pole view | 13 Dec 2026 to 14 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 15 Dec 2026 to 15 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
 | Wave 20 · Held: discovery in large graphs | 16 Dec 2026 to 17 Dec 2026 (estimate) | 10 / 10 | ✅ Done | — |
@@ -428,4 +428,4 @@ gantt
 
 - **Motion to traverse and edit** (SN16): 0 of 23 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`f135574`](https://github.com/rogerbucks/thoughtknot/commit/f1355743a94dbad5c2b893df81cd8846d0665663) on 9 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`a0dc40e`](https://github.com/rogerbucks/thoughtknot/commit/a0dc40ee2b8bbf4f7e426206a0df1d31415516bd) on 10 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
