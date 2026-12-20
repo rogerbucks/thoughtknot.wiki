@@ -259,13 +259,13 @@ flowchart TB
 flowchart TB
   research_base["Research app: state, Claude and views<br/><i>:Area</i> · 17 files"]
   research_board["Research app: board, pages and shell<br/><i>:Area</i> · 21 files"]
-  research_features["Research app: features and views<br/><i>:Area</i> · 25 files"]
+  research_features["Research app: features and views<br/><i>:Area</i> · 29 files"]
 ```
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Research app: features and views | Sources, images, comments, search, to-do anchors, app docs, capture, integrity, board tools and ink, and the view types to come. | §81 | 25 | 2808 | 40 |
-| Research app: board, pages and shell | The board, pages and containers, navigation, sharing, export, workspaces, the data model, outputs and the shell that starts the app. | §81 | 21 | 1927 | 40 |
+| Research app: features and views | Sources, images, comments, search, to-do anchors, app docs, capture, integrity, board tools and ink, and the view types to come. | §81 | 29 | 3215 | 40 |
+| Research app: board, pages and shell | The board, pages and containers, navigation, sharing, export, workspaces, the data model, outputs and the shell that starts the app. | §81 | 21 | 1979 | 40 |
 | Research app: state, Claude and views | The store, the calls to Claude, the standard, and the views of a topic: overview, data, research, review, plan, rules. | §81 | 17 | 777 | 40 |
 
 ### Core (`packages/core`)
