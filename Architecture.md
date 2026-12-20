@@ -259,12 +259,12 @@ flowchart TB
 flowchart TB
   research_base["Research app: state, Claude and views<br/><i>:Area</i> · 17 files"]
   research_board["Research app: board, pages and shell<br/><i>:Area</i> · 21 files"]
-  research_features["Research app: features and views<br/><i>:Area</i> · 29 files"]
+  research_features["Research app: features and views<br/><i>:Area</i> · 30 files"]
 ```
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Research app: features and views | Sources, images, comments, search, to-do anchors, app docs, capture, integrity, board tools and ink, and the view types to come. | §81 | 29 | 3215 | 40 |
+| Research app: features and views | Sources, images, comments, search, to-do anchors, app docs, capture, integrity, board tools and ink, and the view types to come. | §81 | 30 | 3326 | 40 |
 | Research app: board, pages and shell | The board, pages and containers, navigation, sharing, export, workspaces, the data model, outputs and the shell that starts the app. | §81 | 21 | 1979 | 40 |
 | Research app: state, Claude and views | The store, the calls to Claude, the standard, and the views of a topic: overview, data, research, review, plan, rules. | §81 | 17 | 777 | 40 |
 
@@ -468,7 +468,7 @@ flowchart TB
   core_connectors -->|1| core_problems
   core_links_images -->|7| core_words
   core_links_images -->|1| core_steps
-  core_entry -->|7| core_board
+  core_entry -->|9| core_board
   core_entry -->|4| core_view_types
   core_entry -->|1| core_board_first
   core_entry -->|14| core_settings
@@ -652,7 +652,7 @@ flowchart TB
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 47 | 5262 | 47 |
+| Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 47 | 5267 | 47 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6717 | 40 |
 | The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 37 | 4603 | 40 |
@@ -669,7 +669,7 @@ flowchart TB
 | Editing the text | Every edit as text: the pane, writing a block back, names, completions, undo and the things written. | §4 | 16 | 2446 | 40 |
 | Proposals | Changes proposed to a graph, by a person or an AI, reviewed and applied one by one. | §17 | 15 | 2311 | 40 |
 | Storage and changes | Where notes are kept, the storage contract, and the changes view with its review items. | §41 | 14 | 2223 | 40 |
-| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 13 | 1074 | 40 |
+| The entry point | The core's entry point, what every host imports, and the small helpers shared by all of it. | §10 | 13 | 1077 | 40 |
 | Links and images | Links to other notes and images on things, found, checked and kept within limits. | §18 | 12 | 1873 | 40 |
 | Steps, sources and import | Graph steps and rules, graph sources in other files, and import from a database. | §20 | 12 | 2245 | 40 |
 | Words and languages | How words are read and translated: the word store, its checks, test languages, direction and locale formats. | §42 | 12 | 1177 | 40 |
