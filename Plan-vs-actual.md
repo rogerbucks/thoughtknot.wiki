@@ -4,7 +4,7 @@ When each wave was planned to finish, and when it did. The real dates make later
 
 - **Waves finished:** 32 of 55 with requirements
 - **Average slip of a finished wave:** -31.8 days
-- **Rate now:** 0.43 a day, over the last seven days
+- **Rate now:** 0.57 a day, over the last seven days
 
 ## Waves
 
@@ -75,29 +75,29 @@ Each remaining wave, in plan order, at the rate of the last seven days. Each for
 
 | Wave | Left to prove | Forecast finish | Sizes |
 |---|---|---|---|
-| Wave 13a · AI queries and the whiteboard first | 1 | 23 Dec 2026 | 4 M |
-| Wave 14 · Slice 9 web, corporate and iOS | 10 | 15 Jan 2027 | 1 S, 5 M, 4 L |
-| Wave 16 · rules and looks | 3 | 22 Jan 2027 | 3 M |
-| Wave 16a · libraries for other programs | 15 | 26 Feb 2027 | 1 L |
-| Wave 17a · Held: logic models | 11 | 24 Mar 2027 | 1 L |
-| Wave 21 · whiteboard board and graph | 3 | 31 Mar 2027 | 1 S, 3 M |
-| Wave 33 · Held: data tables and cubes | 2 | 4 Apr 2027 | 3 M |
-| Wave 34 · Held: massive graphs read in parts | 1 | 7 Apr 2027 | 1 M |
-| Wave 36 · Held: rendering rebuilt to a spec | 10 | 30 Apr 2027 | 1 M, 1 L |
-| Wave 38 · Held: semantic layers and the plain notation | 21 | 18 Jun 2027 | 1 L |
-| Wave 39 · Held: the notation finished in both readers | 10 | 11 Jul 2027 | 1 L |
-| Wave 40 · Held: kinds, lists, numbers and questions | 12 | 8 Aug 2027 | 1 L |
-| Wave 41 · Held: old notes and old tests moved | 6 | 22 Aug 2027 | 1 L |
-| Wave 42 · Held: AI answers and proposals in the notation | 15 | 26 Sept 2027 | 1 L |
-| Wave 43 · Held: exports, parcels and copies | 7 | 13 Oct 2027 | 1 L |
-| Wave 44 · Held: a view for each layer | 10 | 5 Nov 2027 | 1 L |
-| Wave 45 · Held: looks, offers and words on screen | 6 | 19 Nov 2027 | 1 L |
-| Wave 46 · Held: exports to Turtle and JSON-LD | 2 | 24 Nov 2027 | 1 M |
-| Wave 47 · Held: addresses for use lines | 1 | 26 Nov 2027 | 1 S |
-| Wave 48 · Held: lists with SKOS extras | 1 | 28 Nov 2027 | 1 M |
-| Wave 49 · Held: the semantic model completed | 7 | 15 Dec 2027 | 1 L |
-| Wave 50 · Held: schema and path renamed | 1 | 17 Dec 2027 | 1 S |
-| Wave 52 · Held: motion to traverse and edit | 23 | 9 Feb 2028 | 1 L |
+| Wave 13a · AI queries and the whiteboard first | 1 | 22 Dec 2026 | 4 M |
+| Wave 14 · Slice 9 web, corporate and iOS | 10 | 9 Jan 2027 | 1 S, 5 M, 4 L |
+| Wave 16 · rules and looks | 3 | 14 Jan 2027 | 3 M |
+| Wave 16a · libraries for other programs | 15 | 9 Feb 2027 | 1 L |
+| Wave 17a · Held: logic models | 11 | 28 Feb 2027 | 1 L |
+| Wave 21 · whiteboard board and graph | 3 | 6 Mar 2027 | 1 S, 3 M |
+| Wave 33 · Held: data tables and cubes | 2 | 9 Mar 2027 | 3 M |
+| Wave 34 · Held: massive graphs read in parts | 1 | 11 Mar 2027 | 1 M |
+| Wave 36 · Held: rendering rebuilt to a spec | 10 | 28 Mar 2027 | 1 M, 1 L |
+| Wave 38 · Held: semantic layers and the plain notation | 21 | 4 May 2027 | 1 L |
+| Wave 39 · Held: the notation finished in both readers | 10 | 22 May 2027 | 1 L |
+| Wave 40 · Held: kinds, lists, numbers and questions | 12 | 12 Jun 2027 | 1 L |
+| Wave 41 · Held: old notes and old tests moved | 6 | 22 Jun 2027 | 1 L |
+| Wave 42 · Held: AI answers and proposals in the notation | 15 | 18 Jul 2027 | 1 L |
+| Wave 43 · Held: exports, parcels and copies | 7 | 31 Jul 2027 | 1 L |
+| Wave 44 · Held: a view for each layer | 10 | 17 Aug 2027 | 1 L |
+| Wave 45 · Held: looks, offers and words on screen | 6 | 28 Aug 2027 | 1 L |
+| Wave 46 · Held: exports to Turtle and JSON-LD | 2 | 31 Aug 2027 | 1 M |
+| Wave 47 · Held: addresses for use lines | 1 | 2 Sept 2027 | 1 S |
+| Wave 48 · Held: lists with SKOS extras | 1 | 4 Sept 2027 | 1 M |
+| Wave 49 · Held: the semantic model completed | 7 | 16 Sept 2027 | 1 L |
+| Wave 50 · Held: schema and path renamed | 1 | 18 Sept 2027 | 1 S |
+| Wave 52 · Held: motion to traverse and edit | 23 | 28 Oct 2027 | 1 L |
 
 ## Capacity each week
 
@@ -163,7 +163,7 @@ How much of the Claude Max plan each week used, written by hand in `requirements
 | 8 Dec 2026 | 9 | 1242 |
 | 9 Dec 2026 | 9 | 1251 |
 | 10 Dec 2026 | 1 | 1252 |
-| 20 Dec 2026 | 3 | 1255 |
+| 20 Dec 2026 | 4 | 1256 |
 
 ---
-_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`c5392cf`](https://github.com/rogerbucks/thoughtknot/commit/c5392cf6c147bfc68bfe05e276013942b46d853a) on 20 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from the history of the requirements file on main and `requirements/waves.json`, with `requirements/capacity.json` at [`0078a5d`](https://github.com/rogerbucks/thoughtknot/commit/0078a5d06e91c88d9370d4c84b817d0479d7485e) on 20 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
