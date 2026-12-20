@@ -22,6 +22,7 @@ flowchart TB
     vscode["VS Code plugin<br/><i>:Part</i>"]
     cowork["Copilot Cowork skill<br/><i>:Part</i>"]
     web_part["The web layer<br/><i>:Part</i>"]
+    research_part["The research app, inside Claude<br/><i>:Part</i>"]
   end
   subgraph display["Display layer"]
     display_part["Display layer<br/><i>:Part</i>"]

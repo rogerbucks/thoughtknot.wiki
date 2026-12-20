@@ -23,6 +23,7 @@ flowchart TB
     vscode["VS Code plugin<br/><i>:Part</i>"]
     cowork["Copilot Cowork skill<br/><i>:Part</i>"]
     web_part["The web layer<br/><i>:Part</i>"]
+    research_part["The research app, inside Claude<br/><i>:Part</i>"]
   end
   subgraph display["Display layer"]
     display_part["Display layer<br/><i>:Part</i>"]
@@ -60,7 +61,7 @@ flowchart TB
 | Layer | What it does | Parts |
 |---|---|---|
 | **Plug-ins** | Add exports, theme colours and, later, diagram types, steps, storage and AI providers, through one checked interface. | — |
-| **Apps** | Put the editor where people work, each through a small adapter of its own. | [Obsidian plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/obsidian/GUIDE.md)<br/>[Browser editor, from Claude Code](https://github.com/rogerbucks/thoughtknot/blob/main/packages/claude-code/GUIDE.md)<br/>[Standalone app (Tauri)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/app/GUIDE.md)<br/>[VS Code plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/vscode/GUIDE.md)<br/>[Copilot Cowork skill](https://github.com/rogerbucks/thoughtknot/blob/main/packages/cowork/GUIDE.md)<br/>[The web layer](https://github.com/rogerbucks/thoughtknot/blob/main/packages/web/GUIDE.md) |
+| **Apps** | Put the editor where people work, each through a small adapter of its own. | [Obsidian plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/obsidian/GUIDE.md)<br/>[Browser editor, from Claude Code](https://github.com/rogerbucks/thoughtknot/blob/main/packages/claude-code/GUIDE.md)<br/>[Standalone app (Tauri)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/app/GUIDE.md)<br/>[VS Code plugin](https://github.com/rogerbucks/thoughtknot/blob/main/packages/vscode/GUIDE.md)<br/>[Copilot Cowork skill](https://github.com/rogerbucks/thoughtknot/blob/main/packages/cowork/GUIDE.md)<br/>[The web layer](https://github.com/rogerbucks/thoughtknot/blob/main/packages/web/GUIDE.md)<br/>[The research app, inside Claude](https://github.com/rogerbucks/thoughtknot/blob/main/packages/research/GUIDE.md) |
 | **Display layer** | Draws the card, the details and the forms with the web page alone, the same in every app. | [Display layer](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
 | **Core** | Works out what to draw, the problems and their fixes, and every edit, with no app inside. | [Core](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md)<br/>[Sync between devices](https://github.com/rogerbucks/thoughtknot/blob/main/packages/sync/GUIDE.md)<br/>[The work and personal boundary](https://github.com/rogerbucks/thoughtknot/blob/main/packages/boundary/GUIDE.md)<br/>[Built-in data exports](https://github.com/rogerbucks/thoughtknot/blob/main/packages/core/GUIDE.md) |
 | **Graph format library** | Reads a graph written in a note and checks it against the rules, in JavaScript and Python. | [Graph format library (JavaScript)](https://github.com/rogerbucks/thoughtknot/blob/main/packages/graph-spec/GUIDE.md)<br/>[Graph format library (Python)](https://github.com/rogerbucks/thoughtknot/blob/main/python/graph_spec/GUIDE.md) |
@@ -251,6 +252,21 @@ flowchart TB
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
 | The boundary | What may cross from the personal layer to a corporate one: a setting, a parcel with no key, the platform's permissions first, and filtered views. | §40 | 7 | 491 | 40 |
+
+### The research app, inside Claude (`packages/research`)
+
+```mermaid
+flowchart TB
+  research_base["Research app: state, Claude and views<br/><i>:Area</i> · 17 files"]
+  research_board["Research app: board, pages and shell<br/><i>:Area</i> · 21 files"]
+  research_features["Research app: features and views<br/><i>:Area</i> · 21 files"]
+```
+
+| Area | What it does | Spec | Files | Lines | Ceiling |
+| --- | --- | --- | ---: | ---: | ---: |
+| Research app: board, pages and shell | The board, pages and containers, navigation, sharing, export, workspaces, the data model, outputs and the shell that starts the app. | §81 | 21 | 1927 | 40 |
+| Research app: features and views | Sources, images, comments, search, to-do anchors, app docs, capture, integrity, board tools and ink, and the view types to come. | §81 | 21 | 2252 | 40 |
+| Research app: state, Claude and views | The store, the calls to Claude, the standard, and the views of a topic: overview, data, research, review, plan, rules. | §81 | 17 | 774 | 40 |
 
 ### Core (`packages/core`)
 

@@ -45,10 +45,9 @@ gantt
   Wave 14 · Slice 9 web  corporate and iOS :crit, 2026-11-29, 2026-11-30
   Wave 16 · rules and looks :crit, 2026-12-03, 2026-12-04
   Wave 16a · libraries for other programs :crit, 2026-12-05, 2026-12-06
-  section Next
-  Wave 21 · whiteboard board and graph :2026-12-18, 2026-12-22
+  Wave 21 · whiteboard board and graph :active, 2026-12-18, 2026-12-22
   section Held
-  Wave 17a · Held  logic models :active, 2026-12-10, 2026-12-12
+  Wave 17a · Held  logic models :crit, 2026-12-10, 2026-12-12
   Wave 34 · Held  massive graphs read in parts :2027-01-20, 2027-01-23
   Wave 36 · Held  rendering rebuilt to a spec :2027-01-28, 2027-02-03
   Wave 38 · Held  semantic layers and the plain notation :2027-02-18, 2027-03-03
@@ -97,11 +96,11 @@ gantt
 | Wave 16a · libraries for other programs | 5 Dec 2026 to 6 Dec 2026 (estimate) | 5 / 20 | 🔴 Behind | — |
 | Wave 16b · lenses: the first slice of the screen | 8 Dec 2026 to 8 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
 | Wave 17 · Held: calculated values and the table view | 9 Dec 2026 to 9 Dec 2026 (estimate) | 9 / 9 | ✅ Done | — |
-| Wave 17a · Held: logic models | 10 Dec 2026 to 12 Dec 2026 (estimate) | 1 / 12 | 🟡 Now | — |
+| Wave 17a · Held: logic models | 10 Dec 2026 to 12 Dec 2026 (estimate) | 1 / 12 | 🔴 Behind | — |
 | Wave 18 · Held: intents and the pole view | 13 Dec 2026 to 14 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 15 Dec 2026 to 15 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
 | Wave 20 · Held: discovery in large graphs | 16 Dec 2026 to 17 Dec 2026 (estimate) | 10 / 10 | ✅ Done | — |
-| Wave 21 · whiteboard board and graph | 18 Dec 2026 to 22 Dec 2026 (estimate) | 43 / 44 | ⏳ Later | — |
+| Wave 21 · whiteboard board and graph | 18 Dec 2026 to 22 Dec 2026 (estimate) | 43 / 46 | 🟡 Now | — |
 | Wave 22 · Held: whiteboard brainstorming and working together | 23 Dec 2026 to 24 Dec 2026 (estimate) | 11 / 11 | ✅ Done | — |
 | Wave 23 · Held: Copilot Cowork skill | 25 Dec 2026 to 26 Dec 2026 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 24 · Held: text to graph with AI | 27 Dec 2026 to 29 Dec 2026 (estimate) | 7 / 7 | ✅ Done | — |
@@ -349,13 +348,12 @@ gantt
 
 - **Libraries for other programs** (LB1): 5 of 20 proved
 
-## Next
-
 ### Wave 21 · whiteboard board and graph
 
 - **Whiteboard: the board** (B1): 23 of 24 proved
 - **Whiteboard: board and graph** (B2): 8 of 8 proved
 - **Drawings on the graph: ink, shapes and notes** (DR1): 12 of 12 proved
+- **Research app: generated page** (RA1): 0 of 2 proved
 
 ## Held
 
@@ -428,4 +426,4 @@ gantt
 
 - **Motion to traverse and edit** (SN16): 0 of 23 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`a0dc40e`](https://github.com/rogerbucks/thoughtknot/commit/a0dc40ee2b8bbf4f7e426206a0df1d31415516bd) on 10 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`c5392cf`](https://github.com/rogerbucks/thoughtknot/commit/c5392cf6c147bfc68bfe05e276013942b46d853a) on 20 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
