@@ -259,14 +259,18 @@ flowchart TB
 flowchart TB
   research_base["Research app: state, Claude and views<br/><i>:Area</i> · 17 files"]
   research_board["Research app: board, pages and shell<br/><i>:Area</i> · 21 files"]
-  research_features["Research app: features and views<br/><i>:Area</i> · 32 files"]
+  research_features["Research app: features and views<br/><i>:Area</i> · 13 files"]
+  research_extras["Research app: editing, vocabularies, sync and trust<br/><i>:Area</i> · 28 files"]
+  research_tools["Research app: research tools<br/><i>:Area</i> · 5 files"]
 ```
 
 | Area | What it does | Spec | Files | Lines | Ceiling |
 | --- | --- | --- | ---: | ---: | ---: |
-| Research app: features and views | Sources, images, comments, search, to-do anchors, app docs, capture, integrity, board tools and ink, and the view types to come. | §81 | 32 | 3429 | 40 |
+| Research app: editing, vocabularies, sync and trust | Ink, the context menu, navigator actions, motion, provenance, vocabularies and ontology, methods, rich editing, desktop, board notes, Obsidian sync, services, picture analysis, translation, derived notes, backup, theses and blind spots, and content first. | §81 | 28 | 3009 | 40 |
 | Research app: board, pages and shell | The board, pages and containers, navigation, sharing, export, workspaces, the data model, outputs and the shell that starts the app. | §81 | 21 | 1979 | 40 |
-| Research app: state, Claude and views | The store, the calls to Claude, the standard, and the views of a topic: overview, data, research, review, plan, rules. | §81 | 17 | 777 | 40 |
+| Research app: state, Claude and views | The store, the calls to Claude, the standard, and the views of a topic: overview, data, research, review, plan, rules. | §81 | 17 | 856 | 40 |
+| Research app: features and views | Sources, images, comments, search, to-do anchors, app docs, capture, integrity, board tools and the view types. | §81 | 13 | 1636 | 40 |
+| Research app: research tools | The Evidence view and its tools: finding, checking and archiving sources, grades and gaps, extracting elements, standards lookup and the reference manager link. | §81 | 5 | 272 | 40 |
 
 ### Core (`packages/core`)
 
@@ -655,7 +659,7 @@ flowchart TB
 | Word catalogues | Every word the person reads, one catalogue per area of the editor. | §42 | 47 | 5267 | 47 |
 | Layout | Hands the drawing to Graphviz in a worker, within its limits, and reads the marks back. | §9 | 40 | 8049 | 41 |
 | Huge graphs | A huge graph explored in parts: overview, filters, search, groups, the space view and the drawing store. | §53 | 40 | 6717 | 40 |
-| The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 37 | 4603 | 40 |
+| The whiteboard | A whiteboard kept as a board graph in the note: read, written, checked, drawn, said and edited by keyboard. | §45 | 37 | 4609 | 40 |
 | Connectors | One graph from many places: each place read by a connector that meets one contract, and the places joined as the mesh joins documents. | §63 | 37 | 4977 | 40 |
 | The style graph | The style graph: how a graph is drawn, read, checked, edited and fixed. | §2 | 35 | 5434 | 40 |
 | Sending to an AI | The one way anything leaves the editor for an AI model: what may be sent, to which model, and the record kept. | §19 | 31 | 4246 | 40 |

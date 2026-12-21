@@ -100,7 +100,7 @@ gantt
 | Wave 18 · Held: intents and the pole view | 13 Dec 2026 to 14 Dec 2026 (estimate) | 8 / 8 | ✅ Done | — |
 | Wave 19 · Held: AI suggestions for categories and intents | 15 Dec 2026 to 15 Dec 2026 (estimate) | 5 / 5 | ✅ Done | — |
 | Wave 20 · Held: discovery in large graphs | 16 Dec 2026 to 17 Dec 2026 (estimate) | 10 / 10 | ✅ Done | — |
-| Wave 21 · whiteboard board and graph | 18 Dec 2026 to 22 Dec 2026 (estimate) | 43 / 46 | 🟡 Now | — |
+| Wave 21 · whiteboard board and graph | 18 Dec 2026 to 22 Dec 2026 (estimate) | 43 / 47 | 🟡 Now | — |
 | Wave 22 · Held: whiteboard brainstorming and working together | 23 Dec 2026 to 24 Dec 2026 (estimate) | 11 / 11 | ✅ Done | — |
 | Wave 23 · Held: Copilot Cowork skill | 25 Dec 2026 to 26 Dec 2026 (estimate) | 10 / 10 | ✅ Done | — |
 | Wave 24 · Held: text to graph with AI | 27 Dec 2026 to 29 Dec 2026 (estimate) | 7 / 7 | ✅ Done | — |
@@ -354,6 +354,7 @@ gantt
 - **Whiteboard: board and graph** (B2): 8 of 8 proved
 - **Drawings on the graph: ink, shapes and notes** (DR1): 12 of 12 proved
 - **Research app: generated page** (RA1): 0 of 2 proved
+- **CI tests what changed, every app nightly** (CI1): 0 of 1 proved
 
 ## Held
 
@@ -426,4 +427,4 @@ gantt
 
 - **Motion to traverse and edit** (SN16): 0 of 23 proved
 ---
-_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`3a55ed1`](https://github.com/rogerbucks/thoughtknot/commit/3a55ed14099a87ae73a9201f0b69d43bb34d0e60) on 20 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
+_Made from `requirements/waves.json`, `requirements/workstreams.json` and GitHub releases at [`d90c0cb`](https://github.com/rogerbucks/thoughtknot/commit/d90c0cb3320593f83b8b25eb848fb51bb00a5e60) on 21 Dec 2026. This page is generated: change the repository, not this page, as edits here are overwritten._
